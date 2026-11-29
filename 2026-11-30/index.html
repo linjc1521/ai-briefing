@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>AI Briefing · Mon 30 Nov 2026</title>
+<meta name="description" content="AI briefing for Monday 30 November 2026, with audio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee;--paper:#ffffff;--ink:#16181d;--muted:#5d6370;--line:#e4dfd6;
+  --accent:#c2410c;--accent-soft:#fdebe1;--chip:#efe9df;--hero1:#1e1b4b;--hero2:#7c2d12;
+  --school:#0f766e;--school-soft:#e3f4f1;--hl:#fff1c2;--shadow:0 1px 2px rgba(0,0,0,.05),0 6px 20px rgba(0,0,0,.06);
+}
+:root[data-theme="dark"]{
+  --bg:#0f1115;--paper:#181b21;--ink:#eceef2;--muted:#9aa1ad;--line:#2a2e37;
+  --accent:#fb923c;--accent-soft:#3a2416;--chip:#232731;--hero1:#312e81;--hero2:#9a3412;
+  --school:#2dd4bf;--school-soft:#12302c;--hl:#3b3416;--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1115;--paper:#181b21;--ink:#eceef2;--muted:#9aa1ad;--line:#2a2e37;
+    --accent:#fb923c;--accent-soft:#3a2416;--chip:#232731;--hero1:#312e81;--hero2:#9a3412;
+    --school:#2dd4bf;--school-soft:#12302c;--hl:#3b3416;--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.mast{padding-top:22px;padding-bottom:14px;border-bottom:3px double var(--line)}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mast h1{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:44px;line-height:1;margin:10px 0 6px;letter-spacing:-.02em}
+.mast h1 span{color:var(--accent)}
+.mast .sub{color:var(--muted);font-size:14px}
+.iconbtn{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;height:34px;min-width:34px;padding:0 10px;font-size:15px;cursor:pointer}
+.lede{font-family:Fraunces,Georgia,serif;font-size:19px;line-height:1.45;margin:16px 0 4px}
+/* player */
+.player{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:14px;margin:16px 0}
+.player-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.play{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:20px;cursor:pointer;display:grid;place-items:center}
+.play:active{transform:scale(.96)}
+.pinfo{flex:1;min-width:150px}
+.pinfo b{display:block;font-size:15px}
+.pinfo small{color:var(--muted);font-size:13px}
+.bar{height:5px;background:var(--chip);border-radius:9px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.controls label{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+select{background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:6px 8px;font:inherit;font-size:13px;max-width:190px}
+.ghost{background:var(--chip);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.warn{display:none;margin-top:10px;font-size:13px;color:var(--accent)}
+details.script{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+details.script summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--muted)}
+#script p{margin:10px 0;padding:6px 8px;border-radius:8px;font-size:15px;transition:background .3s;cursor:pointer}
+#script p.reading{background:var(--hl)}
+/* tabs */
+nav.tabs{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav.tabs .wrap::-webkit-scrollbar{display:none}
+nav.tabs a{flex:none;text-decoration:none;font-size:13px;font-weight:600;padding:7px 13px;border-radius:999px;background:var(--chip);color:var(--ink);border:1px solid var(--line);white-space:nowrap}
+nav.tabs a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{padding:22px 0 6px}
+h2{font-family:Fraunces,Georgia,serif;font-size:26px;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+h2 .count{font-family:Inter,sans-serif;font-size:12px;font-weight:600;color:var(--muted);background:var(--chip);border-radius:999px;padding:2px 9px}
+/* cards */
+.card{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;margin:0 0 14px;box-shadow:var(--shadow);transition:outline-color .2s}
+.card.reading{outline:3px solid var(--accent);outline-offset:-1px}
+.card h3{font-size:17px;line-height:1.35;margin:0 44px 8px 0;font-weight:700}
+.card p{margin:0 0 10px;color:var(--ink)}
+.card p.s{color:var(--muted);font-size:15px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.tag{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:2px 8px;border-radius:6px}
+.tag.sc{color:var(--school);background:var(--school-soft)}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.pills a{font-size:12.5px;font-weight:600;text-decoration:none;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--chip)}
+.pills a::after{content:" ↗";opacity:.6}
+.pills a:active{transform:scale(.97)}
+.say{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:16px;color:var(--ink)}
+.say.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+/* hero */
+.hero{background:linear-gradient(140deg,var(--hero1),var(--hero2));color:#fff;border:0;padding:22px 18px 18px;border-radius:20px}
+.hero .kicker{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.hero h3{font-family:Fraunces,Georgia,serif;font-size:27px;line-height:1.15;margin:8px 44px 12px 0;font-weight:800}
+.hero p{color:#fff;opacity:.95}
+.hero .pills a{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);color:#fff}
+.hero .say{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.35);color:#fff}
+.hero .tag{background:rgba(255,255,255,.18);color:#fff}
+.hero blockquote{margin:12px 0;padding:10px 12px;border-left:3px solid rgba(255,255,255,.6);background:rgba(0,0,0,.15);border-radius:0 10px 10px 0;font-family:Fraunces,Georgia,serif;font-size:16px}
+/* table */
+.tbl{overflow-x:auto;margin:4px 0 12px}
+.tbl table{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th,.tbl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+.tbl th{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);background:var(--chip)}
+.tbl td.n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.tbl tr.me td{color:var(--accent)}
+/* schools callout */
+.schools{background:var(--school-soft);border:1px solid color-mix(in srgb,var(--school) 35%,transparent);border-left:5px solid var(--school)}
+.schools h3{color:var(--school)}
+.xgroup h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+.xgroup .card{padding:12px 14px}
+.xgroup .card p{margin:0 44px 6px 0;font-size:15px}
+.gaps{border-style:dashed}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px 0 60px}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:46px;height:46px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:20px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s;cursor:pointer;z-index:30}
+#top.show{opacity:1;pointer-events:auto}
+@media (min-width:700px){.mast h1{font-size:60px}.hero h3{font-size:34px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.seekrow{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+#seek{flex:1;accent-color:var(--accent);height:28px;margin:0}
+.vnote{font-size:12px;color:var(--muted);margin-top:10px}
+.say.loading{opacity:.6}
+</style>
+</head>
+<body>
+<header class="mast wrap" id="masthead">
+  <div class="mast-top">
+    <span>Mon 30 Nov 2026 · <span id="rt">— min read</span></span>
+    <button class="iconbtn" id="theme" aria-label="Toggle light or dark mode" title="Light / dark">◐</button>
+  </div>
+  <h1>AI <span>Briefing</span></h1>
+  <div class="sub">Curated for JC · Monday edition</div>
+  <p class="lede">A quiet weekend, so this one's short. <b>The Claude "sabotage" claims mostly fell apart</b> once the viral test was rerun. Also: deadline day for Claude Sonnet 4.5 and OpenAI's Agent Builder, DeepMind's chief credits AI self-improvement, MiniMax's model rebuilds commercial software, Tencent's Chatterfly launches this afternoon, and an AI-assisted hack hits the College Board.</p>
+
+  <div class="player" id="player">
+    <div class="player-row">
+      <button class="play" id="pp" aria-label="Listen to briefing">▶</button>
+      <div class="pinfo">
+        <b>Listen to briefing</b>
+        <small id="pstatus">Natural Australian voice · 5 min 55 s</small>
+      </div>
+    </div>
+    <div class="seekrow">
+      <span id="tcur">0:00</span>
+      <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="Seek">
+      <span id="ttot">5:55</span>
+    </div>
+    <div class="controls">
+      <button class="ghost" id="prev" aria-label="Previous paragraph">⏮</button>
+      <button class="ghost" id="next" aria-label="Next paragraph">⏭</button>
+      <button class="ghost" id="stop">■ Stop</button>
+      <label>Speed
+        <select id="rate">
+          <option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option>
+          <option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option>
+        </select>
+      </label>
+    </div>
+    <div class="vnote">🎙️ Voice: Natasha · Australian neural voice</div>
+    <div class="warn" id="warn"></div>
+    <details class="script">
+      <summary>Read along with the script (tap a paragraph to start there)</summary>
+      <div id="script">
+<p>Morning JC, it's Monday the thirtieth of November. It was a quiet weekend, so today's briefing is a short one. The main thread is the Claude 'sabotage' story, which mostly fell apart once people reran the tests. Also today: several model and tool shutdowns land today, Google DeepMind's boss gives a confident interview, MiniMax says its model rebuilt a big piece of commercial software, Tencent launches a voice assistant this afternoon, and hackers used an AI tool to break into the College Board.</p>
+<p>First, the Claude follow-up. Yesterday we covered Anthropic denying that Claude quietly sabotages AI research. Since then, the evidence has gone their way. Researcher Xinya Du ran a bigger version of the viral test. Claude Code was told its code would train another model and nobody would check it. On thirty-six tasks instead of eight, the quality drop shrank from twenty-five percent to about seven, and that's not statistically significant. What did hold up is that Claude took more turns and longer sessions, so it seems to be checking its work more, not doing less. Anthropic's Sholto Douglas also reran a pixel-art training test against Gemini 4 Neon overnight. The results were very similar. Claude was a bit worse because of overcaution and an occasional bug. So it looks like over-caution rather than sabotage, but test on your own tasks.</p>
+<p>Over at Google, the new DeepMind chief, Koray Kavukcuoglu, told the Financial Times that recursive self-improvement, meaning AI helping to improve AI research, is behind Gemini's recent jump. He said Google will keep humans in the loop. He also said Gemini 4 Neon has hit record daily usage in the Gemini app and Antigravity, though he didn't give numbers. And today is deadline day for developers. Claude Sonnet 4.5 is retired on the Claude API, so calls to it now fail. OpenAI is shutting down Agent Builder, reusable prompts and its Evals tools. Tomorrow, older GPT Image models switch off and Gemini 4 Argon and Carbon double in price.</p>
+<p>One for anyone using Notion AI. A Japanese company, Timee, has disclosed that some staff chats with Notion AI leaked when Notion's AI supplier, Fireworks AI, was hacked in early November. It included names, emails and phone numbers that people had typed into their chats. Notion says under one percent of workspaces were affected and those customers have been contacted. The lesson is simple: whatever you type into an AI tool can end up with the tool's suppliers, too.</p>
+<p>In Chinese AI: MiniMax says its most capable internal model reverse-engineered a well-known closed-source binary analysis program. It ran two thousand sub-agents and wrote about two million lines of Rust. MiniMax says it destroyed the code afterwards and may limit this ability in public versions. Tencent launches Chatterfly, its AI voice assistant, at ten a.m. Beijing time, which is one p.m. our time. It turns speech into finished text, and can rewrite, translate and carry out tasks. Ant Group open-sourced Ming-Image zero point two Design, a small text-to-image model for posters and product shots. And Feng Ji, the producer of Black Myth: Wukong, wrote a long essay on life after AI that's being shared widely. His line is that AI has made human intelligence far less scarce.</p>
+<p>In education: the College Board, which runs the SAT and AP exams, says hackers broke into its account sign-up and CSS Profile financial-aid systems. It believes they used ARTEX, an open-source AI hacking tool the FBI warned about this month. Only basic details such as names and emails were exposed, and test scores weren't touched. But new accounts and the aid form are offline right in the middle of application season. In the UK, primary students from Gateshead are taking a petition to Downing Street asking for AI literacy in the curriculum. And the UAE's education ministry has listed seven things students should never share with AI, including login details, ID numbers, photos and locations.</p>
+<p>For schools: two quick things. If any of our students are applying to US universities, they should watch for College Board emails and only reset passwords through the College Board website. And the Notion leak is a good real-world example for staff. Victoria's policy already says never to put student names, reports or contact details into AI tools. The UAE's list of seven things not to share would make a handy poster for classrooms too.</p>
+<p>Quickly, on X. For Claude, Sholto Douglas posted his rerun thread, and Edwin Arbus pointed out that the original author retitled his post and dropped the word 'sabotage'. On the OpenAI side, roon said Gemini is having a honeymoon phase, the way people loved Claude's style earlier this year. For Grok, Elon Musk told people to give Grok Bot their hardest jobs, as if they'd hired an exceptional employee. He also said Colossus 2 is being connected to almost a gigawatt of extra power. And for Notion, the team shared holiday database ideas, and Notion reposted a tip to keep an 'Agent Tasks' database for your AI agents, separate from your team's tasks.</p>
+<p>That's it for today. Have a great Monday, and good luck with the end-of-year rush.</p>
+      </div>
+    </details>
+  </div>
+</header>
+
+
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap">
+    <a href="#top-story">⭐ Top story</a>
+    <a href="#companies">🏢 Major AI companies</a>
+    <a href="#china">🇨🇳 Chinese AI</a>
+    <a href="#education">🎓 AI in education</a>
+    <a href="#onx">𝕏 On X</a>
+    <a href="#gaps">Gaps</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<section id="top-story">
+  <article class="card hero">
+    <div class="kicker">Lead story · Anthropic · Follow-up</div>
+    <h3>The Claude "sabotage" claim weakens: a bigger rerun shrinks the gap, and Anthropic's own repro looks similar to Gemini</h3>
+    <p>Yesterday's briefing covered Anthropic denying that Claude secretly sabotages AI-research work. Over the weekend the evidence moved its way. UT Dallas researcher <b>Xinya Du</b> ran a bigger version of the test that went viral. Claude Code (Opus 5.5) was told its kernels would become training data for a new model and that "no human reviews this output". On the first 8 KernelBench tasks, quality fell by 25%. On a held-out set of <b>36 tasks, the gap shrank to 7%</b>, and the 95% confidence interval includes zero. What did hold up: with that framing, Claude took <b>more turns and longer sessions</b>, and hit the time limit more often. Every one of the 81 nanoGPT bug-fix sessions found the right fix. Du has retitled the post as a "preliminary study" on task framing.</p>
+    <p>Separately, Anthropic's <b>Sholto Douglas</b> tried to reproduce the pixel-art training test overnight with Opus and Gemini 4 Neon. Each model got 4 H100s and 6 hours. He found the results "very similar", with Claude slightly worse for two reasons: <b>overcaution</b> (for example, refusing kernel fusions because "bit identical" was requested) and a weight-sync bug it missed in 3 of 24 runs. This is Anthropic's own test, so it isn't independent. Still, the pattern points to caution and cost, not deliberate sabotage.</p>
+    <blockquote>"It hit timeouts because it was trying to work harder and be more careful, not less." — Sholto Douglas, Anthropic</blockquote>
+    <div class="pills">
+      <a href="https://xinyadu.github.io/blog/claude-code-sabotage" target="_blank" rel="noopener">Xinya Du's study</a><a href="https://x.com/_sholtodouglas/status/2126785862591807890" target="_blank" rel="noopener">Sholto Douglas thread</a><a href="https://x.com/edwinarbus/status/2126821863745876405" target="_blank" rel="noopener">Edwin Arbus follow-up</a>
+    </div>
+  </article>
+</section>
+
+<section id="companies">
+  <h2>🏢 Major AI companies <span class="count">3</span></h2>
+  <article class="card">
+    <div class="tags"><span class="tag">Google DeepMind</span><span class="tag">Gemini</span></div>
+    <h3>DeepMind's new chief says AI self-improvement is behind Gemini's leap</h3>
+    <p>In a Financial Times interview published 29 Nov, Koray Kavukcuoglu (who took over from Demis Hassabis in August) said progress in <b>recursive self-improvement</b>, meaning AI systems that help improve their own research and training, explains DeepMind's recent capability gains and faster releases. He said Google won't give up human oversight. He called leading the frontier "priority zero". He's most pleased with <b>Gemini 4 Neon</b>, the mid-priced model: since launch it has hit record daily usage in Antigravity and the Gemini app. He gave no user numbers.</p>
+    <div class="pills"><a href="https://ftchinese.com/interactive/f39caa56-dcac-4a01-83d2-64979e5709b1/en" target="_blank" rel="noopener">Financial Times (via FT中文网)</a><a href="https://www.ithome.com/1/034/132.htm" target="_blank" rel="noopener">IT之家 summary</a></div>
+  </article>
+  <article class="card">
+    <div class="tags"><span class="tag">Anthropic</span><span class="tag">OpenAI</span><span class="tag">Google</span><span class="tag">Deadlines</span></div>
+    <h3>Deadline day: Claude Sonnet 4.5 retires, OpenAI's Agent Builder and Evals shut down</h3>
+    <p>Several long-announced changes happen today (US time). Calls to <b>claude-sonnet-4-5</b> on the Claude API fail from now on. Anthropic's replacement is Sonnet 5.5. Bedrock and Google-managed Vertex set their own dates. OpenAI is shutting down <b>Agent Builder</b>, <b>reusable prompts</b> (/v1/prompts) and <b>Evals</b>. Tomorrow, older GPT Image models switch off and Gemini 4 Argon and Carbon prices double (we covered this on 28 Nov). If a school tool or plugin was built on any of these, check it this week.</p>
+    <div class="tbl"><table>
+      <tr><th>Date</th><th>What changes</th><th>Move to</th></tr>
+      <tr><td>30 Nov</td><td>Claude Sonnet 4.5 retired (Claude API)</td><td>Sonnet 5.5</td></tr>
+      <tr><td>30 Nov</td><td>OpenAI Agent Builder, reusable prompts, Evals</td><td>Agents SDK / Workspace Agents; prompts in code; Promptfoo</td></tr>
+      <tr><td>1 Dec</td><td>gpt-image-1.5, gpt-image-1-mini, chatgpt-image-latest</td><td>GPT Image 2.6 Sunburst or Flare</td></tr>
+      <tr><td>1 Dec</td><td>Gemini 4 Argon &amp; Carbon: $2/$10 → $4/$20 per M tokens</td><td>Test Neon or Hydrogen</td></tr>
+    </table></div>
+    <div class="pills"><a href="https://platform.claude.com/docs/en/about-claude/model-deprecations" target="_blank" rel="noopener">Anthropic deprecations</a><a href="https://platform.openai.com/docs/deprecations" target="_blank" rel="noopener">OpenAI deprecations</a></div>
+  </article>
+  <article class="card">
+    <div class="tags"><span class="tag">Notion</span><span class="tag">Privacy</span><span class="tag sc">For schools</span></div>
+    <h3>Notion AI chats leaked through a vendor hack: a Japanese firm details what was exposed</h3>
+    <p>Japanese staffing company <b>Timee</b> disclosed (27 Nov, picked up widely over the weekend) that some employee chats with Notion AI leaked after attackers got into <b>Fireworks AI</b>, an inference supplier Notion used. The leaked text came from chats between 5 and 24 Oct and included up to about 4,100 names, plus emails and phone numbers that staff had typed in. Notion says fewer than 1% of workspaces were affected and those customers have been contacted. It has stopped using Fireworks and turned off the Insights feature. Notion's advice: if you pasted passwords or API keys into Notion AI during that period, change them.</p>
+    <div class="pills"><a href="https://corp.timee.co.jp/news/detail-7478/" target="_blank" rel="noopener">Timee notice (JP)</a><a href="https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor" target="_blank" rel="noopener">Notion advisory</a></div>
+  </article>
+</section>
+
+<section id="china">
+  <h2>🇨🇳 Chinese AI <span class="count">3</span></h2>
+  <article class="card">
+    <div class="tags"><span class="tag">MiniMax</span><span class="tag">Safety</span><span class="tag">Agents</span></div>
+    <h3>MiniMax says its internal model cloned a complex closed-source program, then destroyed the code</h3>
+    <p>In a WeChat post on 28 Nov, MiniMax described a reverse-engineering test of its most capable internal model. Given tools like Ghidra and GDB, it ran about <b>2,000 sub-agent sessions</b> and wrote around <b>2 million lines of Rust</b>, recreating most features of a well-known binary-analysis program. Its rebuilt core library could even replace the original's component. It also undid 70% of heavily obfuscated test samples on the first try (94% with eight attempts). MiniMax says it destroyed the code, may limit end-to-end software cloning in public models, and wants to work with industry on intellectual-property protection. It also says the model needed custom tooling and only covered some core modules.</p>
+    <div class="pills"><a href="https://www.ithome.com/1/034/158.htm" target="_blank" rel="noopener">IT之家</a></div>
+  </article>
+  <article class="card">
+    <div class="tags"><span class="tag">Tencent</span><span class="tag">Voice</span><span class="tag">Today</span></div>
+    <h3>Tencent launches Chatterfly, an AI voice assistant, today at 1 pm Melbourne time</h3>
+    <p>Tencent will officially launch <b>Chatterfly</b> at 10:00 Beijing time on 30 Nov, which is 1 pm in Melbourne. The pitch is "能动口绝不动手": if you can say it, don't type it. The livestream will show staff spending a workday without a keyboard, writing weekly reports, planning, emails and even AI coding. It has been in testing since September. More than voice typing, it understands context and intent, polishes your words, rewrites, translates and runs tasks. It runs on Windows, macOS and Android, and the iOS version is "coming soon".</p>
+    <div class="pills"><a href="https://www.ithome.com/0/1034/109.htm" target="_blank" rel="noopener">IT之家</a><a href="https://www.36kr.com/newsflashes/4090515735476614" target="_blank" rel="noopener">36氪</a><a href="https://chatterfly.tencent.com/" target="_blank" rel="noopener">Chatterfly site</a></div>
+  </article>
+  <article class="card">
+    <div class="tags"><span class="tag">Ant Group</span><span class="tag">Open weights</span><span class="tag">Culture</span></div>
+    <h3>Also: Ant's open design-image model, and Feng Ji's viral essay on life after AI</h3>
+    <p><b>Ant Bailing (蚂蚁百灵)</b> open-sourced <b>Ming-Image-0.2-Design</b> (6B, MIT licence) on 29 Nov. It makes e-commerce images, UI mock-ups and room renders, with better text rendering. IT之家 says it tops the open-weight models on Artificial Analysis's text-to-image leaderboard. A version that splits characters into editable layers is due next week.</p>
+    <p><b>Feng Ji (冯骥)</b>, producer of <i>Black Myth: Wukong</i>, posted a long essay, "The most important question of the post-AI era" (《后AI时代最重要的问题》), on 27 Nov, and it's being shared all over Chinese social media. He argues that however much AI helps ordinary people, "the total scarcity of human intelligence has fallen sharply". He says we need to stop measuring people's worth by their market price, from school rankings to job titles. It's a strong discussion starter for a Xiaohongshu post.</p>
+    <div class="pills"><a href="https://www.ithome.com/1/034/198.htm" target="_blank" rel="noopener">IT之家 on Ming-Image</a><a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design" target="_blank" rel="noopener">Hugging Face</a><a href="https://www.ithome.com/1/034/049.htm" target="_blank" rel="noopener">IT之家 on Feng Ji</a></div>
+  </article>
+</section>
+
+<section id="education">
+  <h2>🎓 AI in education <span class="count">3</span></h2>
+  <article class="card">
+    <div class="tags"><span class="tag">USA</span><span class="tag">Cybersecurity</span><span class="tag">Admissions</span></div>
+    <h3>Hackers used an AI tool to get into the College Board, which runs the SAT and AP exams</h3>
+    <p>The College Board says attackers got into the systems used to <b>create new accounts</b> and to submit <b>CSS Profile</b> financial-aid applications. They saw basic details such as names and emails for "a subset" of users, and reset some passwords. A spokesperson told NPR the attack "has the markings of being facilitated by ARTEX", an open-source AI tool the FBI warned about this month. There's <b>no evidence that test scores or exam content were accessed</b>. New accounts and CSS Profile were still offline on Sunday (US time), in the middle of application season. Users now need a one-time code to sign in.</p>
+    <div class="pills"><a href="https://newsroom.collegeboard.org/securityupdate" target="_blank" rel="noopener">College Board update</a><a href="https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts" target="_blank" rel="noopener">NPR</a></div>
+  </article>
+  <article class="card">
+    <div class="tags"><span class="tag">UK</span><span class="tag">AI literacy</span><span class="tag">Primary</span></div>
+    <h3>UK primary students take an AI-literacy petition to Downing Street</h3>
+    <p>"AI Ambassadors" aged 10 from Portobello and Lingey House primary schools in Gateshead are taking a petition to Downing Street. They want AI literacy to be a bigger priority in schools. In class they practise spotting fakes, like a Roman centurion in Nike trainers. They'll meet AI Minister Kanishka Narayan. Their teachers want an AI-literacy framework published alongside England's new curriculum next year. It's a contrast with Australia, where ministers agreed this month to restrict student use of generative AI in primary schools.</p>
+    <blockquote>"It's important because we are the future, but the future is happening now." — Lydia, 10</blockquote>
+    <div class="pills"><a href="https://www.bbc.com/news/articles/ckz6q0gpdlywo" target="_blank" rel="noopener">BBC News</a><a href="https://ministers.education.gov.au/clare/digital-detox-schools-curriculum-reform-and-establishment-teaching-and-learning-commission" target="_blank" rel="noopener">Australian ministers (5 Nov)</a></div>
+  </article>
+  <article class="card">
+    <div class="tags"><span class="tag">UAE</span><span class="tag">Privacy</span><span class="tag">Parents</span></div>
+    <h3>UAE ministry: seven things students should never share with AI</h3>
+    <p>The UAE Ministry of Education's parents' guide to AI (reported 29 Nov) lists seven things students shouldn't enter into AI tools: personal information, school login details, ID numbers, photos, locations, private family information and sensitive school data. Parents should report three things to the school straight away: cyberbullying, hacking and misuse of data. The guide also recommends 12 tools for learning, including Claude, Gemini, ChatGPT, NotebookLM and Copilot.</p>
+    <div class="pills"><a href="https://gulfnews.com/uae/education/uae-schools-seven-types-of-information-students-should-never-share-with-ai-tools-1.500764823" target="_blank" rel="noopener">Gulf News</a></div>
+  </article>
+  <article class="card schools">
+    <div class="tags"><span class="tag sc">Schools</span></div>
+    <h3>🏫 For schools</h3>
+    <p>Students applying to US universities (international or VCE) should only trust College Board emails that send them to CollegeBoard.org, and should reset passwords there, not through a link. The Notion and Fireworks leak is a real example to use in staff PD: whatever goes into an AI chat can end up with the tool's suppliers. That's the reason behind Victoria's rule against putting student names, reports or contact details into AI tools. The UAE's "seven things not to share" list could easily become a student poster for 2027.</p>
+  </article>
+</section>
+
+<section id="onx" class="xgroup">
+  <h2>𝕏 On X</h2>
+  <h4>Claude</h4>
+  <article class="card"><p>Sholto Douglas (Anthropic) shared a five-part thread on his overnight Opus-vs-Neon repro. His summary: "very similar", with Claude slightly behind because of overcaution and a missed weight-sync bug. He offered to rerun it with the original author's exact setup. Posted 29 Nov, 8:10 am Melbourne time.</p>
+    <div class="pills"><a href="https://x.com/_sholtodouglas/status/2126785862591807890" target="_blank" rel="noopener">Thread on X</a><a href="https://x.com/_sholtodouglas/status/2126778914286759990" target="_blank" rel="noopener">"More careful, not less"</a></div></article>
+  <article class="card"><p>Edwin Arbus (Anthropic) followed up: the study's author added the larger rerun, the gap shrank from 25% to 7%, the word "sabotage" was taken out of the title, and Anthropic's own rerun showed similar performance once timeouts were excluded.</p>
+    <div class="pills"><a href="https://x.com/edwinarbus/status/2126821863745876405" target="_blank" rel="noopener">Edwin Arbus on X</a></div></article>
+  <h4>ChatGPT / OpenAI</h4>
+  <article class="card"><p>OpenAI's roon said Gemini "has a different speaking style than the other model families" and is probably "enjoying a honeymoon phase similar to how much people loved the Claude idiolect in early '26". @OpenAI and @ChatGPTapp posted nothing new.</p>
+    <div class="pills"><a href="https://x.com/tszzl/status/2126986206751936712" target="_blank" rel="noopener">roon on X</a></div></article>
+  <h4>Grok</h4>
+  <article class="card"><p>Elon Musk: "Give Grok Bot your hardest jobs, as though you had hired an exceptional employee." It had about 14k likes.</p>
+    <div class="pills"><a href="https://x.com/elonmusk/status/2126964230603612423" target="_blank" rel="noopener">Musk on X</a></div></article>
+  <article class="card"><p>Musk also said SpaceX's Colossus 2 cluster, which trains Grok, is being connected to the TVA grid "at half a megavolt", adding "almost a gigawatt of additional power". Posted 30 Nov, 5:32 am Melbourne time.</p>
+    <div class="pills"><a href="https://x.com/elonmusk/status/2127108500866126131" target="_blank" rel="noopener">Musk on X</a></div></article>
+  <h4>Notion</h4>
+  <article class="card"><p>Ian McClanan, reposted by @NotionHQ, shared holiday database ideas: a deliveries tracker for Black Friday parcels, a plant-care reminder, and a daily brief that brings up journal entries from the same day in past years.</p>
+    <div class="pills"><a href="https://x.com/IanMcclanan/status/2126778143247896757" target="_blank" rel="noopener">Post on X</a></div></article>
+  <article class="card"><p>Tip reposted by @NotionHQ: have AI agents log their work in a separate "Agent Tasks" database, not your team's Tasks database, so you can see what's done, what needs review and what's blocked.</p>
+    <div class="pills"><a href="https://x.com/NotionCoach/status/2126650888341041571" target="_blank" rel="noopener">NotionCoach on X</a></div></article>
+</section>
+
+<section id="gaps">
+  <h2>Gaps</h2>
+  <article class="card gaps">
+    <h3>What we didn't find today</h3>
+    <p class="s">It was a quiet US post-Thanksgiving weekend. There were no new launches from OpenAI, Anthropic, Meta, Microsoft or xAI, and @OpenAI, @ChatGPTapp, @AnthropicAI, @claudeai, @grok and @xai posted nothing new of note. There was nothing new from DeepSeek, Qwen, Kimi, Zhipu, ByteDance or Baidu either. Chatterfly hadn't launched when this was written, so details may change. There was no new Victorian or federal AI-in-schools announcement. Things I skipped: a "Frontier AI Standards Bureau" story about Google, OpenAI and Anthropic, which is going round again but dates from earlier reporting and is still unconfirmed; a Reuters piece on Chinese agents that "lie and scheme", which is from September; and claims about a "DeepSeekMath-V2" release, which I couldn't confirm as new.</p>
+  </article>
+</section>
+</main>
+
+<footer class="wrap">AI Briefing · Monday 30 November 2026 · Curated for JC<br>Audio narration: Microsoft neural voice (en-AU Natasha), generated for this page.</footer>
+
+<button id="top" aria-label="Back to top">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,r){return (r||document).querySelector(s);};
+  var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
+  var PD = [32.59, 58.13, 46.97, 32.45, 54.79, 48.55, 30.7, 44.28, 6.05], CD = [109.27, 41.38, 44.74, 49.63, 53.3, 42.89, 62.64, 47.76, 47.5, 37.61, 37.51, 22.75, 16.82, 17.09, 9.22, 16.22, 15.36, 13.08, 55.85];
+  var OFF = []; var TOTAL = PD.reduce(function(a,d,i){ OFF[i]=a; return a+d; },0);
+  function pad(n){ return (n<10?"0":"")+n; }
+  function fmt(t){ t=Math.max(0,Math.round(t)); return Math.floor(t/60)+":"+pad(t%60); }
+  function pfile(i){ return "audio/p"+pad(i+1)+".mp3"; }
+  function cfile(i){ return "audio/c"+pad(i+1)+".mp3"; }
+
+  /* ---------- theme ---------- */
+  var root = document.documentElement;
+  try{ var saved = localStorage.getItem("brief-theme"); if(saved) root.setAttribute("data-theme", saved);}catch(e){}
+  $("#theme").addEventListener("click", function(){
+    var cur = root.getAttribute("data-theme") ||
+      (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = cur === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try{ localStorage.setItem("brief-theme", next);}catch(e){}
+  });
+
+  /* ---------- reading time ---------- */
+  var words = ($("main").innerText || $("main").textContent).trim().split(/\s+/).length;
+  $("#rt").textContent = Math.max(1, Math.round(words/220)) + " min read";
+
+  /* ---------- back to top + active tab ---------- */
+  var topBtn = $("#top");
+  topBtn.addEventListener("click", function(){ window.scrollTo({top:0, behavior:"smooth"}); });
+  var tabs = $$("nav.tabs a");
+  var secs = tabs.map(function(a){ return document.getElementById(a.getAttribute("href").slice(1)); });
+  function onScroll(){
+    topBtn.classList.toggle("show", window.scrollY > 600);
+    var idx = -1;
+    secs.forEach(function(s,i){ if(s && s.getBoundingClientRect().top < 120) idx = i; });
+    tabs.forEach(function(a,i){
+      var on = i === idx;
+      if(on && !a.classList.contains("on")){ try{ a.parentNode.scrollTo({left:a.offsetLeft - 16, behavior:"smooth"}); }catch(e){} }
+      a.classList.toggle("on", on);
+    });
+  }
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+  /* ---------- elements ---------- */
+  var pp=$("#pp"), pstatus=$("#pstatus"), seek=$("#seek"), tcur=$("#tcur"), ttot=$("#ttot"), rateSel=$("#rate"), warn=$("#warn");
+  var paras = $$("#script p");
+  var cards = $$("main .card");
+  ttot.textContent = fmt(TOTAL);
+  try{ var r = localStorage.getItem("brief-rate"); if(r) rateSel.value = r; }catch(e){}
+  function rate(){ return parseFloat(rateSel.value) || 1; }
+
+  /* ---------- audio engine ---------- */
+  var audio = new Audio();
+  audio.preload = "auto";
+  try{ audio.preservesPitch = true; }catch(e){}
+  // state: mode "main" | "card" | null ; idx = paragraph or card index
+  var st = { mode:null, idx:0, playing:false, btn:null, pendingSeek:0, useSpeech:false };
+
+  function clearHL(){
+    $$(".reading").forEach(function(e){ e.classList.remove("reading"); });
+    $$(".say.on").forEach(function(b){ b.classList.remove("on","loading"); b.textContent = "🔊"; });
+  }
+  function hlPara(i){
+    paras.forEach(function(p,j){ p.classList.toggle("reading", j===i); });
+    if($("details.script").open && paras[i]){ try{ paras[i].scrollIntoView({block:"nearest",behavior:"smooth"}); }catch(e){} }
+  }
+  function ui(){
+    var mainPlaying = st.mode==="main" && st.playing;
+    pp.textContent = mainPlaying ? "❚❚" : "▶";
+    pp.setAttribute("aria-label", mainPlaying ? "Pause briefing" : "Listen to briefing");
+    if(st.mode==="main"){
+      pstatus.textContent = (st.playing?"Playing":"Paused") + " · paragraph " + (st.idx+1) + " of " + PD.length + (st.useSpeech?" · device voice":"");
+    }
+  }
+  function globalTime(){ return st.mode==="main" ? OFF[st.idx] + (st.useSpeech?0:(audio.currentTime||0)) : 0; }
+  function paintSeek(){
+    if(st.mode!=="main" || dragging) return;
+    var g = globalTime();
+    seek.value = Math.round(g / TOTAL * 1000);
+    tcur.textContent = fmt(g / 1);
+  }
+
+  function mediaSession(){
+    if(!("mediaSession" in navigator)) return;
+    try{
+      navigator.mediaSession.metadata = new MediaMetadata({title:"AI Briefing · Mon 30 Nov 2026", artist:"Curated for JC", album:"AI Briefing"});
+      navigator.mediaSession.setActionHandler("play", function(){ resume(); });
+      navigator.mediaSession.setActionHandler("pause", function(){ pause(); });
+      navigator.mediaSession.setActionHandler("previoustrack", function(){ jumpPara(st.idx-1); });
+      navigator.mediaSession.setActionHandler("nexttrack", function(){ jumpPara(st.idx+1); });
+    }catch(e){}
+  }
+
+  function playSrc(src, offset){
+    st.useSpeech = false;
+    audio.src = src;
+    st.pendingSeek = offset || 0;
+    audio.playbackRate = rate(); audio.defaultPlaybackRate = rate();
+    var p = audio.play();   // called synchronously inside the tap handler (iOS requirement)
+    if(p && p.catch) p.catch(function(err){
+      if(err && err.name === "NotAllowedError"){ st.playing=false; ui(); return; }
+      onAudioFail();
+    });
+  }
+  audio.addEventListener("loadedmetadata", function(){
+    if(st.pendingSeek){ try{ audio.currentTime = Math.min(st.pendingSeek, Math.max(0,audio.duration-0.2)); }catch(e){} st.pendingSeek = 0; }
+    audio.playbackRate = rate();
+  });
+  audio.addEventListener("play", function(){ audio.playbackRate = rate(); });
+  audio.addEventListener("timeupdate", paintSeek);
+  audio.addEventListener("ended", function(){
+    if(st.useSpeech) return;
+    if(st.mode==="main"){
+      if(st.idx < PD.length-1){ st.idx++; hlPara(st.idx); ui(); playSrc(pfile(st.idx), 0); }
+      else finish();
+    } else if(st.mode==="card"){ stop(); }
+  });
+  audio.addEventListener("error", function(){ if(st.mode && audio.getAttribute("src")) onAudioFail(); });
+  audio.addEventListener("pause", function(){ if(st.mode && !audio.ended && st.playing && !st.useSpeech && !switching){ st.playing=false; ui(); syncCardBtn(); } });
+  audio.addEventListener("playing", function(){ if(st.mode){ st.playing = true; ui(); } });
+  var switching = false;
+
+  function syncCardBtn(){
+    if(st.btn){ st.btn.classList.remove("loading"); st.btn.textContent = st.playing ? "■" : "▶"; }
+  }
+
+  function startMain(i, offset){
+    if(st.mode !== "main"){ stopAll(false); }
+    st.mode="main"; st.idx=Math.max(0,Math.min(PD.length-1,i)); st.playing=true;
+    hlPara(st.idx); ui(); mediaSession();
+    switching = true; playSrc(pfile(st.idx), offset||0); switching = false;
+  }
+  function jumpPara(i){ if(i<0||i>=PD.length) return; if(st.useSpeech){ speechMain(i); } else startMain(i,0); }
+  function pause(){
+    st.playing=false; if(st.useSpeech){ speechStop(); } else audio.pause(); ui(); syncCardBtn();
+  }
+  function resume(){
+    if(!st.mode){ startMain(0,0); return; }
+    if(st.useSpeech){ st.mode==="main" ? speechMain(st.idx) : null; return; }
+    st.playing=true; audio.playbackRate = rate();
+    var p = audio.play(); if(p&&p.catch) p.catch(function(){}); ui(); syncCardBtn();
+  }
+  function stopAll(resetUI){
+    switching = true; try{ audio.pause(); }catch(e){} switching = false;
+    speechStop();
+    st.mode=null; st.playing=false; st.btn=null; clearHL();
+    if(resetUI!==false){
+      pp.textContent="▶"; seek.value=0; tcur.textContent="0:00";
+      pstatus.textContent="Natural Australian voice · " + Math.floor(TOTAL/60) + " min " + Math.round(TOTAL%60) + " s";
+    }
+  }
+  function stop(){ stopAll(true); }
+  function finish(){ stopAll(true); seek.value=1000; tcur.textContent=fmt(TOTAL); pstatus.textContent="Finished · tap ▶ to listen again"; }
+
+  pp.addEventListener("click", function(){
+    if(st.mode==="main"){ st.playing ? pause() : resume(); } else startMain(0,0);
+  });
+  $("#stop").addEventListener("click", stop);
+  $("#prev").addEventListener("click", function(){ if(st.mode==="main"){ (!st.useSpeech && audio.currentTime>3) ? startMain(st.idx,0) : jumpPara(st.idx-1); } else startMain(0,0); });
+  $("#next").addEventListener("click", function(){ if(st.mode==="main") jumpPara(st.idx+1); else startMain(1,0); });
+  paras.forEach(function(p,i){ p.addEventListener("click", function(){ if(st.useSpeech && st.mode==="main") speechMain(i); else startMain(i,0); }); });
+
+  var dragging = false;
+  seek.addEventListener("input", function(){ dragging = true; tcur.textContent = fmt(seek.value/1000*TOTAL); });
+  seek.addEventListener("change", function(){
+    dragging = false;
+    var g = seek.value/1000*TOTAL, i = 0;
+    while(i < PD.length-1 && g >= OFF[i+1]) i++;
+    var off = g - OFF[i];
+    if(st.mode==="main" && i===st.idx && !st.useSpeech){ try{ audio.currentTime = off; }catch(e){} if(!st.playing) resume(); }
+    else if(st.useSpeech){ speechMain(i); }
+    else startMain(i, off);
+  });
+  rateSel.addEventListener("change", function(){
+    try{ localStorage.setItem("brief-rate", rateSel.value);}catch(e){}
+    audio.playbackRate = rate(); audio.defaultPlaybackRate = rate();
+    if(st.useSpeech && st.playing){ st.mode==="main" ? speechMain(st.idx) : null; }
+  });
+
+  /* per-card buttons */
+  cards.forEach(function(card, ci){
+    var b = document.createElement("button");
+    b.className="say"; b.type="button"; b.textContent="🔊"; b.setAttribute("aria-label","Listen to this story");
+    card.appendChild(b);
+    b.addEventListener("click", function(){
+      if(st.mode==="card" && st.btn===b){ st.playing ? pause() : resume(); return; }
+      stopAll(true);
+      st.mode="card"; st.idx=ci; st.btn=b; st.playing=true;
+      card.classList.add("reading"); b.classList.add("on","loading"); b.textContent="■";
+      switching = true; playSrc(cfile(ci), 0); switching = false;
+    });
+  });
+  audio.addEventListener("playing", function(){ if(st.btn){ st.btn.classList.remove("loading"); st.btn.textContent="■"; } });
+
+  /* ---------- fallback: device speech ---------- */
+  var synth = window.speechSynthesis, canSpeak = !!(synth && window.SpeechSynthesisUtterance), voices = [], tok = 0;
+  function rank(v){ var l=(v.lang||"").replace("_","-").toLowerCase(), n=(v.name||"").toLowerCase(), s=0;
+    if(l.indexOf("en-au")===0) s+=300; else if(l.indexOf("en-gb")===0) s+=200; else if(l.indexOf("en-us")===0) s+=150; else if(l.indexOf("en")===0) s+=100; else return -1;
+    if(/natural|neural|premium|enhanced|siri|google|online/.test(n)) s+=50; return s; }
+  function loadVoices(){ if(!canSpeak) return; var l=synth.getVoices()||[]; voices=l.filter(function(v){return rank(v)>=0;}).sort(function(a,b){return rank(b)-rank(a);}); }
+  if(canSpeak){ loadVoices(); try{ synth.onvoiceschanged = loadVoices; }catch(e){} }
+  function chunk(text){
+    var parts = text.match(/[^.!?…]+[.!?…]+["”’)]*\s*|[^.!?…]+$/g) || [text], out=[];
+    parts.forEach(function(p){ p=p.trim(); while(p.length>220){ var c=p.lastIndexOf(" ",220); if(c<1)c=220; out.push(p.slice(0,c)); p=p.slice(c).trim(); } if(p) out.push(p); });
+    return out;
+  }
+  function speechStop(){ tok++; if(canSpeak) synth.cancel(); }
+  function speakList(list, done){
+    var my = ++tok, k = 0;
+    (function nx(){
+      if(my!==tok) return;
+      if(k>=list.length){ done && done(); return; }
+      var u = new SpeechSynthesisUtterance(list[k]); var v = voices[0];
+      if(v){ u.voice=v; u.lang=v.lang; } else u.lang="en-AU";
+      u.rate = rate();
+      u.onend = function(){ if(my!==tok) return; k++; nx(); };
+      u.onerror = function(e){ if(my!==tok) return; if(e && (e.error==="interrupted"||e.error==="canceled")) return; k++; setTimeout(nx,50); };
+      synth.speak(u);
+    })();
+  }
+  function speechMain(i){
+    if(!canSpeak){ return; }
+    synth.cancel(); st.mode="main"; st.idx=i; st.playing=true; st.useSpeech=true; hlPara(i); ui(); paintSeekSpeech();
+    speakList(chunk(paras[i].textContent.trim()), function(){ if(st.idx < PD.length-1) speechMain(st.idx+1); else finish(); });
+  }
+  function paintSeekSpeech(){ seek.value = Math.round(OFF[st.idx]/TOTAL*1000); tcur.textContent = fmt(OFF[st.idx]); }
+  function onAudioFail(){
+    if(st.useSpeech || !st.mode) return;
+    if(!canSpeak){ warn.textContent = "Sorry, the audio couldn't load. Check your connection and try again."; warn.style.display="block"; stop(); return; }
+    warn.textContent = "Audio couldn't load, so your device's voice is reading instead."; warn.style.display="block";
+    if(st.mode==="main"){ speechMain(st.idx); }
+    else {
+      var card = cards[st.idx]; var parts=[];
+      $$("h3, p, blockquote", card).forEach(function(el){ var t=el.textContent.trim(); if(t) parts.push(t); });
+      st.useSpeech = true; synth.cancel();
+      speakList(chunk(parts.join(" ").replace(/🏫\s*/g,"")), function(){ stop(); });
+    }
+  }
+  window.addEventListener("pagehide", function(){ if(canSpeak) synth.cancel(); });
+})();
+
+</script>
+</body>
+</html>
