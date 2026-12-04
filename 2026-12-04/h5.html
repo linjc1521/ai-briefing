@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="en-AU" data-lang="en">
+<html lang="en-AU" data-lang="en" data-fs="m">
 <head>
+<script>try{var _fs=localStorage.getItem("brief-fs");if(_fs==="s"||_fs==="l")document.documentElement.setAttribute("data-fs",_fs);}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0c11">
@@ -13,14 +14,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
+  --fs:1;
   --bg:#0b0c11; --ink:#f4f1ea; --muted:#9aa0ad; --line:rgba(255,255,255,.1);
   --accent:#8b9cff; --paper:rgba(255,255,255,.06);
   --bar-h:76px; --top-h:52px;
   --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html[data-fs="s"]{--fs:.9}html[data-fs="l"]{--fs:1.12}
 html,body{margin:0;height:100%;background:#050508;color:var(--ink);
-  font:15px/1.5 Outfit,Inter,system-ui,sans-serif;overflow:hidden}
+  font-size:calc(15px * var(--fs));line-height:1.5;font-family:Outfit,Inter,system-ui,sans-serif;overflow:hidden}
 html[data-lang="zh"] body{font-family:"Noto Sans SC",Outfit,system-ui,sans-serif;line-height:1.65}
 a{color:inherit;text-decoration:none}
 a.cta,a.src,a.full{text-decoration:none}
@@ -36,6 +39,9 @@ button{font:inherit;color:inherit}
   padding:calc(8px + var(--safe-t)) 14px 0;display:flex;align-items:center;gap:8px;
   background:linear-gradient(to bottom,rgba(11,12,17,.92) 55%,rgba(11,12,17,0));
   font-size:12px;font-weight:600}
+.fsbtn{flex:none;display:inline-flex;align-items:center;gap:2px;height:28px;padding:0 8px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;font:800 12px/1 Outfit,system-ui,sans-serif;letter-spacing:.02em}
+.fsbtn span{font-size:10px;font-weight:700;color:var(--muted)}
+.fsbtn:active{transform:scale(.96)}
 .langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;height:28px;flex:none}
 .langsw button{border:0;background:transparent;color:var(--muted);padding:0 10px;min-width:40px;cursor:pointer;font-size:11px;font-weight:700;letter-spacing:.04em}
 .langsw button.on{background:#f4f1ea;color:#111}
@@ -59,55 +65,58 @@ button{font:inherit;color:inherit}
   font-size:140px;font-weight:800;letter-spacing:-.06em;line-height:.8;
   color:color-mix(in srgb,var(--accent) 22%, transparent);pointer-events:none;user-select:none}
 .inner{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;min-height:0}
+.inner.scroll{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding-right:2px}
+.inner.scroll::-webkit-scrollbar{width:3px}
+.inner.scroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.28);border-radius:3px}
 .badge{display:inline-flex;align-self:flex-start;gap:6px;align-items:center;
-  font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  font-size:calc(10px * var(--fs));font-weight:700;letter-spacing:.12em;text-transform:uppercase;
   color:var(--accent);background:color-mix(in srgb,var(--accent) 14%, transparent);
   border:1px solid color-mix(in srgb,var(--accent) 32%, transparent);
   border-radius:999px;padding:4px 10px;margin-bottom:12px}
 html[data-lang="zh"] .badge{letter-spacing:.06em;text-transform:none}
 h1,h2{font-family:"Instrument Serif",Georgia,"Noto Serif SC",serif;font-weight:400;letter-spacing:-.02em;margin:0 0 10px;line-height:1.15}
 html[data-lang="zh"] h1,html[data-lang="zh"] h2{font-family:"Noto Sans SC",Outfit,sans-serif;font-weight:700;letter-spacing:0;line-height:1.28}
-h1{font-size:clamp(32px,8.4vw,42px)}
-h2{font-size:clamp(23px,6.2vw,30px)}
-.dek{color:#d5d1c8;font-size:14.5px;line-height:1.5;margin:0 0 14px}
-.date{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 8px}
+h1{font-size:clamp(calc(32px * var(--fs)),8.4vw,calc(42px * var(--fs)))}
+h2{font-size:clamp(calc(23px * var(--fs)),6.2vw,calc(30px * var(--fs)))}
+.dek{color:#d5d1c8;font-size:calc(14.5px * var(--fs));line-height:1.5;margin:0 0 14px}
+.date{font-size:calc(12px * var(--fs));letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 8px}
 html[data-lang="zh"] .date{letter-spacing:.08em;text-transform:none}
 .pills{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 18px}
-.pill{font-size:11px;font-weight:600;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:#ddd;background:rgba(255,255,255,.04)}
+.pill{font-size:calc(11px * var(--fs));font-weight:600;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:#ddd;background:rgba(255,255,255,.04)}
 .stat{display:flex;align-items:baseline;gap:10px;margin:4px 0 14px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stat b{font-size:clamp(36px,10vw,48px);font-weight:800;letter-spacing:-.04em;line-height:.9;color:var(--accent)}
-.stat span{font-size:12px;color:var(--muted);font-weight:500;max-width:14em;line-height:1.35}
+.stat b{font-size:clamp(calc(36px * var(--fs)),10vw,calc(48px * var(--fs)));font-weight:800;letter-spacing:-.04em;line-height:.9;color:var(--accent)}
+.stat span{font-size:calc(12px * var(--fs));color:var(--muted);font-weight:500;max-width:14em;line-height:1.35}
 .pts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;flex:1}
-.pts li{position:relative;padding-left:16px;font-size:13.5px;color:#e8e5de;line-height:1.45}
+.pts li{position:relative;padding-left:16px;font-size:calc(13.5px * var(--fs));color:#e8e5de;line-height:1.45}
 .pts li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;
   background:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%, transparent)}
-html[data-lang="zh"] .pts li{font-size:13.5px;line-height:1.55}
+html[data-lang="zh"] .pts li{font-size:calc(13.5px * var(--fs));line-height:1.55}
 .quote{margin:8px 0 14px;padding:10px 0 10px 14px;border-left:2px solid var(--accent);
-  font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:18px;line-height:1.3;color:#f0ece3}
-html[data-lang="zh"] .quote{font-family:"Noto Sans SC",sans-serif;font-style:normal;font-weight:500;font-size:16px}
+  font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:calc(18px * var(--fs));line-height:1.3;color:#f0ece3}
+html[data-lang="zh"] .quote{font-family:"Noto Sans SC",sans-serif;font-style:normal;font-weight:500;font-size:calc(16px * var(--fs))}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:14px}
-.src{font-size:11px;font-weight:650;text-decoration:none;padding:6px 10px;border-radius:999px;
+.src{font-size:calc(11px * var(--fs));font-weight:650;text-decoration:none;padding:6px 10px;border-radius:999px;
   background:rgba(255,255,255,.07);border:1px solid var(--line);color:#eee}
 .src:active{transform:scale(.97)}
 .listen{margin-left:auto;border:0;cursor:pointer;background:var(--accent);color:#0b0c11;
-  font-weight:700;font-size:12px;border-radius:999px;padding:8px 12px;display:inline-flex;gap:6px;align-items:center}
+  font-weight:700;font-size:calc(12px * var(--fs));border-radius:999px;padding:8px 12px;display:inline-flex;gap:6px;align-items:center}
 .listen:active{transform:scale(.97)}
-.cta{border:0;cursor:pointer;background:#f4f1ea;color:#111;font-weight:700;font-size:15px;
+.cta{border:0;cursor:pointer;background:#f4f1ea;color:#111;font-weight:700;font-size:calc(15px * var(--fs));
   border-radius:999px;padding:13px 22px;display:inline-flex;gap:8px;align-items:center;align-self:flex-start}
 .cta.ghost{background:transparent;color:#f4f1ea;border:1px solid var(--line)}
 .cta:active{transform:scale(.97)}
-.hint{margin-top:auto;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--muted);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding-top:8px}
+.hint{margin-top:auto;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--muted);font-size:calc(11px * var(--fs));letter-spacing:.12em;text-transform:uppercase;padding-top:8px}
 html[data-lang="zh"] .hint{letter-spacing:.08em;text-transform:none}
 .chev{width:18px;height:18px;border-right:2px solid #aaa;border-bottom:2px solid #aaa;transform:rotate(45deg);
   animation:bob 1.6s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:rotate(45deg) translate(-3px,-3px);opacity:.4}50%{transform:rotate(45deg) translate(2px,2px);opacity:1}}
 .recap{display:flex;flex-direction:column;gap:8px;margin:4px 0 12px}
-.recap p{margin:0;font-size:14px;color:#e8e5de}
+.recap p{margin:0;font-size:calc(14px * var(--fs));color:#e8e5de}
 .recap p i{font-style:normal;color:var(--accent);margin-right:6px}
-.gaps{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.5}
-.xitem{padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px;color:#e8e5de}
+.gaps{font-size:calc(12px * var(--fs));color:var(--muted);margin:0 0 14px;line-height:1.5}
+.xitem{padding:8px 0;border-bottom:1px solid var(--line);font-size:calc(13.5px * var(--fs));color:#e8e5de}
 .xitem:first-child{border-top:1px solid var(--line)}
-.xitem b{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:3px;font-weight:700}
+.xitem b{display:block;font-size:calc(10px * var(--fs));letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:3px;font-weight:700}
 html[data-lang="zh"] .xitem b{letter-spacing:.04em;text-transform:none}
 /* entrance */
 .reveal{opacity:0;transform:translateY(18px)}
@@ -152,6 +161,7 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
       <button type="button" data-l="en" aria-pressed="true">EN</button>
       <button type="button" data-l="zh" aria-pressed="false">中文</button>
     </div>
+    <button type="button" class="fsbtn" id="fsbtn" aria-label="Font size: Medium" title="Font size">Aa <span id="fslabel">M</span></button>
     <span id="count">01 / 14</span>
     <a class="full" href="./" data-zh="完整版">Full view</a>
   </header>
@@ -443,6 +453,30 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
 (function(){
   "use strict";
   var TRACKS = {"en":{"src":"audio()/briefing-en.mp3","dur":327.16},"zh":{"src":"audio()/briefing-zh.mp3","dur":343.25}};
+
+  /* ---------- font size (shared key: brief-fs) ---------- */
+  var FS = ["s","m","l"];
+  var FS_SHORT = {en:{s:"S",m:"M",l:"L"}, zh:{s:"小",m:"中",l:"大"}};
+  var FS_LONG = {en:{s:"Small",m:"Medium",l:"Large"}, zh:{s:"小",m:"中",l:"大"}};
+  var fs = "m";
+  try{ var fsv = localStorage.getItem("brief-fs"); if(FS.indexOf(fsv)>=0) fs=fsv; }catch(e){}
+  function paintFs(){
+    var short = FS_SHORT[lang][fs], long = FS_LONG[lang][fs];
+    var lab = $("#fslabel"); if(lab) lab.textContent = short;
+    var btn = $("#fsbtn"); if(btn){
+      var prefix = lang==="zh" ? "字体大小：" : "Font size: ";
+      btn.setAttribute("aria-label", prefix + long);
+      btn.setAttribute("title", prefix + long);
+    }
+  }
+  function setFs(v, save){
+    fs = (FS.indexOf(v)>=0) ? v : "m";
+    document.documentElement.setAttribute("data-fs", fs);
+    if(save){ try{ localStorage.setItem("brief-fs", fs); }catch(e){} }
+    paintFs();
+    if(typeof fitSlides==="function"){ requestAnimationFrame(function(){ fitSlides(); }); }
+  }
+  function cycleFs(){ setFs(FS[(FS.indexOf(fs)+1)%FS.length], true); }
   var UI = {
     en:{play:"Play",pause:"Pause",copied:"Link copied",title:"AI Briefing · Fri 4 Dec 2026",voice:"Audio briefing · Gemini Puck"},
     zh:{play:"播放",pause:"暂停",copied:"链接已复制",title:"AI 简报 · 2026年12月4日 周五",voice:"语音简报 · Gemini Puck"}
@@ -450,6 +484,21 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
   var $ = function(s,r){return (r||document).querySelector(s);};
   var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
   var deck = $("#deck"), slides = $$(".slide"), N = slides.length;
+
+  function fitSlides(){
+    var bar=$("#abar"), barTop=bar?bar.getBoundingClientRect().top:window.innerHeight;
+    slides.forEach(function(s){
+      var inn=s.querySelector(".inner"); if(!inn) return;
+      var sr=s.getBoundingClientRect();
+      if(sr.bottom < 80 || sr.top > barTop - 20) return;
+      inn.classList.remove("scroll");
+      void inn.offsetHeight;
+      var last=inn.lastElementChild;
+      var need=last && last.getBoundingClientRect().bottom > barTop - 8;
+      inn.classList.toggle("scroll", !!need);
+    });
+  }
+
   var lang = "en";
   try{ var sl = localStorage.getItem("brief-lang"); if(sl==="zh"||sl==="en") lang=sl; }catch(e){}
   var zhEls = $$("[data-zh]");
@@ -477,9 +526,13 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
     try{ audios.en.pause(); audios.zh.pause(); audios.en.currentTime=0; audios.zh.currentTime=0; }catch(e){}
     st.playing=false; ui();
     paintTimes();
+    paintFs();
+    if(typeof fitSlides==="function") requestAnimationFrame(fitSlides);
     $("#pp").setAttribute("aria-label", T("play"));
   }
   $$("#langsw button").forEach(function(b){ b.addEventListener("click", function(){ setLang(b.getAttribute("data-l"), true); }); });
+  $("#fsbtn").addEventListener("click", cycleFs);
+  setFs(fs, false);
 
   /* tones */
   slides.forEach(function(s){ s.style.setProperty("--accent", s.getAttribute("data-tone")||"#8b9cff"); });
@@ -497,6 +550,7 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
       if(e.isIntersecting && e.intersectionRatio>0.55){
         e.target.classList.add("on");
         paintIdx(slides.indexOf(e.target));
+        fitSlides();
       } else if(e.intersectionRatio<0.35){
         e.target.classList.remove("on");
       }
@@ -504,6 +558,8 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
   },{root:deck, threshold:[0.35,0.55,0.8]});
   slides.forEach(function(s){ io.observe(s); });
   slides[0].classList.add("on"); paintIdx(0);
+  setTimeout(fitSlides, 50);
+  window.addEventListener("resize", function(){ requestAnimationFrame(fitSlides); });
 
   /* keyboard + wheel */
   function go(d){
@@ -518,6 +574,12 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
   });
   var wlock=false;
   deck.addEventListener("wheel", function(e){
+    var inn=e.target.closest && e.target.closest(".inner.scroll");
+    if(inn){
+      var atTop=inn.scrollTop<=0 && e.deltaY<0;
+      var atBot=inn.scrollTop+inn.clientHeight>=inn.scrollHeight-1 && e.deltaY>0;
+      if(!atTop && !atBot) return;
+    }
     if(Math.abs(e.deltaY)<18) return;
     e.preventDefault();
     if(wlock) return;
