@@ -11,7 +11,8 @@
 <meta name="description" content="Mobile H5 briefing for Saturday 5 December 2026, with Gemini voice in English and Chinese.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{
   --fs:1;
@@ -28,33 +29,35 @@ html[data-lang="zh"] body{font-family:"Noto Sans SC",Outfit,system-ui,sans-serif
 a{color:inherit;text-decoration:none}
 a.cta,a.src,a.full{text-decoration:none}
 button{font:inherit;color:inherit}
-.stage{height:100dvh;display:flex;justify-content:center;background:
+.stage{height:100vh;height:100dvh;display:flex;justify-content:center;background:
   radial-gradient(1200px 600px at 50% -10%,#1a1c2a,transparent 60%),#050508}
-.phone{width:100%;max-width:430px;height:100dvh;position:relative;background:var(--bg);
+.phone{width:100%;max-width:430px;height:100vh;height:100dvh;position:relative;background:var(--bg);
   box-shadow:0 0 0 1px rgba(255,255,255,.06),0 30px 80px rgba(0,0,0,.55);overflow:hidden}
+html.nodvh .stage,html.nodvh .phone{height:var(--app-h,100vh)}
 /* progress + header */
 #prog{position:absolute;left:0;right:0;top:0;height:3px;z-index:40;background:rgba(255,255,255,.08)}
 #prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .35s ease}
 .top{position:absolute;left:0;right:0;top:3px;z-index:40;height:calc(var(--top-h) + var(--safe-t));
   padding:calc(8px + var(--safe-t)) 14px 0;display:flex;align-items:center;gap:8px;
   background:linear-gradient(to bottom,rgba(11,12,17,.92) 55%,rgba(11,12,17,0));
-  font-size:12px;font-weight:600}
+  font-size:12px;font-weight:600;pointer-events:none}
+.top button,.top a,#count{pointer-events:auto}
 .fsbtn{flex:none;display:inline-flex;align-items:center;gap:2px;height:28px;padding:0 8px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;font:800 12px/1 Outfit,system-ui,sans-serif;letter-spacing:.02em}
 .fsbtn span{font-size:10px;font-weight:700;color:var(--muted)}
 .fsbtn:active{transform:scale(.96)}
 .langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;height:28px;flex:none}
 .langsw button{border:0;background:transparent;color:var(--muted);padding:0 10px;min-width:40px;cursor:pointer;font-size:11px;font-weight:700;letter-spacing:.04em}
 .langsw button.on{background:#f4f1ea;color:#111}
-#count{margin-left:auto;font-variant-numeric:tabular-nums;letter-spacing:.08em;color:var(--muted);font-size:11px}
+#count{cursor:pointer;padding:8px 4px;margin-left:auto;font-variant-numeric:tabular-nums;letter-spacing:.08em;color:var(--muted);font-size:11px}
 .full{flex:none;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:var(--ink);font-size:11px;font-weight:600;white-space:nowrap}
 .full:active{transform:scale(.97)}
 /* deck */
-.deck{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth;
-  -webkit-overflow-scrolling:touch;overscroll-behavior:none;scrollbar-width:none}
+.deck{height:100%;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;
+  -webkit-overflow-scrolling:touch;overscroll-behavior:none;touch-action:pan-y;scrollbar-width:none}
 .deck::-webkit-scrollbar{display:none}
-.slide{position:relative;height:100%;min-height:100%;scroll-snap-align:start;scroll-snap-stop:always;
+.slide{position:relative;height:100%;min-height:100%;flex:none;background:var(--bg);scroll-snap-align:start;scroll-snap-stop:always;
   overflow:hidden;display:flex;flex-direction:column;
-  padding:calc(var(--top-h) + var(--safe-t) + 10px) 22px calc(var(--bar-h) + var(--safe-b) + 14px);
+  padding:calc(var(--top-h) + var(--safe-t) + 10px) 34px calc(var(--bar-h) + var(--safe-b) + 14px) 22px;
   background:
     radial-gradient(80% 60% at 110% -10%, color-mix(in srgb,var(--accent) 28%, transparent), transparent 55%),
     radial-gradient(60% 50% at -20% 110%, color-mix(in srgb,var(--accent) 14%, transparent), transparent 50%),
@@ -65,7 +68,7 @@ button{font:inherit;color:inherit}
   font-size:140px;font-weight:800;letter-spacing:-.06em;line-height:.8;
   color:color-mix(in srgb,var(--accent) 22%, transparent);pointer-events:none;user-select:none}
 .inner{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;min-height:0}
-.inner.scroll{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding-right:2px}
+.inner.scroll{overflow-y:auto;overscroll-behavior-y:auto;-webkit-overflow-scrolling:touch;padding-right:2px}
 .inner.scroll::-webkit-scrollbar{width:3px}
 .inner.scroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.28);border-radius:3px}
 .badge{display:inline-flex;align-self:flex-start;gap:6px;align-items:center;
@@ -137,7 +140,11 @@ html[data-lang="zh"] .xitem b{letter-spacing:.04em;text-transform:none}
 .abar{position:absolute;left:0;right:0;bottom:0;z-index:40;
   padding:8px 14px calc(8px + var(--safe-b));background:rgba(14,15,20,.88);
   backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
-  border-top:1px solid var(--line);display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center}
+  border-top:1px solid var(--line);display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;pointer-events:none}
+.abar button,.abar input{pointer-events:auto}
+.navbtns{position:absolute;right:3px;top:50%;transform:translateY(-50%);z-index:41;display:flex;flex-direction:column;gap:10px}
+.navbtns button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:rgba(11,12,17,.55);color:#f4f1ea;font-size:15px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0;opacity:.8}
+.navbtns button:active{transform:scale(.92)}.navbtns button[disabled]{opacity:.18;pointer-events:none}
 #pp{width:44px;height:44px;border-radius:50%;border:0;background:#f4f1ea;color:#111;font-size:16px;cursor:pointer;display:grid;place-items:center}
 #pp:active{transform:scale(.96)}
 .meta b{display:block;font-size:12px;font-weight:650}
@@ -444,6 +451,7 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
     </div>
     <button class="spd" id="spd" type="button">1×</button>
   </div>
+  <div class="navbtns" id="navbtns"><button type="button" id="navUp" aria-label="Previous slide">↑</button><button type="button" id="navDn" aria-label="Next slide">↓</button></div>
   <audio id="aud-en" preload="auto" playsinline src="audio/briefing-en.mp3"></audio>
   <audio id="aud-zh" preload="auto" playsinline src="audio/briefing-zh.mp3"></audio>
   <div class="toast" id="toast"></div>
@@ -486,18 +494,26 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
   var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
   var deck = $("#deck"), slides = $$(".slide"), N = slides.length;
 
+  var FSV = {s:.9,m:1,l:1.12};
   function fitSlides(){
-    var bar=$("#abar"), barTop=bar?bar.getBoundingClientRect().top:window.innerHeight;
+    /* Make every slide's content fit between header and audio bar by shrinking text a little (down to ~75%);
+       only if it still doesn't fit does the slide scroll internally (and that hands off to the next slide at its edge). */
+    var base = FSV[fs] || 1;
     slides.forEach(function(s){
       var inn=s.querySelector(".inner"); if(!inn) return;
-      var sr=s.getBoundingClientRect();
-      if(sr.bottom < 80 || sr.top > barTop - 20) return;
       inn.classList.remove("scroll");
-      void inn.offsetHeight;
-      var last=inn.lastElementChild;
-      var need=last && last.getBoundingClientRect().bottom > barTop - 8;
-      inn.classList.toggle("scroll", !!need);
+      s.style.removeProperty("--fs");
+      if(inn.clientHeight<60) return;
+      function over(){ var last=inn.lastElementChild; return last && (last.offsetTop+last.offsetHeight) > inn.clientHeight+1; }
+      var k=1;
+      while(over() && k>0.76){ k=Math.round((k-0.04)*100)/100; s.style.setProperty("--fs", String(Math.round(base*k*1000)/1000)); }
+      if(over()) inn.classList.add("scroll");
     });
+    resnap();
+  }
+  function resnap(){
+    var h=deck.clientHeight; if(!h) return;
+    if(Math.abs(deck.scrollTop - idx*h) > 1){ deck.scrollTop = idx*h; }
   }
 
   var lang = "en";
@@ -545,13 +561,13 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
     $("#count").textContent = pad(i+1)+" / "+pad(N);
     $("#prog i").style.width = ((i)/(N-1)*100)+"%";
     document.documentElement.style.setProperty("--accent", slides[i].getAttribute("data-tone")||"#8b9cff");
+    var u=$("#navUp"), d=$("#navDn"); if(u) u.disabled=(i<=0); if(d) d.disabled=(i>=N-1);
   }
   var io = new IntersectionObserver(function(ents){
     ents.forEach(function(e){
       if(e.isIntersecting && e.intersectionRatio>0.55){
         e.target.classList.add("on");
         paintIdx(slides.indexOf(e.target));
-        fitSlides();
       } else if(e.intersectionRatio<0.35){
         e.target.classList.remove("on");
       }
@@ -560,14 +576,40 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
   slides.forEach(function(s){ io.observe(s); });
   slides[0].classList.add("on"); paintIdx(0);
   setTimeout(fitSlides, 50);
-  window.addEventListener("resize", function(){ requestAnimationFrame(fitSlides); });
+  window.addEventListener("resize", function(){ setAppH(); requestAnimationFrame(fitSlides); });
+  window.addEventListener("orientationchange", function(){ setTimeout(function(){ setAppH(); fitSlides(); }, 250); });
+  if(document.fonts && document.fonts.ready){ document.fonts.ready.then(function(){ fitSlides(); }); }
+  window.addEventListener("load", function(){ fitSlides(); });
+  /* old in-app browsers (e.g. WeChat on older iOS) have no dvh: size the stage from innerHeight instead */
+  function setAppH(){
+    var ok=false; try{ ok = window.CSS && CSS.supports && CSS.supports("height","100dvh"); }catch(e){}
+    if(ok) return;
+    document.documentElement.classList.add("nodvh");
+    document.documentElement.style.setProperty("--app-h", window.innerHeight+"px");
+  }
+  setAppH();
+  /* backup for the progress/counter: derive the slide from the scroll position */
+  var stimer=null;
+  deck.addEventListener("scroll", function(){
+    if(stimer) return;
+    stimer=setTimeout(function(){
+      stimer=null; var h=deck.clientHeight||1; var i=Math.max(0,Math.min(N-1,Math.round(deck.scrollTop/h)));
+      if(i!==idx){ paintIdx(i); slides[i].classList.add("on"); }
+    },80);
+  },{passive:true});
 
   /* keyboard + wheel */
-  function go(d){
-    var n=Math.max(0,Math.min(N-1,idx+d));
-    slides[n].scrollIntoView({behavior:"smooth",block:"start"});
+  function goTo(n){
+    n=Math.max(0,Math.min(N-1,n));
+    var top=n*deck.clientHeight;
+    try{ deck.scrollTo({top:top, behavior:"smooth"}); }catch(e){ deck.scrollTop=top; }
   }
+  function go(d){ goTo(idx+d); }
+  $("#navUp").addEventListener("click", function(){ go(-1); });
+  $("#navDn").addEventListener("click", function(){ go(1); });
+  $("#count").addEventListener("click", function(){ goTo(idx>=N-1 ? 0 : idx+1); });
   window.addEventListener("keydown", function(e){
+    if(e.target && /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
     if(e.key==="ArrowDown"||e.key==="PageDown"){ e.preventDefault(); go(1); }
     if(e.key==="ArrowUp"||e.key==="PageUp"){ e.preventDefault(); go(-1); }
     if(e.key==="Home"){ e.preventDefault(); go(-idx); }
