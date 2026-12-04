@@ -1,15 +1,16 @@
 <!DOCTYPE html>
-<html lang="en-AU" data-fs="m">
+
+<html data-fs="m" lang="en-AU">
 <head>
 <script>try{var _fs=localStorage.getItem("brief-fs");if(_fs==="s"||_fs==="l")document.documentElement.setAttribute("data-fs",_fs);}catch(e){}</script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
 <title>AI Briefing · Sat 5 Dec 2026</title>
-<meta name="description" content="AI briefing for Saturday 5 December 2026, with audio.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta content="AI briefing for Saturday 5 December 2026, with Gemini voice in English and Chinese. 2026年12月5日 AI 简报，中英双语语音。" name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{--fs:1;
   --bg:#f6f3ee;--paper:#ffffff;--ink:#16181d;--muted:#5d6370;--line:#e4dfd6;
@@ -119,47 +120,54 @@ footer{color:var(--muted);font-size:calc(13px * var(--fs));text-align:center;pad
 html[data-fs="s"]{--fs:.9}html[data-fs="l"]{--fs:1.15}
 .topbtns{display:flex;align-items:center;gap:8px;flex:none}
 .fsbtn{display:inline-flex;align-items:center;gap:3px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;height:34px;padding:0 9px;cursor:pointer;font:800 13px/1 Inter,system-ui,sans-serif;letter-spacing:.02em}.fsbtn span{font-size:11px;font-weight:700;color:var(--muted)}.fsbtn:active{transform:scale(.96)}
+
+.langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;background:var(--paper);overflow:hidden;height:34px}
+.langsw button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:13px;font-weight:700;letter-spacing:0;padding:0 13px;min-width:48px;cursor:pointer;text-transform:none;white-space:nowrap}
+.langsw button.on{background:var(--ink);color:var(--bg)}
+.card h3{margin-right:0}.xgroup .card p{margin-right:0}
+html[data-lang="zh"] body{font-family:Inter,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;line-height:1.75}
+html[data-lang="zh"] .mast .lede,html[data-lang="zh"] h2{font-family:"Songti SC","Noto Serif CJK SC",Fraunces,Georgia,serif}
+html[data-lang="zh"] .tag,html[data-lang="zh"] .kicker,html[data-lang="zh"] .xgroup h4,html[data-lang="zh"] .mast-top{text-transform:none;letter-spacing:.02em}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <header class="mast wrap" id="masthead">
-  <div class="mast-top">
-    <span>Sat 5 Dec 2026 · <span id="rt">— min read</span></span>
-    <div class="topbtns"><button type="button" class="fsbtn" id="fsbtn" aria-label="Font size: Medium" title="Font size: Medium">Aa <span id="fslabel">M</span></button><button class="iconbtn" id="theme" aria-label="Toggle light or dark mode" title="Light / dark">◐</button></div>
-  </div>
-  <h1>AI <span>Briefing</span></h1>
-  <div class="sub">Curated for JC · Saturday edition</div>
-  <p class="lede"><b>DeepSeek says its most powerful models may not be open-sourced.</b> China's best-known open-weight lab publishes its first safety framework. Also: Anthropic shares its loss curve, OpenAI's California deal, Gemini 4 Neon in Search, Copilot Code, open-weight Qwen 4, a Douyin CLI for AI agents, and new AI-in-school rules from Korea and Europe.</p>
-
-  <div class="player" id="player">
-    <div class="player-row">
-      <button class="play" id="pp" aria-label="Listen to briefing">▶</button>
-      <div class="pinfo">
-        <b>Listen to briefing</b>
-        <small id="pstatus">Natural Australian voice · 7 min 1 s</small>
-      </div>
-    </div>
-    <div class="seekrow">
-      <span id="tcur">0:00</span>
-      <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="Seek">
-      <span id="ttot">7:01</span>
-    </div>
-    <div class="controls">
-      <button class="ghost" id="prev" aria-label="Previous paragraph">⏮</button>
-      <button class="ghost" id="next" aria-label="Next paragraph">⏭</button>
-      <button class="ghost" id="stop">■ Stop</button>
-      <label>Speed
-        <select id="rate">
-          <option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option>
-          <option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option>
-        </select>
-      </label>
-    </div>
-    <div class="vnote">🎙️ Voice: Natasha · Australian neural voice</div>
-    <div class="warn" id="warn"></div>
-    <details class="script">
-      <summary>Read along with the script (tap a paragraph to start there)</summary>
-      <div id="script">
+<div class="mast-top">
+<span><span data-zh="2026年12月5日 周六">Sat 5 Dec 2026</span> · <span id="rt">— min read</span></span>
+<div class="topbtns"><div aria-label="Language" class="langsw" id="langsw" role="group"><button aria-pressed="true" data-l="en" type="button">EN</button><button aria-pressed="false" data-l="zh" type="button">中文</button></div><button aria-label="Font size: Medium" class="fsbtn" id="fsbtn" title="Font size: Medium" type="button">Aa <span id="fslabel">M</span></button><button aria-label="Toggle light or dark mode" class="iconbtn" id="theme" title="Light / dark">◐</button></div>
+</div>
+<h1>AI <span>Briefing</span></h1>
+<div class="sub" data-zh="为 JC 精选 · 周六版">Curated for JC · Saturday edition</div>
+<p class="lede" data-zh="&lt;b&gt;DeepSeek 表示，其最强模型可能不再开源。&lt;/b&gt;中国最知名的开放权重实验室发布了首个安全框架。另外：Anthropic 公布损失曲线、OpenAI 与加州签约、Gemini 4 Neon 进入搜索、Copilot Code、开放权重的 Qwen 4、面向 AI 智能体的抖音命令行工具，以及韩国和欧洲的 AI 校园新规。"><b>DeepSeek says its most powerful models may not be open-sourced.</b> China's best-known open-weight lab publishes its first safety framework. Also: Anthropic shares its loss curve, OpenAI's California deal, Gemini 4 Neon in Search, Copilot Code, open-weight Qwen 4, a Douyin CLI for AI agents, and new AI-in-school rules from Korea and Europe.</p>
+<div class="player" id="player">
+<div class="player-row">
+<button aria-label="Listen to briefing" class="play" id="pp">▶</button>
+<div class="pinfo">
+<b data-zh="收听简报">Listen to briefing</b>
+<small id="pstatus">Natural Australian voice · 7 min 1 s</small>
+</div>
+</div>
+<div class="seekrow">
+<span id="tcur">0:00</span>
+<input aria-label="Seek" id="seek" max="1000" min="0" step="1" type="range" value="0"/>
+<span id="ttot">7:01</span>
+</div>
+<div class="controls">
+<button aria-label="Previous paragraph" class="ghost" id="prev">⏮</button>
+<button aria-label="Next paragraph" class="ghost" id="next">⏭</button>
+<button class="ghost" data-zh="■ 停止" id="stop">■ Stop</button>
+<label><span data-zh="倍速">Speed</span><select id="rate">
+<option value="0.8">0.8×</option><option value="0.9">0.9×</option><option selected="" value="1">1×</option>
+<option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option>
+</select>
+</label>
+</div>
+<div class="vnote" data-zh="🎙️ 简报语音：Gemini · Puck（由 JC 的 Notion Gemini 语音助手生成）。">🎙️ Briefing voice: Gemini · Puck (made with JC's Notion Gemini voice worker).</div>
+<div class="warn" id="warn"></div>
+<details class="script">
+<summary data-zh="跟读文稿（点一段即可从该段开始）">Read along with the script (tap a paragraph to start there)</summary>
+<div id="script-en" lang="en-AU">
 <p>G'day JC, it's Saturday the fifth of December, and here's your AI briefing. It's a steadier day than usual. DeepSeek has published its first safety policy, and says its most powerful future models might not be released as open weights. Anthropic has shared its pretraining loss curve. OpenAI signed a deal with California, Gemini 4 Neon arrived in Google Search, and Alibaba open-sourced a small Qwen 4 model. And for teachers, South Korea and the Council of Europe both set out rules for AI in the classroom.</p>
 <p>The top story is DeepSeek. Late on Thursday, Beijing time, it published a systemic risk management policy. It covers four risks: cyberattacks, chemical and biological weapons, harmful manipulation, and losing control of AI systems. Models get sorted into three tiers, and the closer a model gets to the world's best in one of those areas, the stricter the checks before release. The big line is this: if a model matches or beats the leading AI systems in a risk area, DeepSeek won't publish its weights unless safety tests show it's comfortably below the danger threshold. DeepSeek says it's still committed to open weights, and it's set up an ethics committee of at least seven people. The South China Morning Post calls it the first formal framework of its kind from a Chinese AI developer. That's a big deal, because DeepSeek's free models are what shook up the AI race in the first place.</p>
 <p>Over at Anthropic, chief science officer Jared Kaplan has published Anthropic's pretraining loss curve, replying to OpenAI's Jakub Pachocki, who shared OpenAI's last month. Kaplan says loss is a great research tool but a weak speed limit on its own. It misses the big gains from reinforcement learning, it's easy to game, and capping it could push labs into riskier reinforcement learning. He also says most Claude models released this year were trained with less than ten to the power of twenty-six operations. For Claude Enterprise, admins can now check uploaded files before Claude stores them. And OpenAI has signed a statewide deal with California: state and local agencies get ChatGPT Enterprise with no per-user fee and half-price usage. Its foundation is also putting one hundred million US dollars into Frontier for All, which pays for AI engineers to work inside nonprofits for two years. Teach For America is one of the first hosts.</p>
@@ -169,161 +177,183 @@ html[data-fs="s"]{--fs:.9}html[data-fs="l"]{--fs:1.15}
 <p>For schools, the Korean student and teacher versions are a handy model if you're writing VCE guidance: give students concrete examples, and give staff the classroom watch-outs. Europe's opt-out idea is worth raising in staff consultation. Copilot Code and Qwen 4 show it's getting easier to build small study tools that run locally, but test them before students use them. And if students make content on Douyin or Xiaohongshu, the new agent tools are a good prompt for a chat about what you're really giving an app permission to do.</p>
 <p>Now, on X. Anthropic posted Kaplan's loss curve, and Ado Kukic's Advent of Claude covered scheduled tasks that run in the cloud, plus Claude Code prompt hooks. OpenAI announced Frontier for All, and when OpenAI Devs offered one hundred thousand dollars in API credits for next week's Built for ChatGPT hackathon, OpenAI's Tibo Sottiaux replied: actually, make it a million. Notion shared ten setups that plug Claude, ChatGPT and Grok into Notion. And on the Grok side, Eric Zakariasson announced Grok for Builders, the Grok Bot account said the bot can now make calls from your own phone number, and Elon Musk said the new crypto warnings mean no immediate risk to your bank account.</p>
 <p>A few gaps. There was no new Victorian, VCAA or federal AI-in-schools news. No new releases from Kimi, Baidu or MiniMax, and some reports about Tencent and Doubao only appeared on aggregator sites, so I left them out. One site said GPT-6.1 Terra launched yesterday, but it actually came out in October. That's it for today. Have a lovely Saturday, JC.</p>
-      </div>
-    </details>
-  </div>
+</div><div hidden="hidden" id="script-zh" lang="zh-CN"><p>早上好，JC，今天是 12 月 5 日，星期六，下面是你的 AI 简报。今天比平时平稳一些。DeepSeek 发布了首份安全政策，并表示未来最强的模型可能不会开放权重。Anthropic 公布了预训练损失曲线。OpenAI 和加州签了协议，Gemini 4 Neon 进入谷歌搜索，阿里巴巴开源了一款小型 Qwen 4 模型。教育方面，韩国和欧洲委员会都出台了 AI 进课堂的规则。</p><p>头条是 DeepSeek。北京时间周四深夜，它发布了一份系统性风险管理政策，涵盖四类风险：网络攻击、化学和生物武器、有害操纵，以及 AI 系统失控。模型分为三个等级，在某一领域越接近全球最强水平，发布前的审查就越严格。最关键的一句是：如果某个模型在某一风险领域达到或超过领先的 AI 系统，除非安全测试表明它远低于危险阈值，否则 DeepSeek 不会公开它的权重。DeepSeek 表示仍然坚持开放权重，并成立了一个至少七人的伦理委员会。《南华早报》称，这是中国 AI 开发者首个此类正式框架。这件事意义重大，因为当初正是 DeepSeek 的免费模型搅动了整个 AI 竞赛。</p><p>再看 Anthropic。首席科学官 Jared Kaplan 公布了 Anthropic 的预训练损失曲线，回应 OpenAI 的 Jakub Pachocki 上个月公布的那张图。Kaplan 说，损失是很好的研究工具，但单独用来限速并不可靠。它看不到强化学习带来的巨大提升，容易被操纵，而给它设上限，还可能把实验室推向风险更高的强化学习。他还说，今年发布的大多数 Claude 模型，训练算力都低于十的二十六次方次运算。Claude 企业版的管理员现在可以在 Claude 存储文件之前先检查上传的文件。另外，OpenAI 和加州签了一份全州协议：州和地方机构使用 ChatGPT 企业版，不收按人头的费用，用量费用打五折。OpenAI 基金会还向 Frontier for All 投入一亿美元，资助 AI 工程师到非营利组织工作两年，Teach For America 是首批接收机构之一。</p><p>谷歌把 Gemini 4 Neon 放进了搜索的 AI 模式，面向全球的 AI Pro 和 Ultra 订阅用户。你可以从加号按钮里选它，默认模型仍然是 Hydrogen。谷歌还发布了 MedGemma 2，这是基于 Gemma 4 的开放医疗模型，其中小版本可以在手机和笔记本电脑上离线运行。微软正在扩大 Copilot Code 的开放范围，这是 Windows Copilot 应用里的一项预览功能，用日常语言就能做出小应用和小工具。微软自己举的例子，是把课堂笔记变成测验应用。目前只限美国和加拿大的 Microsoft 365 Premium 或 Pro 用户。另外，xAI 推出了 Grok for Builders：开发者和开源维护者可以申请免费的 Ultra 订阅、抢先体验，并直接联系团队。</p><p>中国方面，阿里巴巴开源了 Qwen4-35B-A3B，这是 Qwen 4 系列的首个开放权重模型。它有三百五十亿参数，但每次只激活大约三十亿，上下文窗口一百万 token，采用 Apache 2.0 许可证，可以商用。阿里巴巴说，量化版用一张 GPU 就能跑。阿里巴巴还向全球科学家开放了基于 Qwen 的百慕大科研系统。对创作者来说，抖音推出了官方命令行工具，扫码授权之后，像 Codex 或豆包这样的 AI 智能体，就能读取你的账号数据、替你发视频和评论。它只支持个人账号，IT之家提醒大家看清楚到底让智能体看到了什么。另外，字节跳动的扣子将在 12 月 11 日更名为 TRAE 轻量版。</p><p>教育方面，韩国将从 2027 年第一学期起，为每一所中小学提供生成式 AI 使用指南。学生和老师各有一个版本，审查小组里的老师也参与了编写。在欧洲，欧洲委员会的教育部长们通过了一项决议，表示 AI 应当辅助而不是取代教师的专业判断。他们希望工具在大范围推广之前，先检查安全、隐私和真正的教育价值，老师也应当有权选择不用 AI 工具而不受惩罚。在美国，弗吉尼亚州的一项调查发现，百分之七十八的学区允许学生使用 AI，但百分之五十五没有办法监管它的使用，而且很少有学区要求教师接受培训。</p><p>给学校的建议：如果你在写 VCE 的 AI 指引，韩国的学生版和教师版是很好的参考，给学生具体例子，给老师课堂注意事项。欧洲的选择退出理念，值得在教职员工咨询中提出来。Copilot Code 和 Qwen 4 说明，做一个在本地运行的小型学习工具越来越容易了，但在学生使用之前请先测试。如果学生在抖音或小红书上做内容，这些新的智能体工具正好可以引出一场讨论：你到底授权了一个 App 做什么。</p><p>再来看 X。Anthropic 发布了 Kaplan 的损失曲线，Ado Kukic 的 Advent of Claude 介绍了在云端运行的定时任务，还有 Claude Code 的 prompt hooks。OpenAI 宣布了 Frontier for All；OpenAI Devs 为下周的 Built for ChatGPT 黑客松提供十万美元 API 额度时，OpenAI 的 Tibo Sottiaux 回复说：其实，改成一百万吧。Notion 分享了十种把 Claude、ChatGPT 和 Grok 接入 Notion 的配置。Grok 这边，Eric Zakariasson 宣布了 Grok for Builders，Grok Bot 的账号说它现在可以用你自己的电话号码打电话，埃隆·马斯克则表示，这次新的加密警告并不意味着你的银行账户有迫在眉睫的风险。</p><p>还有几处缺口。维多利亚州、VCAA 或联邦层面都没有新的 AI 校园消息。Kimi、百度或 MiniMax 没有新发布，一些关于腾讯和豆包的报道只出现在聚合网站上，所以我没有收录。有网站说 GPT-6.1 Terra 昨天才发布，但它其实是 10 月推出的。今天就到这里，祝你周六愉快，JC。</p></div>
+</details>
+</div>
 </header>
-
-
-<nav class="tabs" aria-label="Sections">
-  <div class="wrap">
-    <a href="#top-story">⭐ Top story</a>
-    <a href="#companies">🏢 Major AI companies</a>
-    <a href="#china">🇨🇳 Chinese AI</a>
-    <a href="#education">🎓 AI in education</a>
-    <a href="#onx">𝕏 On X</a>
-    <a href="#gaps">Gaps</a>
-  </div>
+<nav aria-label="Sections" class="tabs">
+<div class="wrap">
+<a data-zh="⭐ 头条" href="#top-story">⭐ Top story</a>
+<a data-zh="🏢 主要 AI 公司" href="#companies">🏢 Major AI companies</a>
+<a data-zh="🇨🇳 中国 AI" href="#china">🇨🇳 Chinese AI</a>
+<a data-zh="🎓 AI 与教育" href="#education">🎓 AI in education</a>
+<a data-zh="𝕏 X 动态" href="#onx">𝕏 On X</a>
+<a data-zh="缺口" href="#gaps">Gaps</a>
+</div>
 </nav>
-
 <main class="wrap">
 <section id="top-story">
-  <article class="card hero">
-    <div class="kicker">Lead story · China · AI safety · Open weights</div>
-    <h3>DeepSeek publishes its first safety framework and says frontier-level models may not get open weights</h3>
-    <p>Late on Thursday (Beijing time), <b>DeepSeek</b> posted a <b>systemic risk management policy</b> covering four risks: <b>cyberattacks, chemical and biological risks, harmful manipulation and loss of control</b>. A <b>three-tier</b> system means the closer a model gets to the global frontier in one of these areas, the stricter the checks before release. Models that <b>match or exceed the world's leading systems</b> in a risk area <b>won't have their weights published</b> unless safety assessments show a sufficient margin below unacceptable-risk thresholds.</p>
-    <p>DeepSeek reaffirms its commitment to open weights and has set up an <b>AI Technology Ethics Committee</b> (at least seven members, possibly external experts), with the policy reviewed at least once a year. The SCMP calls it the first formal framework of its kind from a Chinese AI developer, bringing DeepSeek closer to the safety policies of its US rivals.</p>
-    <div class="pills"><a href="https://www.deepseek.com/transparency/" target="_blank" rel="noopener">DeepSeek Transparency Center</a><a href="https://www.chinadaily.com.cn/a/202612/04/WS6b128127e4b03ebf851a05ae.html" target="_blank" rel="noopener">China Daily</a><a href="https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety" target="_blank" rel="noopener">SCMP</a><a href="https://m.jiemian.com/article/15406714.html" target="_blank" rel="noopener">界面新闻</a></div>
-  </article>
+<article class="card hero">
+<div class="kicker" data-zh="头条 · 中国 · AI 安全 · 开放权重">Lead story · China · AI safety · Open weights</div>
+<h3 data-zh="DeepSeek 发布首个安全框架，并表示前沿级模型可能不公开权重">DeepSeek publishes its first safety framework and says frontier-level models may not get open weights</h3>
+<p data-zh="周四深夜（北京时间），&lt;b&gt;DeepSeek&lt;/b&gt; 发布了一份&lt;b&gt;系统性风险管理政策&lt;/b&gt;，涵盖四类风险：&lt;b&gt;网络攻击、化学和生物风险、有害操纵以及失控&lt;/b&gt;。在&lt;b&gt;三级&lt;/b&gt;分级制度下，模型在某一领域越接近全球前沿，发布前的审查就越严格。在某一风险领域&lt;b&gt;达到或超过全球领先系统&lt;/b&gt;的模型，&lt;b&gt;将不公开权重&lt;/b&gt;，除非安全评估显示它与不可接受风险阈值之间有足够的余量。">Late on Thursday (Beijing time), <b>DeepSeek</b> posted a <b>systemic risk management policy</b> covering four risks: <b>cyberattacks, chemical and biological risks, harmful manipulation and loss of control</b>. A <b>three-tier</b> system means the closer a model gets to the global frontier in one of these areas, the stricter the checks before release. Models that <b>match or exceed the world's leading systems</b> in a risk area <b>won't have their weights published</b> unless safety assessments show a sufficient margin below unacceptable-risk thresholds.</p>
+<p data-zh="DeepSeek 重申对开放权重的承诺，并成立了&lt;b&gt;AI 技术伦理委员会&lt;/b&gt;（至少七名成员，可能包括外部专家），该政策至少每年审查一次。《南华早报》称，这是中国 AI 开发者首个此类正式框架，让 DeepSeek 更接近其美国对手的安全政策。">DeepSeek reaffirms its commitment to open weights and has set up an <b>AI Technology Ethics Committee</b> (at least seven members, possibly external experts), with the policy reviewed at least once a year. The SCMP calls it the first formal framework of its kind from a Chinese AI developer, bringing DeepSeek closer to the safety policies of its US rivals.</p>
+<div class="pills"><a data-zh="DeepSeek 透明度中心" href="https://www.deepseek.com/transparency/" rel="noopener" target="_blank">DeepSeek Transparency Center</a><a data-zh="中国日报" href="https://www.chinadaily.com.cn/a/202612/04/WS6b128127e4b03ebf851a05ae.html" rel="noopener" target="_blank">China Daily</a><a data-zh="南华早报" href="https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety" rel="noopener" target="_blank">SCMP</a><a href="https://m.jiemian.com/article/15406714.html" rel="noopener" target="_blank">界面新闻</a></div>
+</article>
 </section>
-
 <section id="companies">
-  <h2>🏢 Major AI companies <span class="count">4</span></h2>
-  <article class="card">
-    <div class="tags"><span class="tag">Anthropic</span><span class="tag">Safety</span><span class="tag">Enterprise</span></div>
-    <h3>Anthropic shares its pretraining loss curve and argues loss alone can't pace the frontier</h3>
-    <p>Chief Science Officer <b>Jared Kaplan</b> published Anthropic's pretraining loss trend, replying to OpenAI chief scientist Jakub Pachocki's chart last month. Kaplan calls loss an excellent research tool but a weak limit on its own: it <b>misses the big capability gains from reinforcement learning</b>, is <b>easy to game</b>, and capping it could push labs toward riskier, uncapped RL. He says <b>most Claude models released this year were trained with under 10<sup>26</sup> FLOPs</b>, and proposes combining loss with capability measures, monitor-evasion tests and how much AI is speeding up AI research. Product-side: <b>file checks for Inference hooks</b> (beta) let Claude Enterprise security endpoints deny covered uploads on claude.ai before they're stored, and a <b>Terraform provider</b> (beta) arrived on 3 Dec.</p>
-    <div class="pills"><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener">Anthropic</a><a href="https://x.com/AnthropicAI/status/2128932614069444731" target="_blank" rel="noopener">@AnthropicAI</a><a href="https://claude.com/changelog" target="_blank" rel="noopener">Claude changelog</a><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Platform notes</a></div>
-  </article>
-  <article class="card">
-    <div class="tags"><span class="tag">OpenAI</span><span class="tag">Government</span><span class="tag">Nonprofits</span></div>
-    <h3>OpenAI signs a statewide ChatGPT deal with California; its Foundation commits US$100M to nonprofits</h3>
-    <p>On 4 Dec (US time) OpenAI said eligible <b>California state and local agencies</b> can use <b>ChatGPT Enterprise with no per-user platform fee and 50% off usage</b>, with no minimum seats or spend. The Next Web notes it follows a similar half-price Claude deal and comes weeks after California's attorney general sued OpenAI. Separately, the <b>OpenAI Foundation</b> launched <b>Frontier for All</b> (US$100 million): paid <b>two-year AI-engineer Fellows</b> embedded in nonprofits, technical enablement grants and hands-on expert help. Thirty organisations were invited to host the first cohort, including <b>Teach For America</b>; organisations can choose whichever AI tools suit them.</p>
-    <div class="pills"><a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener">OpenAI</a><a href="https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement" target="_blank" rel="noopener">The Next Web</a><a href="https://openaifoundation.org/news/introducing-frontier-for-all" target="_blank" rel="noopener">OpenAI Foundation</a><a href="https://x.com/OpenAI/status/2128580034936087028" target="_blank" rel="noopener">@OpenAI</a></div>
-  </article>
-  <article class="card">
-    <div class="tags"><span class="tag">Google</span><span class="tag">Search</span><span class="tag">Health</span></div>
-    <h3>Gemini 4 Neon comes to AI Mode in Search; Google releases MedGemma 2</h3>
-    <p><b>Gemini 4 Neon</b> is rolling out in <b>AI Mode</b> for <b>Google AI Pro and Ultra subscribers globally</b>. Pick it from the "+" button for "tougher, multi-step" questions (Search VP Robby Stein); <b>Gemini 4 Hydrogen stays the default</b> and free accounts don't get Neon. Google also released <b>MedGemma 2</b>, open medical models built on Gemma 4, in a 26B server version and an <b>E4B version that runs offline on phones and laptops</b>, adding medical tool calling and source citations. Developers also got mid-conversation system instructions in the Gemini API (3 Dec).</p>
-    <div class="pills"><a href="https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/" target="_blank" rel="noopener">9to5Google</a><a href="https://x.com/rmstein/status/2128669477265170586" target="_blank" rel="noopener">@rmstein</a><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" target="_blank" rel="noopener">Google Research</a><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener">Gemini API</a></div>
-  </article>
-  <article class="card">
-    <div class="tags"><span class="tag">Microsoft</span><span class="tag">xAI</span><span class="tag">Builders</span></div>
-    <h3>Copilot Code lets Windows users build apps in plain English; xAI opens Grok for Builders</h3>
-    <p><b>Copilot Code (Preview)</b> in the Windows Copilot app now reaches Windows Insiders in the <b>US and Canada</b> with a personal Microsoft account on <b>Microsoft 365 Premium or Pro</b>. Describe a tool, such as a reading tracker or "your lecture notes into a quiz app", and it builds it on your PC with a live preview. It asks before going online, running commands or deleting files; a sandbox is on by default, and you can choose Anthropic or OpenAI models. <b>xAI</b> launched <b>Grok for Builders</b>: developers and open-source maintainers can apply for an <b>Ultra subscription</b>, early access to models and a direct line to the Grok team.</p>
-    <div class="pills"><a href="https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/" target="_blank" rel="noopener">Windows Insider Blog</a><a href="https://x.com/ericzakariasson/status/2128904992685973913" target="_blank" rel="noopener">@ericzakariasson</a><a href="https://digg.com/ai/7xl7xgaw" target="_blank" rel="noopener">Digg</a></div>
-  </article>
+<h2 data-zh='🏢 主要 AI 公司 &lt;span class="count"&gt;4&lt;/span&gt;'>🏢 Major AI companies <span class="count">4</span></h2>
+<article class="card">
+<div class="tags"><span class="tag" data-zh="Anthropic">Anthropic</span><span class="tag" data-zh="安全">Safety</span><span class="tag" data-zh="企业版">Enterprise</span></div>
+<h3 data-zh="Anthropic 公布预训练损失曲线，并认为仅靠损失无法为前沿 AI 定速">Anthropic shares its pretraining loss curve and argues loss alone can't pace the frontier</h3>
+<p data-zh="首席科学官 &lt;b&gt;Jared Kaplan&lt;/b&gt; 公布了 Anthropic 的预训练损失趋势，回应 OpenAI 首席科学家 Jakub Pachocki 上月发布的图表。Kaplan 认为，损失是出色的研究工具，但单独用作限制并不可靠：它&lt;b&gt;无法反映强化学习带来的巨大能力提升&lt;/b&gt;，&lt;b&gt;容易被操纵&lt;/b&gt;，而对损失设上限还可能促使实验室转向风险更高、不受限制的强化学习。他表示，&lt;b&gt;今年发布的大多数 Claude 模型训练算力都低于 10&lt;sup&gt;26&lt;/sup&gt; 次浮点运算&lt;/b&gt;，并建议把损失与能力指标、规避监控测试，以及 AI 在多大程度上加速 AI 研究结合起来衡量。产品方面：&lt;b&gt;Inference hooks 的文件检查&lt;/b&gt;（测试版）让 Claude Enterprise 的安全端点能在文件存储前拒绝 claude.ai 上的相关上传；&lt;b&gt;Terraform provider&lt;/b&gt;（测试版）也于 12 月 3 日上线。">Chief Science Officer <b>Jared Kaplan</b> published Anthropic's pretraining loss trend, replying to OpenAI chief scientist Jakub Pachocki's chart last month. Kaplan calls loss an excellent research tool but a weak limit on its own: it <b>misses the big capability gains from reinforcement learning</b>, is <b>easy to game</b>, and capping it could push labs toward riskier, uncapped RL. He says <b>most Claude models released this year were trained with under 10<sup>26</sup> FLOPs</b>, and proposes combining loss with capability measures, monitor-evasion tests and how much AI is speeding up AI research. Product-side: <b>file checks for Inference hooks</b> (beta) let Claude Enterprise security endpoints deny covered uploads on claude.ai before they're stored, and a <b>Terraform provider</b> (beta) arrived on 3 Dec.</p>
+<div class="pills"><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" rel="noopener" target="_blank">Anthropic</a><a href="https://x.com/AnthropicAI/status/2128932614069444731" rel="noopener" target="_blank">@AnthropicAI</a><a data-zh="Claude 更新日志" href="https://claude.com/changelog" rel="noopener" target="_blank">Claude changelog</a><a data-zh="平台说明" href="https://platform.claude.com/docs/en/release-notes/overview" rel="noopener" target="_blank">Platform notes</a></div>
+</article>
+<article class="card">
+<div class="tags"><span class="tag" data-zh="OpenAI">OpenAI</span><span class="tag" data-zh="政府">Government</span><span class="tag" data-zh="非营利组织">Nonprofits</span></div>
+<h3 data-zh="OpenAI 与加州签署全州 ChatGPT 协议；OpenAI 基金会向非营利组织投入 1 亿美元">OpenAI signs a statewide ChatGPT deal with California; its Foundation commits US$100M to nonprofits</h3>
+<p data-zh="12 月 4 日（美国时间），OpenAI 表示，符合条件的&lt;b&gt;加州州级和地方机构&lt;/b&gt;可以使用 &lt;b&gt;ChatGPT Enterprise，免收按用户计的平台费，用量费用五折&lt;/b&gt;，且没有最低席位或消费要求。The Next Web 指出，此前已有一项类似的 Claude 半价协议，而且就在几周前，加州总检察长刚起诉了 OpenAI。另外，&lt;b&gt;OpenAI 基金会&lt;/b&gt;推出了 &lt;b&gt;Frontier for All&lt;/b&gt;（1 亿美元）：向非营利组织派驻带薪的&lt;b&gt;两年期 AI 工程师研究员&lt;/b&gt;，提供技术赋能资助和专家实操支持。首批有三十家机构受邀参与，其中包括 &lt;b&gt;Teach For America&lt;/b&gt;；各机构可以自由选择适合自己的 AI 工具。">On 4 Dec (US time) OpenAI said eligible <b>California state and local agencies</b> can use <b>ChatGPT Enterprise with no per-user platform fee and 50% off usage</b>, with no minimum seats or spend. The Next Web notes it follows a similar half-price Claude deal and comes weeks after California's attorney general sued OpenAI. Separately, the <b>OpenAI Foundation</b> launched <b>Frontier for All</b> (US$100 million): paid <b>two-year AI-engineer Fellows</b> embedded in nonprofits, technical enablement grants and hands-on expert help. Thirty organisations were invited to host the first cohort, including <b>Teach For America</b>; organisations can choose whichever AI tools suit them.</p>
+<div class="pills"><a href="https://openai.com/index/expanding-ai-access-california-government" rel="noopener" target="_blank">OpenAI</a><a href="https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement" rel="noopener" target="_blank">The Next Web</a><a data-zh="OpenAI 基金会" href="https://openaifoundation.org/news/introducing-frontier-for-all" rel="noopener" target="_blank">OpenAI Foundation</a><a href="https://x.com/OpenAI/status/2128580034936087028" rel="noopener" target="_blank">@OpenAI</a></div>
+</article>
+<article class="card">
+<div class="tags"><span class="tag" data-zh="谷歌">Google</span><span class="tag" data-zh="搜索">Search</span><span class="tag" data-zh="医疗">Health</span></div>
+<h3 data-zh="Gemini 4 Neon 登陆搜索的 AI 模式；谷歌发布 MedGemma 2">Gemini 4 Neon comes to AI Mode in Search; Google releases MedGemma 2</h3>
+<p data-zh="&lt;b&gt;Gemini 4 Neon&lt;/b&gt; 正向&lt;b&gt;全球 Google AI Pro 和 Ultra 订阅用户&lt;/b&gt;推出，可在 &lt;b&gt;AI 模式&lt;/b&gt;中使用。用户可通过“+”按钮选择它来处理“更难、多步骤”的问题（搜索副总裁 Robby Stein 语）；&lt;b&gt;默认模型仍是 Gemini 4 Hydrogen&lt;/b&gt;，免费账号无法使用 Neon。谷歌还发布了基于 Gemma 4 的开放医疗模型 &lt;b&gt;MedGemma 2&lt;/b&gt;，包括 26B 的服务器版本和&lt;b&gt;可在手机和笔记本电脑上离线运行的 E4B 版本&lt;/b&gt;，新增医疗工具调用和来源引用。开发者还获得了 Gemini API 的对话中途系统指令功能（12 月 3 日）。"><b>Gemini 4 Neon</b> is rolling out in <b>AI Mode</b> for <b>Google AI Pro and Ultra subscribers globally</b>. Pick it from the "+" button for "tougher, multi-step" questions (Search VP Robby Stein); <b>Gemini 4 Hydrogen stays the default</b> and free accounts don't get Neon. Google also released <b>MedGemma 2</b>, open medical models built on Gemma 4, in a 26B server version and an <b>E4B version that runs offline on phones and laptops</b>, adding medical tool calling and source citations. Developers also got mid-conversation system instructions in the Gemini API (3 Dec).</p>
+<div class="pills"><a href="https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/" rel="noopener" target="_blank">9to5Google</a><a href="https://x.com/rmstein/status/2128669477265170586" rel="noopener" target="_blank">@rmstein</a><a data-zh="谷歌研究" href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" rel="noopener" target="_blank">Google Research</a><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/" rel="noopener" target="_blank">Gemini API</a></div>
+</article>
+<article class="card">
+<div class="tags"><span class="tag" data-zh="微软">Microsoft</span><span class="tag" data-zh="xAI">xAI</span><span class="tag" data-zh="开发者">Builders</span></div>
+<h3 data-zh="Copilot Code 让 Windows 用户用日常语言编写应用；xAI 推出 Grok for Builders">Copilot Code lets Windows users build apps in plain English; xAI opens Grok for Builders</h3>
+<p data-zh="Windows Copilot 应用中的 &lt;b&gt;Copilot Code（预览版）&lt;/b&gt;现已向&lt;b&gt;美国和加拿大&lt;/b&gt;的 Windows Insider 开放，需使用个人微软账号并订阅 &lt;b&gt;Microsoft 365 Premium 或 Pro&lt;/b&gt;。描述你想要的工具，比如阅读记录器，或者“把你的课堂笔记变成测验应用”，它就会在你的电脑上构建出来并实时预览。它在联网、运行命令或删除文件前会先询问；沙盒默认开启，还可以选择 Anthropic 或 OpenAI 的模型。&lt;b&gt;xAI&lt;/b&gt; 推出了 &lt;b&gt;Grok for Builders&lt;/b&gt;：开发者和开源维护者可以申请 &lt;b&gt;Ultra 订阅&lt;/b&gt;、抢先使用模型，并直接联系 Grok 团队。"><b>Copilot Code (Preview)</b> in the Windows Copilot app now reaches Windows Insiders in the <b>US and Canada</b> with a personal Microsoft account on <b>Microsoft 365 Premium or Pro</b>. Describe a tool, such as a reading tracker or "your lecture notes into a quiz app", and it builds it on your PC with a live preview. It asks before going online, running commands or deleting files; a sandbox is on by default, and you can choose Anthropic or OpenAI models. <b>xAI</b> launched <b>Grok for Builders</b>: developers and open-source maintainers can apply for an <b>Ultra subscription</b>, early access to models and a direct line to the Grok team.</p>
+<div class="pills"><a data-zh="Windows Insider 博客" href="https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/" rel="noopener" target="_blank">Windows Insider Blog</a><a href="https://x.com/ericzakariasson/status/2128904992685973913" rel="noopener" target="_blank">@ericzakariasson</a><a href="https://digg.com/ai/7xl7xgaw" rel="noopener" target="_blank">Digg</a></div>
+</article>
 </section>
-
 <section id="china">
-  <h2>🇨🇳 Chinese AI <span class="count">2</span></h2>
-  <article class="card">
-    <div class="tags"><span class="tag">Alibaba</span><span class="tag">Qwen</span><span class="tag">Open weights</span></div>
-    <h3>Alibaba open-sources Qwen4-35B-A3B and opens its "Bermuda" research system to scientists worldwide</h3>
-    <p><b>Qwen4-35B-A3B</b> is the first open-weight Qwen 4 model: natively multimodal, <b>35B total / about 3B active parameters</b>, a <b>1M-token context</b>, and an <b>Apache 2.0</b> licence (free commercial use). Qwen says it matches the 100B-scale Qwen3.8-Flash on selected tasks, and a quantised version runs on a <b>single GPU</b>; weights are on Hugging Face and ModelScope. Alibaba also announced it is opening <b>百慕大 (Bermuda)</b>, a Qwen-based scientific research system, to scientists worldwide. It keeps researchers in charge, with every reasoning step visible and traceable. Alibaba says it found better solutions to 105 open MIPLIB optimisation problems.</p>
-    <div class="pills"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">Hugging Face</a><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">HF blog</a><a href="https://ainativefoundation.org/china-ai-native-industry-insights-20261204-tencent-alibaba-z-ai-more/" target="_blank" rel="noopener">AI Native Foundation</a><a href="https://www.news.cn/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html" target="_blank" rel="noopener">新华网</a></div>
-  </article>
-  <article class="card">
-    <div class="tags"><span class="tag">ByteDance</span><span class="tag">Douyin</span><span class="tag">Agents</span></div>
-    <h3>Douyin launches an official CLI so AI agents can run your account; Coze becomes TRAE Lite</h3>
-    <p>Douyin's open platform released <b>douyin-open-cli</b> (announced 3 Dec, reported 4 Dec): after you <b>scan a QR code</b> in the Douyin app, an AI agent, with <b>Codex and Doubao</b> supported first, can analyse your posts, <b>upload videos, comment and send messages</b>, and manage a Douyin <b>AI avatar (AI分身)</b>. It's <b>personal accounts only</b>, each authorisation lasts one day, and write actions need confirmation. IT Home notes the agent can also read browsing and search history, follows and interactions, so check the scope. ByteDance's agent platform <b>Coze (扣子)</b> becomes <b>TRAE Lite (TRAE 轻量版)</b> on <b>11 Dec</b>, with features and data unchanged; the old coze.cn links will redirect until 7 Jan 2027.</p>
-    <div class="pills"><a href="https://www.ithome.com/1/037/258.htm" target="_blank" rel="noopener">IT之家: Douyin CLI</a><a href="https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md" target="_blank" rel="noopener">Douyin install guide</a><a href="https://docs.coze.cn/coze-brand-upgrade-for-personal" target="_blank" rel="noopener">Coze notice</a><a href="https://www.ithome.com/1/037/209.htm" target="_blank" rel="noopener">IT之家: TRAE Lite</a></div>
-  </article>
+<h2 data-zh='🇨🇳 中国 AI &lt;span class="count"&gt;2&lt;/span&gt;'>🇨🇳 Chinese AI <span class="count">2</span></h2>
+<article class="card">
+<div class="tags"><span class="tag" data-zh="阿里巴巴">Alibaba</span><span class="tag" data-zh="Qwen">Qwen</span><span class="tag" data-zh="开放权重">Open weights</span></div>
+<h3 data-zh="阿里巴巴开源 Qwen4-35B-A3B，并向全球科学家开放“百慕大”科研系统">Alibaba open-sources Qwen4-35B-A3B and opens its "Bermuda" research system to scientists worldwide</h3>
+<p data-zh="&lt;b&gt;Qwen4-35B-A3B&lt;/b&gt; 是 Qwen 4 系列首个开放权重模型：原生多模态，&lt;b&gt;总参数 350 亿 / 激活参数约 30 亿&lt;/b&gt;，&lt;b&gt;上下文长度 100 万 token&lt;/b&gt;，采用 &lt;b&gt;Apache 2.0&lt;/b&gt; 许可证（可免费商用）。Qwen 表示，它在部分任务上可媲美千亿级的 Qwen3.8-Flash，量化版可在&lt;b&gt;单张 GPU&lt;/b&gt; 上运行；权重已发布在 Hugging Face 和魔搭社区。阿里巴巴还宣布向全球科学家开放基于 Qwen 的科研系统&lt;b&gt;百慕大（Bermuda）&lt;/b&gt;。它让研究人员保持主导，每一步推理都可见、可追溯。阿里巴巴称，它为 105 个尚未解决的 MIPLIB 优化问题找到了更优解。"><b>Qwen4-35B-A3B</b> is the first open-weight Qwen 4 model: natively multimodal, <b>35B total / about 3B active parameters</b>, a <b>1M-token context</b>, and an <b>Apache 2.0</b> licence (free commercial use). Qwen says it matches the 100B-scale Qwen3.8-Flash on selected tasks, and a quantised version runs on a <b>single GPU</b>; weights are on Hugging Face and ModelScope. Alibaba also announced it is opening <b>百慕大 (Bermuda)</b>, a Qwen-based scientific research system, to scientists worldwide. It keeps researchers in charge, with every reasoning step visible and traceable. Alibaba says it found better solutions to 105 open MIPLIB optimisation problems.</p>
+<div class="pills"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noopener" target="_blank">Hugging Face</a><a data-zh="HF 博客" href="https://huggingface.co/blog/qwen4" rel="noopener" target="_blank">HF blog</a><a href="https://ainativefoundation.org/china-ai-native-industry-insights-20261204-tencent-alibaba-z-ai-more/" rel="noopener" target="_blank">AI Native Foundation</a><a href="https://www.news.cn/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html" rel="noopener" target="_blank">新华网</a></div>
+</article>
+<article class="card">
+<div class="tags"><span class="tag" data-zh="字节跳动">ByteDance</span><span class="tag" data-zh="抖音">Douyin</span><span class="tag" data-zh="智能体">Agents</span></div>
+<h3 data-zh="抖音推出官方命令行工具，让 AI 智能体代管账号；扣子更名为 TRAE 轻量版">Douyin launches an official CLI so AI agents can run your account; Coze becomes TRAE Lite</h3>
+<p data-zh="抖音开放平台发布了 &lt;b&gt;douyin-open-cli&lt;/b&gt;（12 月 3 日公布，4 日见报）：在抖音 App 里&lt;b&gt;扫码授权&lt;/b&gt;后，AI 智能体（首批支持 &lt;b&gt;Codex 和豆包&lt;/b&gt;）就能分析你的作品、&lt;b&gt;上传视频、评论和发私信&lt;/b&gt;，还能管理抖音 &lt;b&gt;AI 分身&lt;/b&gt;。它&lt;b&gt;仅限个人账号&lt;/b&gt;，每次授权有效期一天，写入操作需要确认。IT之家提醒，智能体还能读取浏览和搜索记录、关注和互动数据，所以请看清授权范围。字节跳动的智能体平台&lt;b&gt;扣子（Coze）&lt;/b&gt;将于 &lt;b&gt;12 月 11 日&lt;/b&gt;更名为 &lt;b&gt;TRAE 轻量版（TRAE Lite）&lt;/b&gt;，功能和数据不变；旧的 coze.cn 链接会跳转到 2027 年 1 月 7 日。">Douyin's open platform released <b>douyin-open-cli</b> (announced 3 Dec, reported 4 Dec): after you <b>scan a QR code</b> in the Douyin app, an AI agent, with <b>Codex and Doubao</b> supported first, can analyse your posts, <b>upload videos, comment and send messages</b>, and manage a Douyin <b>AI avatar (AI分身)</b>. It's <b>personal accounts only</b>, each authorisation lasts one day, and write actions need confirmation. IT Home notes the agent can also read browsing and search history, follows and interactions, so check the scope. ByteDance's agent platform <b>Coze (扣子)</b> becomes <b>TRAE Lite (TRAE 轻量版)</b> on <b>11 Dec</b>, with features and data unchanged; the old coze.cn links will redirect until 7 Jan 2027.</p>
+<div class="pills"><a href="https://www.ithome.com/1/037/258.htm" rel="noopener" target="_blank">IT之家: Douyin CLI</a><a data-zh="抖音安装指南" href="https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md" rel="noopener" target="_blank">Douyin install guide</a><a data-zh="扣子公告" href="https://docs.coze.cn/coze-brand-upgrade-for-personal" rel="noopener" target="_blank">Coze notice</a><a href="https://www.ithome.com/1/037/209.htm" rel="noopener" target="_blank">IT之家: TRAE Lite</a></div>
+</article>
 </section>
-
 <section id="education">
-  <h2>🎓 AI in education <span class="count">3</span></h2>
-  <article class="card">
-    <div class="tags"><span class="tag">South Korea</span><span class="tag">Guidelines</span></div>
-    <h3>South Korea will give every school a generative-AI guide, with student and teacher versions, from 2027</h3>
-    <p>At a 4 Dec task-force meeting, Korea's Education and Science ministries said the <b>"Guide to Generative AI Use in Elementary and Secondary Schools"</b> will be finalised this year and used from the <b>first semester of 2027</b>. The <b>student version</b> is built around concrete cases so students can use AI safely and on their own initiative; the <b>teacher version</b> covers what to consider when using AI in class. A review panel of school teachers helped develop it, and it explicitly targets problems like hallucinations.</p>
-    <div class="pills"><a href="https://en.sedaily.com/society/2026/12/04/korea-to-issue-ai-use-guidelines-for-schools-from-spring" target="_blank" rel="noopener">Seoul Economic Daily</a></div>
-  </article>
-  <article class="card">
-    <div class="tags"><span class="tag">Europe</span><span class="tag">Teachers</span><span class="tag">Policy</span></div>
-    <h3>Council of Europe ministers back teachers' right to opt out of AI tools</h3>
-    <p>Education ministers meeting in Podgorica adopted a resolution on 4 Dec, <b>"Empowering educators for a democratic Europe in the digital age"</b>, setting priorities for 2027 to 2030. AI and digital tools should <b>support, not replace, professional judgement</b>. Tools should be <b>assessed for educational value, safety, privacy, accessibility and impact before adoption at scale</b>. It calls for human oversight of automated outputs, safeguards against surveillance, AI training for educators, and tech that cuts admin rather than adding to it. Teachers should be able to <b>opt out of AI tools without penalty</b> and have a right to disconnect.</p>
-    <div class="pills"><a href="https://www.coe.int/en/web/education/-/new-council-of-europe-ministerial-resolution-sets-forth-europe-s-vision-for-educators-building-democracy-in-the-age-of-ai" target="_blank" rel="noopener">Council of Europe</a></div>
-  </article>
-  <article class="card">
-    <div class="tags"><span class="tag">USA</span><span class="tag">Survey</span><span class="tag">Teacher training</span></div>
-    <h3>Virginia survey: most school divisions allow student AI use, but few can monitor it</h3>
-    <p>A Virginia Department of Education survey presented to the state board found <b>78% of responding divisions allow student AI use</b>, and about 63% have some guidance, but <b>only a third feel well prepared</b>. <b>55% have no way to monitor</b> how AI is used, and very few require teacher training before staff use AI. One board member called the findings "scary" and asked how schools will protect "cognitive effort". Superintendents want a state model acceptable-use policy and funding for professional learning.</p>
-    <div class="pills"><a href="https://cardinalnews.org/2026/12/04/state-study-finds-that-most-virginia-schools-let-students-use-ai-but-many-dont-have-clear-policies-around-its-place-in-the-classroom/" target="_blank" rel="noopener">Cardinal News</a></div>
-  </article>
-  <div class="tbl"><table>
-    <tr><th>Where</th><th>What</th><th>When</th><th>Teacher angle</th></tr>
-    <tr><td>South Korea</td><td>National GenAI guide, student and teacher versions</td><td>Semester 1, 2027</td><td>Teachers on review panel</td></tr>
-    <tr><td>Council of Europe</td><td>Ministerial resolution on educators and AI</td><td>Adopted 4 Dec; 2027–30 priorities</td><td>Right to opt out, AI training</td></tr>
-    <tr><td>Virginia, USA</td><td>State survey of AI use in schools</td><td>Presented this week; guidance coming</td><td>Little training, no monitoring in 55%</td></tr>
-  </table></div>
-  <article class="card schools">
-    <div class="tags"><span class="tag sc">Schools</span></div>
-    <h3>🏫 For schools</h3>
-    <p>Korea's split guide is a handy model for VCE AI guidance: concrete examples for students, classroom watch-outs for staff. Europe's "assess before scale" and teacher opt-out ideas are worth raising in staff consultation. Copilot Code and Qwen 4 make it easier to build small study tools (even ones that run locally), but test them before students rely on them. And for students who create on Douyin or Xiaohongshu, the new agent CLI is a great prompt to talk about what you're really authorising an app to read and post.</p>
-  </article>
+<h2 data-zh='🎓 AI 与教育 &lt;span class="count"&gt;3&lt;/span&gt;'>🎓 AI in education <span class="count">3</span></h2>
+<article class="card">
+<div class="tags"><span class="tag" data-zh="韩国">South Korea</span><span class="tag" data-zh="指南">Guidelines</span></div>
+<h3 data-zh="韩国将从 2027 年起为每所学校提供生成式 AI 指南，分学生版和教师版">South Korea will give every school a generative-AI guide, with student and teacher versions, from 2027</h3>
+<p data-zh="在 12 月 4 日的工作组会议上，韩国教育部和科学部表示，&lt;b&gt;《中小学生成式 AI 使用指南》&lt;/b&gt;将于今年定稿，从 &lt;b&gt;2027 年第一学期&lt;/b&gt;开始使用。&lt;b&gt;学生版&lt;/b&gt;围绕具体案例编写，帮助学生安全、自主地使用 AI；&lt;b&gt;教师版&lt;/b&gt;说明课堂使用 AI 时需要注意的事项。一个由在校教师组成的审查小组参与了编写，指南明确针对 AI 幻觉等问题。">At a 4 Dec task-force meeting, Korea's Education and Science ministries said the <b>"Guide to Generative AI Use in Elementary and Secondary Schools"</b> will be finalised this year and used from the <b>first semester of 2027</b>. The <b>student version</b> is built around concrete cases so students can use AI safely and on their own initiative; the <b>teacher version</b> covers what to consider when using AI in class. A review panel of school teachers helped develop it, and it explicitly targets problems like hallucinations.</p>
+<div class="pills"><a data-zh="首尔经济日报" href="https://en.sedaily.com/society/2026/12/04/korea-to-issue-ai-use-guidelines-for-schools-from-spring" rel="noopener" target="_blank">Seoul Economic Daily</a></div>
+</article>
+<article class="card">
+<div class="tags"><span class="tag" data-zh="欧洲">Europe</span><span class="tag" data-zh="教师">Teachers</span><span class="tag" data-zh="政策">Policy</span></div>
+<h3 data-zh="欧洲委员会教育部长支持教师有权选择不用 AI 工具">Council of Europe ministers back teachers' right to opt out of AI tools</h3>
+<p data-zh="在波德戈里察开会的各国教育部长于 12 月 4 日通过了一项决议——&lt;b&gt;《在数字时代赋能教育者，共建民主欧洲》&lt;/b&gt;，确定了 2027 至 2030 年的优先事项。AI 和数字工具应当&lt;b&gt;辅助而不是取代专业判断&lt;/b&gt;。工具在&lt;b&gt;大规模采用前，应先评估其教育价值、安全、隐私、无障碍性和影响&lt;/b&gt;。决议呼吁对自动化输出进行人工监督、防范监控，为教育者提供 AI 培训，并让技术减少而不是增加行政负担。教师应当可以&lt;b&gt;选择不使用 AI 工具而不受惩罚&lt;/b&gt;，并享有离线休息的权利。">Education ministers meeting in Podgorica adopted a resolution on 4 Dec, <b>"Empowering educators for a democratic Europe in the digital age"</b>, setting priorities for 2027 to 2030. AI and digital tools should <b>support, not replace, professional judgement</b>. Tools should be <b>assessed for educational value, safety, privacy, accessibility and impact before adoption at scale</b>. It calls for human oversight of automated outputs, safeguards against surveillance, AI training for educators, and tech that cuts admin rather than adding to it. Teachers should be able to <b>opt out of AI tools without penalty</b> and have a right to disconnect.</p>
+<div class="pills"><a data-zh="欧洲委员会" href="https://www.coe.int/en/web/education/-/new-council-of-europe-ministerial-resolution-sets-forth-europe-s-vision-for-educators-building-democracy-in-the-age-of-ai" rel="noopener" target="_blank">Council of Europe</a></div>
+</article>
+<article class="card">
+<div class="tags"><span class="tag" data-zh="美国">USA</span><span class="tag" data-zh="调查">Survey</span><span class="tag" data-zh="教师培训">Teacher training</span></div>
+<h3 data-zh="弗吉尼亚州调查：多数学区允许学生使用 AI，但很少能够监管">Virginia survey: most school divisions allow student AI use, but few can monitor it</h3>
+<p data-zh="弗吉尼亚州教育厅向州教育委员会提交的一项调查发现，&lt;b&gt;78% 的受访学区允许学生使用 AI&lt;/b&gt;，约 63% 有一定的指引，但&lt;b&gt;只有三分之一认为准备充分&lt;/b&gt;。&lt;b&gt;55% 没有任何办法监管&lt;/b&gt; AI 的使用情况，很少有学区要求教职员工在使用 AI 前接受培训。一位委员称这些结果“令人担忧”，并问学校要如何保护学生的“思考投入”。学区总监们希望州里提供一份可接受使用政策范本，并为教师专业学习提供经费。">A Virginia Department of Education survey presented to the state board found <b>78% of responding divisions allow student AI use</b>, and about 63% have some guidance, but <b>only a third feel well prepared</b>. <b>55% have no way to monitor</b> how AI is used, and very few require teacher training before staff use AI. One board member called the findings "scary" and asked how schools will protect "cognitive effort". Superintendents want a state model acceptable-use policy and funding for professional learning.</p>
+<div class="pills"><a href="https://cardinalnews.org/2026/12/04/state-study-finds-that-most-virginia-schools-let-students-use-ai-but-many-dont-have-clear-policies-around-its-place-in-the-classroom/" rel="noopener" target="_blank">Cardinal News</a></div>
+</article>
+<div class="tbl"><table>
+<tr><th>Where</th><th>What</th><th>When</th><th>Teacher angle</th></tr>
+<tr><td>South Korea</td><td>National GenAI guide, student and teacher versions</td><td>Semester 1, 2027</td><td>Teachers on review panel</td></tr>
+<tr><td>Council of Europe</td><td>Ministerial resolution on educators and AI</td><td>Adopted 4 Dec; 2027–30 priorities</td><td>Right to opt out, AI training</td></tr>
+<tr><td>Virginia, USA</td><td>State survey of AI use in schools</td><td>Presented this week; guidance coming</td><td>Little training, no monitoring in 55%</td></tr>
+</table></div>
+<article class="card schools">
+<div class="tags"><span class="tag sc" data-zh="学校">Schools</span></div>
+<h3 data-zh="🏫 给学校的建议">🏫 For schools</h3>
+<p data-zh="韩国分学生、教师两个版本的做法，很适合作为 VCE AI 指引的参考：给学生具体例子，给老师课堂注意事项。欧洲“先评估再推广”和教师可选择不用的理念，值得在教职员工咨询中提出。Copilot Code 和 Qwen 4 让制作小型学习工具（甚至是本地运行的工具）变得更容易，但在学生依赖之前请先测试。对于在抖音或小红书上做内容的学生，新的智能体命令行工具是一个很好的话题，可以聊聊你到底授权了一个 App 读取和发布什么。">Korea's split guide is a handy model for VCE AI guidance: concrete examples for students, classroom watch-outs for staff. Europe's "assess before scale" and teacher opt-out ideas are worth raising in staff consultation. Copilot Code and Qwen 4 make it easier to build small study tools (even ones that run locally), but test them before students rely on them. And for students who create on Douyin or Xiaohongshu, the new agent CLI is a great prompt to talk about what you're really authorising an app to read and post.</p>
+</article>
 </section>
-
-<section id="onx" class="xgroup">
-  <h2>𝕏 On X</h2>
-  <h4>Claude</h4>
-  <article class="card"><p>@AnthropicAI: "OpenAI's @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours." About 2.2k likes. Posted 5 Dec, 6:21 am Melbourne time.</p>
-    <div class="pills"><a href="https://x.com/AnthropicAI/status/2128932614069444731" target="_blank" rel="noopener">@AnthropicAI</a></div></article>
-  <article class="card"><p>Advent of Claude (Anthropic's Ado Kukic), Day 3: <b>scheduled tasks in the cloud</b>, "a task you describe once can now run every morning with no device online", plus <b>Outcomes (beta)</b>, where a separate grader scores a Managed Agents session against your rubric. Day 4: Claude Code <b>prompt hooks</b>, where a small model rules on each tool call.</p>
-    <div class="pills"><a href="https://x.com/adocomplete/status/2128621088855003285" target="_blank" rel="noopener">Day 3: scheduled tasks</a><a href="https://x.com/adocomplete/status/2128638993021710526" target="_blank" rel="noopener">Day 3: Outcomes</a><a href="https://x.com/adocomplete/status/2128928382641750119" target="_blank" rel="noopener">Day 4: prompt hooks</a></div></article>
-  <h4>ChatGPT / OpenAI</h4>
-  <article class="card"><p>@OpenAI: "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities." About 3.1k likes. Posted 4 Dec, 7:00 am Melbourne time.</p>
-    <div class="pills"><a href="https://x.com/OpenAI/status/2128580034936087028" target="_blank" rel="noopener">@OpenAI</a></div></article>
-  <article class="card"><p>@OpenAIDevs invited builders to the <b>Built for ChatGPT Hackathon</b> in San Francisco on 10 Dec to build ChatGPT plugins, for US$100K in API credits. OpenAI's Tibo Sottiaux quoted it: "Actually, make it $1M. See you there." About 2.7k likes.</p>
-    <div class="pills"><a href="https://x.com/OpenAIDevs/status/2128613836022526291" target="_blank" rel="noopener">@OpenAIDevs</a><a href="https://x.com/thsottiaux/status/2128718792188703039" target="_blank" rel="noopener">@thsottiaux</a></div></article>
-  <article class="card"><p>@OpenAIDevs: a Stanford student used <b>Astra</b> to design a custom circuit board for a 512-LED cube that turns sound into waves of light, a nice student-project example.</p>
-    <div class="pills"><a href="https://x.com/OpenAIDevs/status/2128925705765605485" target="_blank" rel="noopener">@OpenAIDevs</a></div></article>
-  <h4>Notion</h4>
-  <article class="card"><p>@NotionHQ: "Claude, ChatGPT, Grok, Hermes, OpenBot, all plugged into Notion as the context system. Here are 10 setups worth stealing." About 2.6k likes and 3.9k bookmarks. Posted 4 Dec, 2:40 pm Melbourne time.</p>
-    <div class="pills"><a href="https://x.com/NotionHQ/status/2128695794287120556" target="_blank" rel="noopener">@NotionHQ</a></div></article>
-  <h4>Grok</h4>
-  <article class="card"><p>Eric Zakariasson: "today we're launching Grok for Builders! … you get tokens, early access, and a direct line to the team building grok." About 1.8k likes. Posted 5 Dec, 4:31 am Melbourne time.</p>
-    <div class="pills"><a href="https://x.com/ericzakariasson/status/2128904992685973913" target="_blank" rel="noopener">@ericzakariasson</a></div></article>
-  <article class="card"><p>@bot (Grok Bot): "Grok Bot can now make calls from your own phone number," part of a set of quality-of-life updates. About 1.9k likes. Grok Bot 1.7.0 (3 Dec) also lets routines use saved logins.</p>
-    <div class="pills"><a href="https://x.com/bot/status/2128928386970255681" target="_blank" rel="noopener">@bot</a><a href="https://x.com/ericzakariasson/status/2128581497754145244" target="_blank" rel="noopener">Grok Bot 1.7.0</a></div></article>
-  <article class="card"><p>Elon Musk on this week's cryptography warnings: "there is no immediate risk to your bank account or cryptocurrency." About 33k likes. Posted 4 Dec, 9:19 pm Melbourne time.</p>
-    <div class="pills"><a href="https://x.com/elonmusk/status/2128796425622552680" target="_blank" rel="noopener">@elonmusk</a></div></article>
+<section class="xgroup" id="onx">
+<h2 data-zh="𝕏 X 动态">𝕏 On X</h2>
+<h4 data-zh="Claude">Claude</h4>
+<article class="card"><p data-zh="@AnthropicAI：“OpenAI 的 @merettm 最近公布了他们模型的预训练损失趋势。现在，我们的首席科学官 Jared Kaplan 也来分享我们的。”约 2,200 点赞。墨尔本时间 12 月 5 日上午 6:21 发布。">@AnthropicAI: "OpenAI's @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours." About 2.2k likes. Posted 5 Dec, 6:21 am Melbourne time.</p>
+<div class="pills"><a href="https://x.com/AnthropicAI/status/2128932614069444731" rel="noopener" target="_blank">@AnthropicAI</a></div></article>
+<article class="card"><p data-zh="Advent of Claude（Anthropic 的 Ado Kukic）第 3 天：&lt;b&gt;云端定时任务&lt;/b&gt;，“描述一次的任务，现在可以在没有设备在线的情况下每天早上运行”，以及 &lt;b&gt;Outcomes（测试版）&lt;/b&gt;，由独立评分器按你的评分标准为 Managed Agents 会话打分。第 4 天：Claude Code &lt;b&gt;prompt hooks&lt;/b&gt;，由一个小模型对每次工具调用作出裁决。">Advent of Claude (Anthropic's Ado Kukic), Day 3: <b>scheduled tasks in the cloud</b>, "a task you describe once can now run every morning with no device online", plus <b>Outcomes (beta)</b>, where a separate grader scores a Managed Agents session against your rubric. Day 4: Claude Code <b>prompt hooks</b>, where a small model rules on each tool call.</p>
+<div class="pills"><a data-zh="第 3 天：定时任务" href="https://x.com/adocomplete/status/2128621088855003285" rel="noopener" target="_blank">Day 3: scheduled tasks</a><a data-zh="第 3 天：Outcomes" href="https://x.com/adocomplete/status/2128638993021710526" rel="noopener" target="_blank">Day 3: Outcomes</a><a data-zh="第 4 天：prompt hooks" href="https://x.com/adocomplete/status/2128928382641750119" rel="noopener" target="_blank">Day 4: prompt hooks</a></div></article>
+<h4 data-zh="ChatGPT / OpenAI">ChatGPT / OpenAI</h4>
+<article class="card"><p data-zh="@OpenAI：“OpenAI 基金会将向 Frontier for All 投入 1 亿美元，帮助非营利组织运用 AI 造福社区。”约 3,100 点赞。墨尔本时间 12 月 4 日上午 7:00 发布。">@OpenAI: "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities." About 3.1k likes. Posted 4 Dec, 7:00 am Melbourne time.</p>
+<div class="pills"><a href="https://x.com/OpenAI/status/2128580034936087028" rel="noopener" target="_blank">@OpenAI</a></div></article>
+<article class="card"><p data-zh="@OpenAIDevs 邀请开发者参加 12 月 10 日在旧金山举行的 &lt;b&gt;Built for ChatGPT 黑客松&lt;/b&gt;，开发 ChatGPT 插件，奖励 10 万美元 API 额度。OpenAI 的 Tibo Sottiaux 转发说：“其实，改成 100 万美元吧。到时见。”约 2,700 点赞。">@OpenAIDevs invited builders to the <b>Built for ChatGPT Hackathon</b> in San Francisco on 10 Dec to build ChatGPT plugins, for US$100K in API credits. OpenAI's Tibo Sottiaux quoted it: "Actually, make it $1M. See you there." About 2.7k likes.</p>
+<div class="pills"><a href="https://x.com/OpenAIDevs/status/2128613836022526291" rel="noopener" target="_blank">@OpenAIDevs</a><a href="https://x.com/thsottiaux/status/2128718792188703039" rel="noopener" target="_blank">@thsottiaux</a></div></article>
+<article class="card"><p data-zh="@OpenAIDevs：一名斯坦福学生用 &lt;b&gt;Astra&lt;/b&gt; 为一个 512 颗 LED 的光立方设计了定制电路板，能把声音变成光波，是个不错的学生项目案例。">@OpenAIDevs: a Stanford student used <b>Astra</b> to design a custom circuit board for a 512-LED cube that turns sound into waves of light, a nice student-project example.</p>
+<div class="pills"><a href="https://x.com/OpenAIDevs/status/2128925705765605485" rel="noopener" target="_blank">@OpenAIDevs</a></div></article>
+<h4 data-zh="Notion">Notion</h4>
+<article class="card"><p data-zh="@NotionHQ：“Claude、ChatGPT、Grok、Hermes、OpenBot，全都以 Notion 作为上下文系统接入。这里有 10 个值得借鉴的配置。”约 2,600 点赞、3,900 收藏。墨尔本时间 12 月 4 日下午 2:40 发布。">@NotionHQ: "Claude, ChatGPT, Grok, Hermes, OpenBot, all plugged into Notion as the context system. Here are 10 setups worth stealing." About 2.6k likes and 3.9k bookmarks. Posted 4 Dec, 2:40 pm Melbourne time.</p>
+<div class="pills"><a href="https://x.com/NotionHQ/status/2128695794287120556" rel="noopener" target="_blank">@NotionHQ</a></div></article>
+<h4 data-zh="Grok">Grok</h4>
+<article class="card"><p data-zh="Eric Zakariasson：“今天我们推出 Grok for Builders！……你会获得 token、抢先体验，并能直接联系打造 Grok 的团队。”约 1,800 点赞。墨尔本时间 12 月 5 日凌晨 4:31 发布。">Eric Zakariasson: "today we're launching Grok for Builders! … you get tokens, early access, and a direct line to the team building grok." About 1.8k likes. Posted 5 Dec, 4:31 am Melbourne time.</p>
+<div class="pills"><a href="https://x.com/ericzakariasson/status/2128904992685973913" rel="noopener" target="_blank">@ericzakariasson</a></div></article>
+<article class="card"><p data-zh="@bot（Grok Bot）：“Grok Bot 现在可以用你自己的电话号码打电话了”，这是一系列便利更新之一。约 1,900 点赞。Grok Bot 1.7.0（12 月 3 日）还让例行任务可以使用已保存的登录信息。">@bot (Grok Bot): "Grok Bot can now make calls from your own phone number," part of a set of quality-of-life updates. About 1.9k likes. Grok Bot 1.7.0 (3 Dec) also lets routines use saved logins.</p>
+<div class="pills"><a href="https://x.com/bot/status/2128928386970255681" rel="noopener" target="_blank">@bot</a><a href="https://x.com/ericzakariasson/status/2128581497754145244" rel="noopener" target="_blank">Grok Bot 1.7.0</a></div></article>
+<article class="card"><p data-zh="埃隆·马斯克谈本周的密码学警告：“你的银行账户或加密货币没有迫在眉睫的风险。”约 3.3 万点赞。墨尔本时间 12 月 4 日晚上 9:19 发布。">Elon Musk on this week's cryptography warnings: "there is no immediate risk to your bank account or cryptocurrency." About 33k likes. Posted 4 Dec, 9:19 pm Melbourne time.</p>
+<div class="pills"><a href="https://x.com/elonmusk/status/2128796425622552680" rel="noopener" target="_blank">@elonmusk</a></div></article>
 </section>
-
 <section id="gaps">
-  <h2>Gaps</h2>
-  <article class="card gaps">
-    <h3>What we didn't find today</h3>
-    <p class="s">There was no new Victorian, VCAA or federal AI-in-schools announcement. There were no verified new releases from Kimi, Baidu or MiniMax. Reports of Tencent's Apexio-1.0 and HyProver, Doubao's "AI colleague" and a Baidu model-trading platform appeared only on aggregator sites, so they aren't covered. One site reported GPT-6.1 Terra as new on 4 Dec, but OpenAI launched it on 26 Oct, and OpenAI Presence dates from July. @claudeai and @ChatGPTapp posted nothing notable in the window, and @grok posted only replies. Recent UNESCO cyberbullying and Cambridge AI-tutor studies fall outside the window (1–2 Dec).</p>
-  </article>
+<h2 data-zh="缺口">Gaps</h2>
+<article class="card gaps">
+<h3 data-zh="今天没找到的内容">What we didn't find today</h3>
+<p class="s" data-zh="维多利亚州、VCAA 或联邦层面没有新的 AI 学校教育公告。Kimi、百度或 MiniMax 没有可核实的新发布。关于腾讯 Apexio-1.0 和 HyProver、豆包“AI 同事”以及百度模型交易平台的报道只出现在聚合网站上，因此未收录。有网站在 12 月 4 日把 GPT-6.1 Terra 报道为新品，但 OpenAI 是在 10 月 26 日推出的，OpenAI Presence 则早在 7 月就有了。@claudeai 和 @ChatGPTapp 在时间窗口内没有值得注意的发帖，@grok 发的只有回复。近期 UNESCO 网络欺凌研究和剑桥 AI 导师研究不在本期时间范围内（12 月 1–2 日）。">There was no new Victorian, VCAA or federal AI-in-schools announcement. There were no verified new releases from Kimi, Baidu or MiniMax. Reports of Tencent's Apexio-1.0 and HyProver, Doubao's "AI colleague" and a Baidu model-trading platform appeared only on aggregator sites, so they aren't covered. One site reported GPT-6.1 Terra as new on 4 Dec, but OpenAI launched it on 26 Oct, and OpenAI Presence dates from July. @claudeai and @ChatGPTapp posted nothing notable in the window, and @grok posted only replies. Recent UNESCO cyberbullying and Cambridge AI-tutor studies fall outside the window (1–2 Dec).</p>
+</article>
 </section>
 </main>
+<footer class="wrap" data-zh="AI 简报 · 2026 年 12 月 5 日星期六 · 为 JC 精选&lt;br&gt;语音播报：Gemini 语音（Puck），为本页生成。">AI Briefing · Saturday 5 December 2026 · Curated for JC<br/>Audio narration: Gemini voice (Puck), made for this page.</footer>
+<button aria-label="Back to top" id="top">↑</button>
 
-<footer class="wrap">AI Briefing · Saturday 5 December 2026 · Curated for JC<br>Audio narration: Microsoft neural voice (en-AU Natasha), generated for this page.</footer>
-
-<button id="top" aria-label="Back to top">↑</button>
 
 <script>
 (function(){
   "use strict";
   var $ = function(s,r){return (r||document).querySelector(s);};
   var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
-  var PD = [35.28, 58.51, 63.41, 51.41, 56.95, 48.41, 33.7, 44.59, 28.34], CD = [60.96, 56.06, 52.58, 44.69, 47.18, 55.58, 55.7, 39.86, 46.46, 39.46, 35.04, 19.78, 21.74, 17.76, 23.88, 12.96, 21.12, 17.57, 17.18, 15.07, 49.27];
-  var OFF = []; var TOTAL = PD.reduce(function(a,d,i){ OFF[i]=a; return a+d; },0);
+  var TRACKS = {"en": {"src": "audio/briefing-en.mp3", "dur": 363.0, "starts": [0, 29.35, 78.3, 133.9, 178.9, 225.45, 269.4, 300.35, 341.1]}, "zh": {"src": "audio/briefing-zh.mp3", "dur": 360.36, "starts": [0, 26.65, 70.8, 121.85, 171.8, 219.35, 261.8, 295.4, 337.85]}};
+
+  /* ---------- font size (shared key: brief-fs) ---------- */
+  var FS = ["s","m","l"];
+  var FS_SHORT = {en:{s:"S",m:"M",l:"L"}, zh:{s:"小",m:"中",l:"大"}};
+  var FS_LONG = {en:{s:"Small",m:"Medium",l:"Large"}, zh:{s:"小",m:"中",l:"大"}};
+  var fs = "m";
+  try{ var fsv = localStorage.getItem("brief-fs"); if(FS.indexOf(fsv)>=0) fs=fsv; }catch(e){}
+  function paintFs(){
+    var short = FS_SHORT[lang][fs], long = FS_LONG[lang][fs];
+    var lab = $("#fslabel"); if(lab) lab.textContent = short;
+    var btn = $("#fsbtn"); if(btn){
+      var prefix = lang==="zh" ? "字体大小：" : "Font size: ";
+      btn.setAttribute("aria-label", prefix + long);
+      btn.setAttribute("title", prefix + long);
+    }
+  }
+  function setFs(v, save){
+    fs = (FS.indexOf(v)>=0) ? v : "m";
+    document.documentElement.setAttribute("data-fs", fs);
+    if(save){ try{ localStorage.setItem("brief-fs", fs); }catch(e){} }
+    paintFs();
+    if(typeof fitSlides==="function"){ requestAnimationFrame(function(){ fitSlides(); }); }
+  }
+  function cycleFs(){ setFs(FS[(FS.indexOf(fs)+1)%FS.length], true); }
+    var UI = {
+    en:{ listen:"Listen to briefing", pause:"Pause briefing", ready:"Gemini voice (Puck) · ", prev:"Previous paragraph", next:"Next paragraph", seek:"Seek",
+         playing:"Playing", paused:"Paused", para:"paragraph", of:"of", done:"Finished · tap ▶ to listen again", warn:"Sorry, the audio couldn't load. Check your connection and try again.", min:" min read", title:"AI Briefing · Sat 5 Dec 2026" },
+    zh:{ listen:"收听简报", pause:"暂停简报", ready:"Gemini 语音 (Puck) · ", prev:"上一段", next:"下一段", seek:"进度",
+         playing:"播放中", paused:"已暂停", para:"第", of:"/", done:"播放完毕 · 点 ▶ 重新收听", warn:"抱歉，音频加载失败，请检查网络后重试。", min:" 分钟阅读", title:"AI 简报 · 2026年12月5日 周六" }
+  };
+  var lang = "en";
+  try{ var sl = localStorage.getItem("brief-lang"); if(sl==="zh"||sl==="en") lang = sl; }catch(e){}
+  function T(k){ return UI[lang][k]; }
+  function tr(){ return TRACKS[lang]; }
   function pad(n){ return (n<10?"0":"")+n; }
   function fmt(t){ t=Math.max(0,Math.round(t)); return Math.floor(t/60)+":"+pad(t%60); }
-  function pfile(i){ return "audio/p"+pad(i+1)+".mp3"; }
-  function cfile(i){ return "audio/c"+pad(i+1)+".mp3"; }
 
   /* ---------- theme ---------- */
   var root = document.documentElement;
@@ -335,10 +365,14 @@ html[data-fs="s"]{--fs:.9}html[data-fs="l"]{--fs:1.15}
     root.setAttribute("data-theme", next);
     try{ localStorage.setItem("brief-theme", next);}catch(e){}
   });
+  $("#fsbtn").addEventListener("click", cycleFs);
+  setFs(fs, false);
 
-  /* ---------- reading time ---------- */
+
+  /* ---------- reading time (measured on the English text) ---------- */
   var words = ($("main").innerText || $("main").textContent).trim().split(/\s+/).length;
-  $("#rt").textContent = Math.max(1, Math.round(words/220)) + " min read";
+  var rtMin = Math.max(1, Math.round(words/220));
+  function paintRt(){ $("#rt").textContent = (lang==="zh" ? rtMin : rtMin) + T("min"); }
 
   /* ---------- back to top + active tab ---------- */
   var topBtn = $("#top");
@@ -359,9 +393,9 @@ html[data-fs="s"]{--fs:.9}html[data-fs="l"]{--fs:1.15}
 
   /* ---------- elements ---------- */
   var pp=$("#pp"), pstatus=$("#pstatus"), seek=$("#seek"), tcur=$("#tcur"), ttot=$("#ttot"), rateSel=$("#rate"), warn=$("#warn");
-  var paras = $$("#script p");
+  var scripts = { en:$$("#script-en p"), zh:$$("#script-zh p") };
+  function paras(){ return scripts[lang]; }
   var cards = $$("main .card");
-  ttot.textContent = fmt(TOTAL);
   try{ var r = localStorage.getItem("brief-rate"); if(r) rateSel.value = r; }catch(e){}
   function rate(){ return parseFloat(rateSel.value) || 1; }
 
@@ -369,50 +403,56 @@ html[data-fs="s"]{--fs:.9}html[data-fs="l"]{--fs:1.15}
   var audio = new Audio();
   audio.preload = "auto";
   try{ audio.preservesPitch = true; }catch(e){}
-  // state: mode "main" | "card" | null ; idx = paragraph or card index
-  var st = { mode:null, idx:0, playing:false, btn:null, pendingSeek:0, useSpeech:false };
+  var st = { mode:null, idx:0, playing:false, btn:null, pendingSeek:0 };
+  var switching = false, dragging = false;
 
   function clearHL(){
     $$(".reading").forEach(function(e){ e.classList.remove("reading"); });
     $$(".say.on").forEach(function(b){ b.classList.remove("on","loading"); b.textContent = "🔊"; });
   }
-  function hlPara(i){
-    paras.forEach(function(p,j){ p.classList.toggle("reading", j===i); });
-    if($("details.script").open && paras[i]){ try{ paras[i].scrollIntoView({block:"nearest",behavior:"smooth"}); }catch(e){} }
+  function paraAt(t){
+    var S = tr().starts, i = 0;
+    while(i < S.length-1 && t >= S[i+1]) i++;
+    return i;
   }
+  function hlPara(i){
+    paras().forEach(function(p,j){ p.classList.toggle("reading", j===i); });
+    if($("details.script").open && paras()[i]){ try{ paras()[i].scrollIntoView({block:"nearest",behavior:"smooth"}); }catch(e){} }
+  }
+  function idleStatus(){ return T("ready") + fmt(tr().dur); }
   function ui(){
     var mainPlaying = st.mode==="main" && st.playing;
     pp.textContent = mainPlaying ? "❚❚" : "▶";
-    pp.setAttribute("aria-label", mainPlaying ? "Pause briefing" : "Listen to briefing");
+    pp.setAttribute("aria-label", mainPlaying ? T("pause") : T("listen"));
     if(st.mode==="main"){
-      pstatus.textContent = (st.playing?"Playing":"Paused") + " · paragraph " + (st.idx+1) + " of " + PD.length + (st.useSpeech?" · device voice":"");
+      var n = st.idx+1, tot = tr().starts.length;
+      pstatus.textContent = (st.playing?T("playing"):T("paused")) + " · " + (lang==="zh" ? ("第 "+n+" / "+tot+" 段") : ("paragraph "+n+" of "+tot));
     }
   }
-  function globalTime(){ return st.mode==="main" ? OFF[st.idx] + (st.useSpeech?0:(audio.currentTime||0)) : 0; }
   function paintSeek(){
     if(st.mode!=="main" || dragging) return;
-    var g = globalTime();
-    seek.value = Math.round(g / TOTAL * 1000);
-    tcur.textContent = fmt(g / 1);
+    var t = audio.currentTime||0, d = tr().dur;
+    seek.value = Math.round(Math.min(1,t/d) * 1000);
+    tcur.textContent = fmt(t);
+    var i = paraAt(t);
+    if(i !== st.idx){ st.idx = i; hlPara(i); ui(); }
   }
-
   function mediaSession(){
     if(!("mediaSession" in navigator)) return;
     try{
-      navigator.mediaSession.metadata = new MediaMetadata({title:"AI Briefing · Sat 5 Dec 2026", artist:"Curated for JC", album:"AI Briefing"});
+      navigator.mediaSession.metadata = new MediaMetadata({title:T("title"), artist:"JC", album:"AI Briefing"});
       navigator.mediaSession.setActionHandler("play", function(){ resume(); });
       navigator.mediaSession.setActionHandler("pause", function(){ pause(); });
       navigator.mediaSession.setActionHandler("previoustrack", function(){ jumpPara(st.idx-1); });
       navigator.mediaSession.setActionHandler("nexttrack", function(){ jumpPara(st.idx+1); });
     }catch(e){}
   }
-
   function playSrc(src, offset){
-    st.useSpeech = false;
-    audio.src = src;
+    if(audio.getAttribute("src") !== src){ audio.src = src; }
     st.pendingSeek = offset || 0;
+    if(audio.readyState >= 1 && audio.getAttribute("src") === src){ try{ audio.currentTime = st.pendingSeek; }catch(e){} st.pendingSeek = 0; }
     audio.playbackRate = rate(); audio.defaultPlaybackRate = rate();
-    var p = audio.play();   // called synchronously inside the tap handler (iOS requirement)
+    var p = audio.play();   // synchronous inside the tap handler (iOS requirement)
     if(p && p.catch) p.catch(function(err){
       if(err && err.name === "NotAllowedError"){ st.playing=false; ui(); return; }
       onAudioFail();
@@ -425,148 +465,97 @@ html[data-fs="s"]{--fs:.9}html[data-fs="l"]{--fs:1.15}
   audio.addEventListener("play", function(){ audio.playbackRate = rate(); });
   audio.addEventListener("timeupdate", paintSeek);
   audio.addEventListener("ended", function(){
-    if(st.useSpeech) return;
-    if(st.mode==="main"){
-      if(st.idx < PD.length-1){ st.idx++; hlPara(st.idx); ui(); playSrc(pfile(st.idx), 0); }
-      else finish();
-    } else if(st.mode==="card"){ stop(); }
+    if(st.mode==="main") finish(); else if(st.mode==="card") stop();
   });
   audio.addEventListener("error", function(){ if(st.mode && audio.getAttribute("src")) onAudioFail(); });
-  audio.addEventListener("pause", function(){ if(st.mode && !audio.ended && st.playing && !st.useSpeech && !switching){ st.playing=false; ui(); syncCardBtn(); } });
-  audio.addEventListener("playing", function(){ if(st.mode){ st.playing = true; ui(); } });
-  var switching = false;
-
-  function syncCardBtn(){
-    if(st.btn){ st.btn.classList.remove("loading"); st.btn.textContent = st.playing ? "■" : "▶"; }
-  }
+  audio.addEventListener("pause", function(){ if(st.mode && !audio.ended && st.playing && !switching){ st.playing=false; ui(); syncCardBtn(); } });
+  audio.addEventListener("playing", function(){
+    if(st.mode){ st.playing = true; ui(); }
+    if(st.btn){ st.btn.classList.remove("loading"); st.btn.textContent="■"; }
+  });
+  function syncCardBtn(){ if(st.btn){ st.btn.classList.remove("loading"); st.btn.textContent = st.playing ? "■" : "▶"; } }
 
   function startMain(i, offset){
     if(st.mode !== "main"){ stopAll(false); }
-    st.mode="main"; st.idx=Math.max(0,Math.min(PD.length-1,i)); st.playing=true;
-    hlPara(st.idx); ui(); mediaSession();
-    switching = true; playSrc(pfile(st.idx), offset||0); switching = false;
+    var S = tr().starts;
+    i = Math.max(0, Math.min(S.length-1, i));
+    st.mode="main"; st.idx=i; st.playing=true;
+    hlPara(i); ui(); mediaSession();
+    switching = true; playSrc(tr().src, S[i] + (offset||0)); switching = false;
   }
-  function jumpPara(i){ if(i<0||i>=PD.length) return; if(st.useSpeech){ speechMain(i); } else startMain(i,0); }
-  function pause(){
-    st.playing=false; if(st.useSpeech){ speechStop(); } else audio.pause(); ui(); syncCardBtn();
-  }
+  function jumpPara(i){ if(i<0||i>=tr().starts.length) return; startMain(i,0); }
+  function pause(){ st.playing=false; audio.pause(); ui(); syncCardBtn(); }
   function resume(){
     if(!st.mode){ startMain(0,0); return; }
-    if(st.useSpeech){ st.mode==="main" ? speechMain(st.idx) : null; return; }
     st.playing=true; audio.playbackRate = rate();
     var p = audio.play(); if(p&&p.catch) p.catch(function(){}); ui(); syncCardBtn();
   }
   function stopAll(resetUI){
     switching = true; try{ audio.pause(); }catch(e){} switching = false;
-    speechStop();
     st.mode=null; st.playing=false; st.btn=null; clearHL();
     if(resetUI!==false){
-      pp.textContent="▶"; seek.value=0; tcur.textContent="0:00";
-      pstatus.textContent="Natural Australian voice · " + Math.floor(TOTAL/60) + " min " + Math.round(TOTAL%60) + " s";
+      pp.textContent="▶"; pp.setAttribute("aria-label", T("listen")); seek.value=0; tcur.textContent="0:00";
+      pstatus.textContent = idleStatus();
     }
   }
   function stop(){ stopAll(true); }
-  function finish(){ stopAll(true); seek.value=1000; tcur.textContent=fmt(TOTAL); pstatus.textContent="Finished · tap ▶ to listen again"; }
+  function finish(){ stopAll(true); seek.value=1000; tcur.textContent=fmt(tr().dur); pstatus.textContent=T("done"); }
 
   pp.addEventListener("click", function(){
     if(st.mode==="main"){ st.playing ? pause() : resume(); } else startMain(0,0);
   });
   $("#stop").addEventListener("click", stop);
-  $("#prev").addEventListener("click", function(){ if(st.mode==="main"){ (!st.useSpeech && audio.currentTime>3) ? startMain(st.idx,0) : jumpPara(st.idx-1); } else startMain(0,0); });
+  $("#prev").addEventListener("click", function(){ if(st.mode==="main"){ (audio.currentTime - tr().starts[st.idx] > 3) ? startMain(st.idx,0) : jumpPara(st.idx-1); } else startMain(0,0); });
   $("#next").addEventListener("click", function(){ if(st.mode==="main") jumpPara(st.idx+1); else startMain(1,0); });
-  paras.forEach(function(p,i){ p.addEventListener("click", function(){ if(st.useSpeech && st.mode==="main") speechMain(i); else startMain(i,0); }); });
+  function bindParas(list){ list.forEach(function(p,i){ p.addEventListener("click", function(){ startMain(i,0); }); }); }
+  bindParas(scripts.en); bindParas(scripts.zh);
 
-  var dragging = false;
-  seek.addEventListener("input", function(){ dragging = true; tcur.textContent = fmt(seek.value/1000*TOTAL); });
+  seek.addEventListener("input", function(){ dragging = true; tcur.textContent = fmt(seek.value/1000*tr().dur); });
   seek.addEventListener("change", function(){
     dragging = false;
-    var g = seek.value/1000*TOTAL, i = 0;
-    while(i < PD.length-1 && g >= OFF[i+1]) i++;
-    var off = g - OFF[i];
-    if(st.mode==="main" && i===st.idx && !st.useSpeech){ try{ audio.currentTime = off; }catch(e){} if(!st.playing) resume(); }
-    else if(st.useSpeech){ speechMain(i); }
-    else startMain(i, off);
+    var t = seek.value/1000*tr().dur;
+    if(st.mode==="main"){ try{ audio.currentTime = t; }catch(e){} if(!st.playing) resume(); }
+    else { stopAll(false); st.mode="main"; st.playing=true; st.idx=paraAt(t); hlPara(st.idx); ui(); mediaSession(); switching=true; playSrc(tr().src, t); switching=false; }
   });
   rateSel.addEventListener("change", function(){
     try{ localStorage.setItem("brief-rate", rateSel.value);}catch(e){}
     audio.playbackRate = rate(); audio.defaultPlaybackRate = rate();
-    if(st.useSpeech && st.playing){ st.mode==="main" ? speechMain(st.idx) : null; }
   });
 
-  /* per-card buttons */
-  cards.forEach(function(card, ci){
-    var b = document.createElement("button");
-    b.className="say"; b.type="button"; b.textContent="🔊"; b.setAttribute("aria-label","Listen to this story");
-    card.appendChild(b);
-    b.addEventListener("click", function(){
-      if(st.mode==="card" && st.btn===b){ st.playing ? pause() : resume(); return; }
-      stopAll(true);
-      st.mode="card"; st.idx=ci; st.btn=b; st.playing=true;
-      card.classList.add("reading"); b.classList.add("on","loading"); b.textContent="■";
-      switching = true; playSrc(cfile(ci), 0); switching = false;
-    });
-  });
-  audio.addEventListener("playing", function(){ if(st.btn){ st.btn.classList.remove("loading"); st.btn.textContent="■"; } });
-
-  /* ---------- fallback: device speech ---------- */
-  var synth = window.speechSynthesis, canSpeak = !!(synth && window.SpeechSynthesisUtterance), voices = [], tok = 0;
-  function rank(v){ var l=(v.lang||"").replace("_","-").toLowerCase(), n=(v.name||"").toLowerCase(), s=0;
-    if(l.indexOf("en-au")===0) s+=300; else if(l.indexOf("en-gb")===0) s+=200; else if(l.indexOf("en-us")===0) s+=150; else if(l.indexOf("en")===0) s+=100; else return -1;
-    if(/natural|neural|premium|enhanced|siri|google|online/.test(n)) s+=50; return s; }
-  function loadVoices(){ if(!canSpeak) return; var l=synth.getVoices()||[]; voices=l.filter(function(v){return rank(v)>=0;}).sort(function(a,b){return rank(b)-rank(a);}); }
-  if(canSpeak){ loadVoices(); try{ synth.onvoiceschanged = loadVoices; }catch(e){} }
-  function chunk(text){
-    var parts = text.match(/[^.!?…]+[.!?…]+["”’)]*\s*|[^.!?…]+$/g) || [text], out=[];
-    parts.forEach(function(p){ p=p.trim(); while(p.length>220){ var c=p.lastIndexOf(" ",220); if(c<1)c=220; out.push(p.slice(0,c)); p=p.slice(c).trim(); } if(p) out.push(p); });
-    return out;
-  }
-  function speechStop(){ tok++; if(canSpeak) synth.cancel(); }
-  function speakList(list, done){
-    var my = ++tok, k = 0;
-    (function nx(){
-      if(my!==tok) return;
-      if(k>=list.length){ done && done(); return; }
-      var u = new SpeechSynthesisUtterance(list[k]); var v = voices[0];
-      if(v){ u.voice=v; u.lang=v.lang; } else u.lang="en-AU";
-      u.rate = rate();
-      u.onend = function(){ if(my!==tok) return; k++; nx(); };
-      u.onerror = function(e){ if(my!==tok) return; if(e && (e.error==="interrupted"||e.error==="canceled")) return; k++; setTimeout(nx,50); };
-      synth.speak(u);
-    })();
-  }
-  function speechMain(i){
-    if(!canSpeak){ return; }
-    synth.cancel(); st.mode="main"; st.idx=i; st.playing=true; st.useSpeech=true; hlPara(i); ui(); paintSeekSpeech();
-    speakList(chunk(paras[i].textContent.trim()), function(){ if(st.idx < PD.length-1) speechMain(st.idx+1); else finish(); });
-  }
-  function paintSeekSpeech(){ seek.value = Math.round(OFF[st.idx]/TOTAL*1000); tcur.textContent = fmt(OFF[st.idx]); }
   function onAudioFail(){
-    if(st.useSpeech || !st.mode) return;
-    if(!canSpeak){ warn.textContent = "Sorry, the audio couldn't load. Check your connection and try again."; warn.style.display="block"; stop(); return; }
-    warn.textContent = "Audio couldn't load, so your device's voice is reading instead."; warn.style.display="block";
-    if(st.mode==="main"){ speechMain(st.idx); }
-    else {
-      var card = cards[st.idx]; var parts=[];
-      $$("h3, p, blockquote", card).forEach(function(el){ var t=el.textContent.trim(); if(t) parts.push(t); });
-      st.useSpeech = true; synth.cancel();
-      speakList(chunk(parts.join(" ").replace(/🏫\s*/g,"")), function(){ stop(); });
-    }
+    if(!st.mode) return;
+    warn.textContent = T("warn"); warn.style.display="block"; stop();
   }
-  window.addEventListener("pagehide", function(){ if(canSpeak) synth.cancel(); });
+
+  /* ---------- language toggle ---------- */
+  var zhEls = $$("[data-zh]");
+  function setLang(l, save){
+    var changed = (l !== lang);
+    if(changed || st.mode){ stopAll(true); }
+    lang = l;
+    if(save){ try{ localStorage.setItem("brief-lang", l); }catch(e){} }
+    root.setAttribute("data-lang", l);
+    root.setAttribute("lang", l==="zh" ? "zh-CN" : "en-AU");
+    zhEls.forEach(function(el){
+      if(el.getAttribute("data-en") === null) el.setAttribute("data-en", el.innerHTML);
+      el.innerHTML = (l==="zh") ? el.getAttribute("data-zh") : el.getAttribute("data-en");
+    });
+    $$("#langsw button").forEach(function(b){ var on = b.getAttribute("data-l")===l; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on?"true":"false"); });
+    $("#script-en").hidden = (l!=="en"); $("#script-zh").hidden = (l!=="zh");
+    warn.style.display="none";
+    document.title = T("title");
+    ttot.textContent = fmt(tr().dur);
+    pstatus.textContent = idleStatus();
+    pp.setAttribute("aria-label", T("listen"));
+    $("#seek").setAttribute("aria-label", T("seek"));
+    $("#prev").setAttribute("aria-label", T("prev")); $("#next").setAttribute("aria-label", T("next"));
+    paintRt(); paintFs();
+  }
+  $$("#langsw button").forEach(function(b){ b.addEventListener("click", function(){ setLang(b.getAttribute("data-l"), true); }); });
+  setLang(lang, false);
+  window.addEventListener("pagehide", function(){ try{ audio.pause(); }catch(e){} });
 })();
 
-</script>
-<script>
-(function(){
-  var FS=["s","m","l"], LONG={s:"Small",m:"Medium",l:"Large"}, fs="m";
-  try{var v=localStorage.getItem("brief-fs"); if(FS.indexOf(v)>=0) fs=v;}catch(e){}
-  var btn=document.getElementById("fsbtn"), lab=document.getElementById("fslabel");
-  function set(v,save){ fs=FS.indexOf(v)>=0?v:"m"; document.documentElement.setAttribute("data-fs",fs);
-    if(save){try{localStorage.setItem("brief-fs",fs);}catch(e){}}
-    lab.textContent=fs.toUpperCase(); btn.setAttribute("aria-label","Font size: "+LONG[fs]); btn.setAttribute("title","Font size: "+LONG[fs]); }
-  btn.addEventListener("click",function(){ set(FS[(FS.indexOf(fs)+1)%3],true); });
-  set(fs,false);
-})();
 </script>
 </body>
 </html>
