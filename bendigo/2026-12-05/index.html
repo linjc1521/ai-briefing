@@ -13,7 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet"></noscript>
 <style>:root{--fs:1;--bg:#FAFAF7;--ink:#1B1B19;--muted:#6C6C66;--rule:rgba(27,27,25,.14);--accent:#2E5E4A;--on-accent:#fff;
---top:48px;--bar:60px;--safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+--top:48px;--bar:60px;--safe-t:env(safe-area-inset-top,0px);--safe-b:max(env(safe-area-inset-bottom,0px),var(--tb,0px));
 --serif:Newsreader,"Noto Serif SC",Georgia,serif;--sans:Inter,"Noto Sans SC",system-ui,-apple-system,sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#121211;--ink:#EDEDE8;--muted:#9B9B94;--rule:rgba(237,237,232,.16);--accent:#8DB8A0;--on-accent:#101110}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -119,6 +119,8 @@ html.nodvh .slide{height:var(--app-h,100vh)}
 /* touches that start on bar gaps/labels fall through to the page; only the controls capture */
 .top,.abar{pointer-events:none}
 .top button,.top a,.top #count,.abar button,.abar input{pointer-events:auto}
+
+.top,.abar{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
 </style>
 </head>
 <body>
@@ -167,6 +169,16 @@ function fit(){
 }
 function setAppH(){var ok=false;try{ok=window.CSS&&CSS.supports&&CSS.supports("height","100dvh");}catch(e){}
   if(ok)return;R.classList.add("nodvh");R.style.setProperty("--app-h",window.innerHeight+"px");}
+/* iOS 26 Safari floating glass toolbar overlays ~90px at the bottom without shrinking innerHeight: reserve room */
+function setTB(){var ua=navigator.userAgent,tb=0;
+  var ios=/iP(hone|od|ad)/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  var standalone=window.navigator.standalone||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+  var inapp=/MicroMessenger|FBAN|FBAV|Instagram|Line\//i.test(ua);
+  var safari=ios&&/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS/.test(ua);
+  if(safari&&!standalone&&!inapp)tb=86;
+  var vv=window.visualViewport;if(vv){var cov=window.innerHeight-(vv.height+vv.offsetTop);if(cov>tb)tb=Math.round(cov);}
+  R.style.setProperty("--tb",tb+"px");}
+setTB();if(window.visualViewport)visualViewport.addEventListener("resize",function(){setTB();fitSoon();});
 setAppH();
 function resnap(){ /* after font/lang/resize changes, re-align to the current slide so we never rest between two */
   if(!H5)return;var s=slides[idx];if(s&&Math.abs(window.scrollY-s.offsetTop)>1){R.style.scrollSnapType="none";window.scrollTo(0,s.offsetTop);requestAnimationFrame(function(){R.style.scrollSnapType="";});}}
