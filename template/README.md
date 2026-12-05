@@ -1,3 +1,7 @@
+> **Current format: `template/v3/`** (Neighbourly Notes design, see `template/v3/README.md`). Daily runs use
+> `python3 template/v3/fill.py content.json YYYY-MM-DD/briefing.html`. The rest of this file documents the older scrolling template
+> (still used by the 5 Dec 2026 page and by `/bendigo/`).
+
 # briefing.html: the scrolling briefing template
 
 One self-contained page (no build step, no framework). A normal vertically scrolling document:
