@@ -1,0 +1,717 @@
+{
+ "meta": {
+  "storage": "brief",
+  "brand": {
+   "en": "AI Briefing",
+   "zh": "AI 简报"
+  },
+  "title": {
+   "en": "AI Briefing",
+   "zh": "AI 简报"
+  },
+  "eyebrow": {
+   "en": "Curated for JC · Saturday edition",
+   "zh": "为 JC 精选 · 周六版"
+  },
+  "dateline": {
+   "en": "Saturday 5 December 2026",
+   "zh": "2026年12月5日 星期六"
+  },
+  "lede": {
+   "en": "<b>DeepSeek says its most powerful models may not be open-sourced.</b> China's best-known open-weight lab publishes its first safety framework. Also: Anthropic shares its loss curve, OpenAI's California deal, Gemini 4 Neon in Search, Copilot Code, open-weight Qwen 4, a Douyin CLI for AI agents, and new AI-in-school rules from Korea and Europe.",
+   "zh": "<b>DeepSeek 表示，其最强模型可能不再开源。</b>中国最知名的开放权重实验室发布了首个安全框架。另外：Anthropic 公布损失曲线、OpenAI 与加州签约、Gemini 4 Neon 进入搜索、Copilot Code、开放权重的 Qwen 4、面向 AI 智能体的抖音命令行工具，以及韩国和欧洲的 AI 校园新规。"
+  },
+  "accent": "#B4431B",
+  "accentDark": "#EE9A72",
+  "footer": [
+   {
+    "en": "AI Briefing · Saturday 5 December 2026 · Curated for JC",
+    "zh": "AI 简报 · 2026 年 12 月 5 日星期六 · 为 JC 精选"
+   },
+   {
+    "en": "Audio narration: Gemini voice (Puck), made for this page.",
+    "zh": "语音播报：Gemini 语音（Puck），为本页生成。"
+   }
+  ],
+  "links": [
+   {
+    "label": {
+     "en": "All briefings",
+     "zh": "全部简报"
+    },
+    "href": "../"
+   },
+   {
+    "label": {
+     "en": "Classic reading page",
+     "zh": "经典阅读版"
+    },
+    "href": "./"
+   }
+  ]
+ },
+ "audio": {
+  "en": {
+   "src": "audio/briefing-en.mp3",
+   "dur": 362.998
+  },
+  "zh": {
+   "src": "audio/briefing-zh.mp3",
+   "dur": 360.359
+  }
+ },
+ "sections": [
+  {
+   "id": "deepseek",
+   "kicker": {
+    "en": "Lead story · China · AI safety · Open weights",
+    "zh": "头条 · 中国 · AI 安全 · 开放权重"
+   },
+   "title": {
+    "en": "DeepSeek publishes its first safety framework and says frontier-level models may not get open weights",
+    "zh": "DeepSeek 发布首个安全框架，并表示前沿级模型可能不公开权重"
+   },
+   "paras": [
+    {
+     "en": "Late on Thursday (Beijing time), <b>DeepSeek</b> posted a <b>systemic risk management policy</b> covering four risks: <b>cyberattacks, chemical and biological risks, harmful manipulation and loss of control</b>. A <b>three-tier</b> system means the closer a model gets to the global frontier in one of these areas, the stricter the checks before release. Models that <b>match or exceed the world's leading systems</b> in a risk area <b>won't have their weights published</b> unless safety assessments show a sufficient margin below unacceptable-risk thresholds.",
+     "zh": "周四深夜（北京时间），<b>DeepSeek</b> 发布了一份<b>系统性风险管理政策</b>，涵盖四类风险：<b>网络攻击、化学和生物风险、有害操纵以及失控</b>。在<b>三级</b>分级制度下，模型在某一领域越接近全球前沿，发布前的审查就越严格。在某一风险领域<b>达到或超过全球领先系统</b>的模型，<b>将不公开权重</b>，除非安全评估显示它与不可接受风险阈值之间有足够的余量。"
+    },
+    {
+     "en": "DeepSeek reaffirms its commitment to open weights and has set up an <b>AI Technology Ethics Committee</b> (at least seven members, possibly external experts), with the policy reviewed at least once a year. The SCMP calls it the first formal framework of its kind from a Chinese AI developer, bringing DeepSeek closer to the safety policies of its US rivals.",
+     "zh": "DeepSeek 重申对开放权重的承诺，并成立了<b>AI 技术伦理委员会</b>（至少七名成员，可能包括外部专家），该政策至少每年审查一次。《南华早报》称，这是中国 AI 开发者首个此类正式框架，让 DeepSeek 更接近其美国对手的安全政策。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "DeepSeek Transparency Center",
+      "zh": "DeepSeek 透明度中心"
+     },
+     "href": "https://www.deepseek.com/transparency/"
+    },
+    {
+     "label": {
+      "en": "China Daily",
+      "zh": "中国日报"
+     },
+     "href": "https://www.chinadaily.com.cn/a/202612/04/WS6b128127e4b03ebf851a05ae.html"
+    },
+    {
+     "label": {
+      "en": "SCMP",
+      "zh": "南华早报"
+     },
+     "href": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety"
+    },
+    {
+     "label": "界面新闻",
+     "href": "https://m.jiemian.com/article/15406714.html"
+    }
+   ],
+   "t": {
+    "en": 29.35,
+    "zh": 26.65
+   }
+  },
+  {
+   "id": "anthropic",
+   "kicker": {
+    "en": "Anthropic · Safety · Enterprise",
+    "zh": "Anthropic · 安全 · 企业版"
+   },
+   "title": {
+    "en": "Anthropic shares its pretraining loss curve and argues loss alone can't pace the frontier",
+    "zh": "Anthropic 公布预训练损失曲线，并认为仅靠损失无法为前沿 AI 定速"
+   },
+   "paras": [
+    {
+     "en": "Chief Science Officer <b>Jared Kaplan</b> published Anthropic's pretraining loss trend, replying to OpenAI chief scientist Jakub Pachocki's chart last month. Kaplan calls loss an excellent research tool but a weak limit on its own: it <b>misses the big capability gains from reinforcement learning</b>, is <b>easy to game</b>, and capping it could push labs toward riskier, uncapped RL. He says <b>most Claude models released this year were trained with under 10<sup>26</sup> FLOPs</b>, and proposes combining loss with capability measures, monitor-evasion tests and how much AI is speeding up AI research. Product-side: <b>file checks for Inference hooks</b> (beta) let Claude Enterprise security endpoints deny covered uploads on claude.ai before they're stored, and a <b>Terraform provider</b> (beta) arrived on 3 Dec.",
+     "zh": "首席科学官 <b>Jared Kaplan</b> 公布了 Anthropic 的预训练损失趋势，回应 OpenAI 首席科学家 Jakub Pachocki 上月发布的图表。Kaplan 认为，损失是出色的研究工具，但单独用作限制并不可靠：它<b>无法反映强化学习带来的巨大能力提升</b>，<b>容易被操纵</b>，而对损失设上限还可能促使实验室转向风险更高、不受限制的强化学习。他表示，<b>今年发布的大多数 Claude 模型训练算力都低于 10<sup>26</sup> 次浮点运算</b>，并建议把损失与能力指标、规避监控测试，以及 AI 在多大程度上加速 AI 研究结合起来衡量。产品方面：<b>Inference hooks 的文件检查</b>（测试版）让 Claude Enterprise 的安全端点能在文件存储前拒绝 claude.ai 上的相关上传；<b>Terraform provider</b>（测试版）也于 12 月 3 日上线。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Anthropic",
+     "href": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+     "label": "@AnthropicAI",
+     "href": "https://x.com/AnthropicAI/status/2128932614069444731"
+    },
+    {
+     "label": {
+      "en": "Claude changelog",
+      "zh": "Claude 更新日志"
+     },
+     "href": "https://claude.com/changelog"
+    },
+    {
+     "label": {
+      "en": "Platform notes",
+      "zh": "平台说明"
+     },
+     "href": "https://platform.claude.com/docs/en/release-notes/overview"
+    }
+   ],
+   "t": {
+    "en": 78.3,
+    "zh": 70.8
+   }
+  },
+  {
+   "id": "openai",
+   "kicker": {
+    "en": "OpenAI · Government · Nonprofits",
+    "zh": "OpenAI · 政府 · 非营利组织"
+   },
+   "title": {
+    "en": "OpenAI signs a statewide ChatGPT deal with California; its Foundation commits US$100M to nonprofits",
+    "zh": "OpenAI 与加州签署全州 ChatGPT 协议；OpenAI 基金会向非营利组织投入 1 亿美元"
+   },
+   "paras": [
+    {
+     "en": "On 4 Dec (US time) OpenAI said eligible <b>California state and local agencies</b> can use <b>ChatGPT Enterprise with no per-user platform fee and 50% off usage</b>, with no minimum seats or spend. The Next Web notes it follows a similar half-price Claude deal and comes weeks after California's attorney general sued OpenAI. Separately, the <b>OpenAI Foundation</b> launched <b>Frontier for All</b> (US$100 million): paid <b>two-year AI-engineer Fellows</b> embedded in nonprofits, technical enablement grants and hands-on expert help. Thirty organisations were invited to host the first cohort, including <b>Teach For America</b>; organisations can choose whichever AI tools suit them.",
+     "zh": "12 月 4 日（美国时间），OpenAI 表示，符合条件的<b>加州州级和地方机构</b>可以使用 <b>ChatGPT Enterprise，免收按用户计的平台费，用量费用五折</b>，且没有最低席位或消费要求。The Next Web 指出，此前已有一项类似的 Claude 半价协议，而且就在几周前，加州总检察长刚起诉了 OpenAI。另外，<b>OpenAI 基金会</b>推出了 <b>Frontier for All</b>（1 亿美元）：向非营利组织派驻带薪的<b>两年期 AI 工程师研究员</b>，提供技术赋能资助和专家实操支持。首批有三十家机构受邀参与，其中包括 <b>Teach For America</b>；各机构可以自由选择适合自己的 AI 工具。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "OpenAI",
+     "href": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+     "label": "The Next Web",
+     "href": "https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement"
+    },
+    {
+     "label": {
+      "en": "OpenAI Foundation",
+      "zh": "OpenAI 基金会"
+     },
+     "href": "https://openaifoundation.org/news/introducing-frontier-for-all"
+    },
+    {
+     "label": "@OpenAI",
+     "href": "https://x.com/OpenAI/status/2128580034936087028"
+    }
+   ],
+   "t": {
+    "en": 112.15,
+    "zh": 102.75
+   }
+  },
+  {
+   "id": "google",
+   "kicker": {
+    "en": "Google · Search · Health",
+    "zh": "谷歌 · 搜索 · 医疗"
+   },
+   "title": {
+    "en": "Gemini 4 Neon comes to AI Mode in Search; Google releases MedGemma 2",
+    "zh": "Gemini 4 Neon 登陆搜索的 AI 模式；谷歌发布 MedGemma 2"
+   },
+   "paras": [
+    {
+     "en": "<b>Gemini 4 Neon</b> is rolling out in <b>AI Mode</b> for <b>Google AI Pro and Ultra subscribers globally</b>. Pick it from the \"+\" button for \"tougher, multi-step\" questions (Search VP Robby Stein); <b>Gemini 4 Hydrogen stays the default</b> and free accounts don't get Neon. Google also released <b>MedGemma 2</b>, open medical models built on Gemma 4, in a 26B server version and an <b>E4B version that runs offline on phones and laptops</b>, adding medical tool calling and source citations. Developers also got mid-conversation system instructions in the Gemini API (3 Dec).",
+     "zh": "<b>Gemini 4 Neon</b> 正向<b>全球 Google AI Pro 和 Ultra 订阅用户</b>推出，可在 <b>AI 模式</b>中使用。用户可通过“+”按钮选择它来处理“更难、多步骤”的问题（搜索副总裁 Robby Stein 语）；<b>默认模型仍是 Gemini 4 Hydrogen</b>，免费账号无法使用 Neon。谷歌还发布了基于 Gemma 4 的开放医疗模型 <b>MedGemma 2</b>，包括 26B 的服务器版本和<b>可在手机和笔记本电脑上离线运行的 E4B 版本</b>，新增医疗工具调用和来源引用。开发者还获得了 Gemini API 的对话中途系统指令功能（12 月 3 日）。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "9to5Google",
+     "href": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
+    },
+    {
+     "label": "@rmstein",
+     "href": "https://x.com/rmstein/status/2128669477265170586"
+    },
+    {
+     "label": {
+      "en": "Google Research",
+      "zh": "谷歌研究"
+     },
+     "href": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    },
+    {
+     "label": "Gemini API",
+     "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+    }
+   ],
+   "t": {
+    "en": 133.9,
+    "zh": 121.85
+   }
+  },
+  {
+   "id": "microsoft",
+   "kicker": {
+    "en": "Microsoft · xAI · Builders",
+    "zh": "微软 · xAI · 开发者"
+   },
+   "title": {
+    "en": "Copilot Code lets Windows users build apps in plain English; xAI opens Grok for Builders",
+    "zh": "Copilot Code 让 Windows 用户用日常语言编写应用；xAI 推出 Grok for Builders"
+   },
+   "paras": [
+    {
+     "en": "<b>Copilot Code (Preview)</b> in the Windows Copilot app now reaches Windows Insiders in the <b>US and Canada</b> with a personal Microsoft account on <b>Microsoft 365 Premium or Pro</b>. Describe a tool, such as a reading tracker or \"your lecture notes into a quiz app\", and it builds it on your PC with a live preview. It asks before going online, running commands or deleting files; a sandbox is on by default, and you can choose Anthropic or OpenAI models. <b>xAI</b> launched <b>Grok for Builders</b>: developers and open-source maintainers can apply for an <b>Ultra subscription</b>, early access to models and a direct line to the Grok team.",
+     "zh": "Windows Copilot 应用中的 <b>Copilot Code（预览版）</b>现已向<b>美国和加拿大</b>的 Windows Insider 开放，需使用个人微软账号并订阅 <b>Microsoft 365 Premium 或 Pro</b>。描述你想要的工具，比如阅读记录器，或者“把你的课堂笔记变成测验应用”，它就会在你的电脑上构建出来并实时预览。它在联网、运行命令或删除文件前会先询问；沙盒默认开启，还可以选择 Anthropic 或 OpenAI 的模型。<b>xAI</b> 推出了 <b>Grok for Builders</b>：开发者和开源维护者可以申请 <b>Ultra 订阅</b>、抢先使用模型，并直接联系 Grok 团队。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "Windows Insider Blog",
+      "zh": "Windows Insider 博客"
+     },
+     "href": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
+    },
+    {
+     "label": "@ericzakariasson",
+     "href": "https://x.com/ericzakariasson/status/2128904992685973913"
+    },
+    {
+     "label": "Digg",
+     "href": "https://digg.com/ai/7xl7xgaw"
+    }
+   ],
+   "t": {
+    "en": 153.9,
+    "zh": 143.25
+   }
+  },
+  {
+   "id": "alibaba",
+   "kicker": {
+    "en": "Alibaba · Qwen · Open weights",
+    "zh": "阿里巴巴 · Qwen · 开放权重"
+   },
+   "title": {
+    "en": "Alibaba open-sources Qwen4-35B-A3B and opens its \"Bermuda\" research system to scientists worldwide",
+    "zh": "阿里巴巴开源 Qwen4-35B-A3B，并向全球科学家开放“百慕大”科研系统"
+   },
+   "paras": [
+    {
+     "en": "<b>Qwen4-35B-A3B</b> is the first open-weight Qwen 4 model: natively multimodal, <b>35B total / about 3B active parameters</b>, a <b>1M-token context</b>, and an <b>Apache 2.0</b> licence (free commercial use). Qwen says it matches the 100B-scale Qwen3.8-Flash on selected tasks, and a quantised version runs on a <b>single GPU</b>; weights are on Hugging Face and ModelScope. Alibaba also announced it is opening <b>百慕大 (Bermuda)</b>, a Qwen-based scientific research system, to scientists worldwide. It keeps researchers in charge, with every reasoning step visible and traceable. Alibaba says it found better solutions to 105 open MIPLIB optimisation problems.",
+     "zh": "<b>Qwen4-35B-A3B</b> 是 Qwen 4 系列首个开放权重模型：原生多模态，<b>总参数 350 亿 / 激活参数约 30 亿</b>，<b>上下文长度 100 万 token</b>，采用 <b>Apache 2.0</b> 许可证（可免费商用）。Qwen 表示，它在部分任务上可媲美千亿级的 Qwen3.8-Flash，量化版可在<b>单张 GPU</b> 上运行；权重已发布在 Hugging Face 和魔搭社区。阿里巴巴还宣布向全球科学家开放基于 Qwen 的科研系统<b>百慕大（Bermuda）</b>。它让研究人员保持主导，每一步推理都可见、可追溯。阿里巴巴称，它为 105 个尚未解决的 MIPLIB 优化问题找到了更优解。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Hugging Face",
+     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "label": {
+      "en": "HF blog",
+      "zh": "HF 博客"
+     },
+     "href": "https://huggingface.co/blog/qwen4"
+    },
+    {
+     "label": "AI Native Foundation",
+     "href": "https://ainativefoundation.org/china-ai-native-industry-insights-20261204-tencent-alibaba-z-ai-more/"
+    },
+    {
+     "label": "新华网",
+     "href": "https://www.news.cn/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html"
+    }
+   ],
+   "t": {
+    "en": 178.9,
+    "zh": 171.8
+   }
+  },
+  {
+   "id": "bytedance",
+   "kicker": {
+    "en": "ByteDance · Douyin · Agents",
+    "zh": "字节跳动 · 抖音 · 智能体"
+   },
+   "title": {
+    "en": "Douyin launches an official CLI so AI agents can run your account; Coze becomes TRAE Lite",
+    "zh": "抖音推出官方命令行工具，让 AI 智能体代管账号；扣子更名为 TRAE 轻量版"
+   },
+   "paras": [
+    {
+     "en": "Douyin's open platform released <b>douyin-open-cli</b> (announced 3 Dec, reported 4 Dec): after you <b>scan a QR code</b> in the Douyin app, an AI agent, with <b>Codex and Doubao</b> supported first, can analyse your posts, <b>upload videos, comment and send messages</b>, and manage a Douyin <b>AI avatar (AI分身)</b>. It's <b>personal accounts only</b>, each authorisation lasts one day, and write actions need confirmation. IT Home notes the agent can also read browsing and search history, follows and interactions, so check the scope. ByteDance's agent platform <b>Coze (扣子)</b> becomes <b>TRAE Lite (TRAE 轻量版)</b> on <b>11 Dec</b>, with features and data unchanged; the old coze.cn links will redirect until 7 Jan 2027.",
+     "zh": "抖音开放平台发布了 <b>douyin-open-cli</b>（12 月 3 日公布，4 日见报）：在抖音 App 里<b>扫码授权</b>后，AI 智能体（首批支持 <b>Codex 和豆包</b>）就能分析你的作品、<b>上传视频、评论和发私信</b>，还能管理抖音 <b>AI 分身</b>。它<b>仅限个人账号</b>，每次授权有效期一天，写入操作需要确认。IT之家提醒，智能体还能读取浏览和搜索记录、关注和互动数据，所以请看清授权范围。字节跳动的智能体平台<b>扣子（Coze）</b>将于 <b>12 月 11 日</b>更名为 <b>TRAE 轻量版（TRAE Lite）</b>，功能和数据不变；旧的 coze.cn 链接会跳转到 2027 年 1 月 7 日。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "IT之家: Douyin CLI",
+     "href": "https://www.ithome.com/1/037/258.htm"
+    },
+    {
+     "label": {
+      "en": "Douyin install guide",
+      "zh": "抖音安装指南"
+     },
+     "href": "https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md"
+    },
+    {
+     "label": {
+      "en": "Coze notice",
+      "zh": "扣子公告"
+     },
+     "href": "https://docs.coze.cn/coze-brand-upgrade-for-personal"
+    },
+    {
+     "label": "IT之家: TRAE Lite",
+     "href": "https://www.ithome.com/1/037/209.htm"
+    }
+   ],
+   "t": {
+    "en": 205.5,
+    "zh": 197.55
+   }
+  },
+  {
+   "id": "korea",
+   "kicker": {
+    "en": "South Korea · Guidelines",
+    "zh": "韩国 · 指南"
+   },
+   "title": {
+    "en": "South Korea will give every school a generative-AI guide, with student and teacher versions, from 2027",
+    "zh": "韩国将从 2027 年起为每所学校提供生成式 AI 指南，分学生版和教师版"
+   },
+   "paras": [
+    {
+     "en": "At a 4 Dec task-force meeting, Korea's Education and Science ministries said the <b>\"Guide to Generative AI Use in Elementary and Secondary Schools\"</b> will be finalised this year and used from the <b>first semester of 2027</b>. The <b>student version</b> is built around concrete cases so students can use AI safely and on their own initiative; the <b>teacher version</b> covers what to consider when using AI in class. A review panel of school teachers helped develop it, and it explicitly targets problems like hallucinations.",
+     "zh": "在 12 月 4 日的工作组会议上，韩国教育部和科学部表示，<b>《中小学生成式 AI 使用指南》</b>将于今年定稿，从 <b>2027 年第一学期</b>开始使用。<b>学生版</b>围绕具体案例编写，帮助学生安全、自主地使用 AI；<b>教师版</b>说明课堂使用 AI 时需要注意的事项。一个由在校教师组成的审查小组参与了编写，指南明确针对 AI 幻觉等问题。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "Seoul Economic Daily",
+      "zh": "首尔经济日报"
+     },
+     "href": "https://en.sedaily.com/society/2026/12/04/korea-to-issue-ai-use-guidelines-for-schools-from-spring"
+    }
+   ],
+   "t": {
+    "en": 225.45,
+    "zh": 219.35
+   }
+  },
+  {
+   "id": "europe",
+   "kicker": {
+    "en": "Europe · Teachers · Policy",
+    "zh": "欧洲 · 教师 · 政策"
+   },
+   "title": {
+    "en": "Council of Europe ministers back teachers' right to opt out of AI tools",
+    "zh": "欧洲委员会教育部长支持教师有权选择不用 AI 工具"
+   },
+   "paras": [
+    {
+     "en": "Education ministers meeting in Podgorica adopted a resolution on 4 Dec, <b>\"Empowering educators for a democratic Europe in the digital age\"</b>, setting priorities for 2027 to 2030. AI and digital tools should <b>support, not replace, professional judgement</b>. Tools should be <b>assessed for educational value, safety, privacy, accessibility and impact before adoption at scale</b>. It calls for human oversight of automated outputs, safeguards against surveillance, AI training for educators, and tech that cuts admin rather than adding to it. Teachers should be able to <b>opt out of AI tools without penalty</b> and have a right to disconnect.",
+     "zh": "在波德戈里察开会的各国教育部长于 12 月 4 日通过了一项决议——<b>《在数字时代赋能教育者，共建民主欧洲》</b>，确定了 2027 至 2030 年的优先事项。AI 和数字工具应当<b>辅助而不是取代专业判断</b>。工具在<b>大规模采用前，应先评估其教育价值、安全、隐私、无障碍性和影响</b>。决议呼吁对自动化输出进行人工监督、防范监控，为教育者提供 AI 培训，并让技术减少而不是增加行政负担。教师应当可以<b>选择不使用 AI 工具而不受惩罚</b>，并享有离线休息的权利。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "Council of Europe",
+      "zh": "欧洲委员会"
+     },
+     "href": "https://www.coe.int/en/web/education/-/new-council-of-europe-ministerial-resolution-sets-forth-europe-s-vision-for-educators-building-democracy-in-the-age-of-ai"
+    }
+   ],
+   "t": {
+    "en": 238.6,
+    "zh": 230.2
+   }
+  },
+  {
+   "id": "virginia",
+   "kicker": {
+    "en": "USA · Survey · Teacher training",
+    "zh": "美国 · 调查 · 教师培训"
+   },
+   "title": {
+    "en": "Virginia survey: most school divisions allow student AI use, but few can monitor it",
+    "zh": "弗吉尼亚州调查：多数学区允许学生使用 AI，但很少能够监管"
+   },
+   "paras": [
+    {
+     "en": "A Virginia Department of Education survey presented to the state board found <b>78% of responding divisions allow student AI use</b>, and about 63% have some guidance, but <b>only a third feel well prepared</b>. <b>55% have no way to monitor</b> how AI is used, and very few require teacher training before staff use AI. One board member called the findings \"scary\" and asked how schools will protect \"cognitive effort\". Superintendents want a state model acceptable-use policy and funding for professional learning.",
+     "zh": "弗吉尼亚州教育厅向州教育委员会提交的一项调查发现，<b>78% 的受访学区允许学生使用 AI</b>，约 63% 有一定的指引，但<b>只有三分之一认为准备充分</b>。<b>55% 没有任何办法监管</b> AI 的使用情况，很少有学区要求教职员工在使用 AI 前接受培训。一位委员称这些结果“令人担忧”，并问学校要如何保护学生的“思考投入”。学区总监们希望州里提供一份可接受使用政策范本，并为教师专业学习提供经费。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Cardinal News",
+     "href": "https://cardinalnews.org/2026/12/04/state-study-finds-that-most-virginia-schools-let-students-use-ai-but-many-dont-have-clear-policies-around-its-place-in-the-classroom/"
+    }
+   ],
+   "t": {
+    "en": 256.6,
+    "zh": 249.05
+   }
+  },
+  {
+   "id": "schools",
+   "kicker": {
+    "en": "Schools",
+    "zh": "学校"
+   },
+   "title": {
+    "en": "For schools",
+    "zh": "给学校的建议"
+   },
+   "paras": [
+    {
+     "en": "Korea's split guide is a handy model for VCE AI guidance: concrete examples for students, classroom watch-outs for staff. Europe's \"assess before scale\" and teacher opt-out ideas are worth raising in staff consultation. Copilot Code and Qwen 4 make it easier to build small study tools (even ones that run locally), but test them before students rely on them. And for students who create on Douyin or Xiaohongshu, the new agent CLI is a great prompt to talk about what you're really authorising an app to read and post.",
+     "zh": "韩国分学生、教师两个版本的做法，很适合作为 VCE AI 指引的参考：给学生具体例子，给老师课堂注意事项。欧洲“先评估再推广”和教师可选择不用的理念，值得在教职员工咨询中提出。Copilot Code 和 Qwen 4 让制作小型学习工具（甚至是本地运行的工具）变得更容易，但在学生依赖之前请先测试。对于在抖音或小红书上做内容的学生，新的智能体命令行工具是一个很好的话题，可以聊聊你到底授权了一个 App 读取和发布什么。"
+    }
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "lead": {
+      "en": "South Korea",
+      "zh": "韩国"
+     },
+     "text": {
+      "en": "National GenAI guide, student and teacher versions · Semester 1, 2027 · Teachers on review panel",
+      "zh": "全国生成式 AI 指南，学生版和教师版 · 2027年第一学期 · 教师参与审阅"
+     }
+    },
+    {
+     "lead": {
+      "en": "Council of Europe",
+      "zh": "欧洲委员会"
+     },
+     "text": {
+      "en": "Ministerial resolution on educators and AI · Adopted 4 Dec; 2027–30 priorities · Right to opt out, AI training",
+      "zh": "关于教育工作者与 AI 的部长级决议 · 12月4日通过；2027–30年优先事项 · 有权选择不用；AI 培训"
+     }
+    },
+    {
+     "lead": {
+      "en": "Virginia, USA",
+      "zh": "美国弗吉尼亚州"
+     },
+     "text": {
+      "en": "State survey of AI use in schools · Presented this week; guidance coming · Little training, no monitoring in 55%",
+      "zh": "全州学校 AI 使用调查 · 本周公布；指引即将发布 · 培训很少，55% 没有监测"
+     }
+    }
+   ],
+   "t": {
+    "en": 269.4,
+    "zh": 261.8
+   }
+  },
+  {
+   "id": "onx",
+   "kicker": {
+    "en": "Claude · ChatGPT / OpenAI · Notion · Grok",
+    "zh": "Claude · ChatGPT / OpenAI · Notion · Grok"
+   },
+   "title": {
+    "en": "𝕏 On X",
+    "zh": "𝕏 X 动态"
+   },
+   "items": [
+    {
+     "paras": [
+      {
+       "en": "@AnthropicAI: \"OpenAI's @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\" About 2.2k likes. Posted 5 Dec, 6:21 am Melbourne time.",
+       "zh": "@AnthropicAI：“OpenAI 的 @merettm 最近公布了他们模型的预训练损失趋势。现在，我们的首席科学官 Jared Kaplan 也来分享我们的。”约 2,200 点赞。墨尔本时间 12 月 5 日上午 6:21 发布。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@AnthropicAI",
+       "href": "https://x.com/AnthropicAI/status/2128932614069444731"
+      }
+     ],
+     "head": {
+      "en": "Claude",
+      "zh": "Claude"
+     }
+    },
+    {
+     "paras": [
+      {
+       "en": "Advent of Claude (Anthropic's Ado Kukic), Day 3: <b>scheduled tasks in the cloud</b>, \"a task you describe once can now run every morning with no device online\", plus <b>Outcomes (beta)</b>, where a separate grader scores a Managed Agents session against your rubric. Day 4: Claude Code <b>prompt hooks</b>, where a small model rules on each tool call.",
+       "zh": "Advent of Claude（Anthropic 的 Ado Kukic）第 3 天：<b>云端定时任务</b>，“描述一次的任务，现在可以在没有设备在线的情况下每天早上运行”，以及 <b>Outcomes（测试版）</b>，由独立评分器按你的评分标准为 Managed Agents 会话打分。第 4 天：Claude Code <b>prompt hooks</b>，由一个小模型对每次工具调用作出裁决。"
+      }
+     ],
+     "sources": [
+      {
+       "label": {
+        "en": "Day 3: scheduled tasks",
+        "zh": "第 3 天：定时任务"
+       },
+       "href": "https://x.com/adocomplete/status/2128621088855003285"
+      },
+      {
+       "label": {
+        "en": "Day 3: Outcomes",
+        "zh": "第 3 天：Outcomes"
+       },
+       "href": "https://x.com/adocomplete/status/2128638993021710526"
+      },
+      {
+       "label": {
+        "en": "Day 4: prompt hooks",
+        "zh": "第 4 天：prompt hooks"
+       },
+       "href": "https://x.com/adocomplete/status/2128928382641750119"
+      }
+     ]
+    },
+    {
+     "paras": [
+      {
+       "en": "@OpenAI: \"The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.\" About 3.1k likes. Posted 4 Dec, 7:00 am Melbourne time.",
+       "zh": "@OpenAI：“OpenAI 基金会将向 Frontier for All 投入 1 亿美元，帮助非营利组织运用 AI 造福社区。”约 3,100 点赞。墨尔本时间 12 月 4 日上午 7:00 发布。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@OpenAI",
+       "href": "https://x.com/OpenAI/status/2128580034936087028"
+      }
+     ],
+     "head": {
+      "en": "ChatGPT / OpenAI",
+      "zh": "ChatGPT / OpenAI"
+     }
+    },
+    {
+     "paras": [
+      {
+       "en": "@OpenAIDevs invited builders to the <b>Built for ChatGPT Hackathon</b> in San Francisco on 10 Dec to build ChatGPT plugins, for US$100K in API credits. OpenAI's Tibo Sottiaux quoted it: \"Actually, make it $1M. See you there.\" About 2.7k likes.",
+       "zh": "@OpenAIDevs 邀请开发者参加 12 月 10 日在旧金山举行的 <b>Built for ChatGPT 黑客松</b>，开发 ChatGPT 插件，奖励 10 万美元 API 额度。OpenAI 的 Tibo Sottiaux 转发说：“其实，改成 100 万美元吧。到时见。”约 2,700 点赞。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@OpenAIDevs",
+       "href": "https://x.com/OpenAIDevs/status/2128613836022526291"
+      },
+      {
+       "label": "@thsottiaux",
+       "href": "https://x.com/thsottiaux/status/2128718792188703039"
+      }
+     ]
+    },
+    {
+     "paras": [
+      {
+       "en": "@OpenAIDevs: a Stanford student used <b>Astra</b> to design a custom circuit board for a 512-LED cube that turns sound into waves of light, a nice student-project example.",
+       "zh": "@OpenAIDevs：一名斯坦福学生用 <b>Astra</b> 为一个 512 颗 LED 的光立方设计了定制电路板，能把声音变成光波，是个不错的学生项目案例。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@OpenAIDevs",
+       "href": "https://x.com/OpenAIDevs/status/2128925705765605485"
+      }
+     ]
+    },
+    {
+     "paras": [
+      {
+       "en": "@NotionHQ: \"Claude, ChatGPT, Grok, Hermes, OpenBot, all plugged into Notion as the context system. Here are 10 setups worth stealing.\" About 2.6k likes and 3.9k bookmarks. Posted 4 Dec, 2:40 pm Melbourne time.",
+       "zh": "@NotionHQ：“Claude、ChatGPT、Grok、Hermes、OpenBot，全都以 Notion 作为上下文系统接入。这里有 10 个值得借鉴的配置。”约 2,600 点赞、3,900 收藏。墨尔本时间 12 月 4 日下午 2:40 发布。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@NotionHQ",
+       "href": "https://x.com/NotionHQ/status/2128695794287120556"
+      }
+     ],
+     "head": {
+      "en": "Notion",
+      "zh": "Notion"
+     }
+    },
+    {
+     "paras": [
+      {
+       "en": "Eric Zakariasson: \"today we're launching Grok for Builders! … you get tokens, early access, and a direct line to the team building grok.\" About 1.8k likes. Posted 5 Dec, 4:31 am Melbourne time.",
+       "zh": "Eric Zakariasson：“今天我们推出 Grok for Builders！……你会获得 token、抢先体验，并能直接联系打造 Grok 的团队。”约 1,800 点赞。墨尔本时间 12 月 5 日凌晨 4:31 发布。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@ericzakariasson",
+       "href": "https://x.com/ericzakariasson/status/2128904992685973913"
+      }
+     ],
+     "head": {
+      "en": "Grok",
+      "zh": "Grok"
+     }
+    },
+    {
+     "paras": [
+      {
+       "en": "@bot (Grok Bot): \"Grok Bot can now make calls from your own phone number,\" part of a set of quality-of-life updates. About 1.9k likes. Grok Bot 1.7.0 (3 Dec) also lets routines use saved logins.",
+       "zh": "@bot（Grok Bot）：“Grok Bot 现在可以用你自己的电话号码打电话了”，这是一系列便利更新之一。约 1,900 点赞。Grok Bot 1.7.0（12 月 3 日）还让例行任务可以使用已保存的登录信息。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@bot",
+       "href": "https://x.com/bot/status/2128928386970255681"
+      },
+      {
+       "label": "Grok Bot 1.7.0",
+       "href": "https://x.com/ericzakariasson/status/2128581497754145244"
+      }
+     ]
+    },
+    {
+     "paras": [
+      {
+       "en": "Elon Musk on this week's cryptography warnings: \"there is no immediate risk to your bank account or cryptocurrency.\" About 33k likes. Posted 4 Dec, 9:19 pm Melbourne time.",
+       "zh": "埃隆·马斯克谈本周的密码学警告：“你的银行账户或加密货币没有迫在眉睫的风险。”约 3.3 万点赞。墨尔本时间 12 月 4 日晚上 9:19 发布。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@elonmusk",
+       "href": "https://x.com/elonmusk/status/2128796425622552680"
+      }
+     ]
+    }
+   ],
+   "t": {
+    "en": 300.35,
+    "zh": 295.4
+   }
+  },
+  {
+   "id": "gaps",
+   "kicker": {
+    "en": "Gaps",
+    "zh": "缺口"
+   },
+   "title": {
+    "en": "What we didn't find today",
+    "zh": "今天没找到的内容"
+   },
+   "paras": [
+    {
+     "en": "There was no new Victorian, VCAA or federal AI-in-schools announcement. There were no verified new releases from Kimi, Baidu or MiniMax. Reports of Tencent's Apexio-1.0 and HyProver, Doubao's \"AI colleague\" and a Baidu model-trading platform appeared only on aggregator sites, so they aren't covered. One site reported GPT-6.1 Terra as new on 4 Dec, but OpenAI launched it on 26 Oct, and OpenAI Presence dates from July. @claudeai and @ChatGPTapp posted nothing notable in the window, and @grok posted only replies. Recent UNESCO cyberbullying and Cambridge AI-tutor studies fall outside the window (1–2 Dec).",
+     "zh": "维多利亚州、VCAA 或联邦层面没有新的 AI 学校教育公告。Kimi、百度或 MiniMax 没有可核实的新发布。关于腾讯 Apexio-1.0 和 HyProver、豆包“AI 同事”以及百度模型交易平台的报道只出现在聚合网站上，因此未收录。有网站在 12 月 4 日把 GPT-6.1 Terra 报道为新品，但 OpenAI 是在 10 月 26 日推出的，OpenAI Presence 则早在 7 月就有了。@claudeai 和 @ChatGPTapp 在时间窗口内没有值得注意的发帖，@grok 发的只有回复。近期 UNESCO 网络欺凌研究和剑桥 AI 导师研究不在本期时间范围内（12 月 1–2 日）。"
+    }
+   ],
+   "t": {
+    "en": 341.1,
+    "zh": 337.85
+   }
+  }
+ ]
+}
