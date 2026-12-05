@@ -40,3 +40,6 @@ If JC connects the repo once in the dashboard, every push to `main` will auto-de
 After that, a push is enough. Do not also run a manual `deploy --prod` on a Git-connected site unless you intend to replace the last Git deploy (the next push will overwrite it).
 
 Do not commit `.netlify/` (see `.gitignore`).
+
+## Continuous deployment (since 6 Dec 2026)
+Netlify is now linked to GitHub for continuous deployment: Netlify site jcai-ai-briefing auto-deploys every push to main of linjc1521/ai-briefing. The daily run only needs to push, then confirm https://jcai-ai-briefing.netlify.app/ serves the new day (no connector deploy step needed). Use the connector deploy-site step only as a fallback if the auto-deploy has not appeared within ~5 minutes.
