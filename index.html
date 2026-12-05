@@ -6,8 +6,12 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<title>JCAI Studio · AI 简报</title>
-<meta name="description" content="由 JCAI Studio 精选整理的每日 AI 简报，中英双语，可阅读也可收听。Daily AI briefings curated by JCAI Studio, in Chinese and English.">
+<title>JCAI Daily · AI 每日简报</title>
+<meta name="description" content="JCAI Daily：由 JCAI Studio 精选整理的每日 AI 简报，中英双语，可阅读也可收听。JCAI Daily: daily AI briefings curated by JCAI Studio, in Chinese and English.">
+<meta property="og:title" content="JCAI Daily">
+<meta property="og:description" content="JCAI Daily：由 JCAI Studio 精选整理的每日 AI 简报，中英双语，可阅读也可收听。JCAI Daily: daily AI briefings curated by JCAI Studio, in Chinese and English.">
+<meta property="og:url" content="https://jcaidaily.netlify.app/">
+<meta property="og:type" content="website">
 <style>
 *{box-sizing:border-box}[hidden]{display:none!important}
 :root{--fs:17px;--bg:#F3F4F6;--card:#FFFFFF;--ink:#1B1C1F;--mut:#53565D;--line:#D6D8DD;--acc:#0058B8;--fill:#0062CC;--on:#FFFFFF;--blue:#E0EDFC;--orange:#FDEBDD;--grey:#E7E9ED;--a:#2F7DE1;--b:#F29A4A;--oink:#9A4B00;--hh:60px;--chrome-b:0px;--clear-b:max(env(safe-area-inset-bottom,0px),var(--chrome-b));color-scheme:light}
@@ -83,7 +87,7 @@ footer{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-
 <header class="top" id="top">
 <div class="wrap row1">
 <nav class="nav" aria-label="导航 Navigation">
-<a href="./"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span class="brand-full">JCAI Studio</span><span class="brand-short">JCAI</span></a>
+<a href="./"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span class="brand-full">JCAI Daily</span><span class="brand-short">JCAI</span></a>
 <a class="arch" href="#archive"><svg class="ic" aria-hidden="true"><use href="#i-archive"/></svg><span class="zh">往期</span><span class="en">Archive</span></a>
 <a class="about" href="#about"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span class="zh">关于</span><span class="en">About</span></a>
 </nav>
@@ -104,8 +108,8 @@ footer{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-
 </p>
 
 <section class="view" style="display:flex;flex-direction:column;gap:16px">
-<span class="tag blue" style="align-self:flex-start"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg><span class="zh">每日 AI 简报</span><span class="en">Daily AI briefing</span></span>
-<h1 tabindex="-1">JCAI Studio</h1>
+<span class="tag blue" style="align-self:flex-start"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg><span class="zh">AI 每日简报</span><span class="en">Daily AI briefing</span></span>
+<h1 tabindex="-1">JCAI Daily</h1>
 <p class="byline"><span class="zh">由 JCAI Studio 精选整理。每日 AI 新闻，中英双语，可阅读也可收听。</span><span class="en">Curated by JCAI Studio. Daily AI news, in Chinese and English, to read or to hear.</span></p>
 <div class="props">
 <div><b><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span class="zh">更新</span><span class="en">Schedule</span></b><span><span class="zh">每日一期</span><span class="en">A new issue every day</span></span></div>
@@ -180,7 +184,7 @@ function render(items){
  if(latest){
   $("hero").innerHTML='<span class="tag orange">'+I("spark")+T("最新","Latest")+"</span>"+
    '<p class="mut small">'+longDate(latest.date)+(latest.audio?" · "+I("headphones")+" "+T("可收听","With audio"):"")+"</p>"+
-   "<h3>"+T("AI 简报","AI Briefing")+"</h3>"+
+   "<h3>"+T("JCAI Daily","JCAI Daily")+"</h3>"+
    "<p>"+sum(latest.summary)+"</p>"+
    '<div class="actions"><a class="btn primary" href="'+esc(latest.href)+'">'+T("阅读本期","Read this issue")+I("right")+"</a></div>";
  }

@@ -129,6 +129,8 @@ def main():
     page = re.sub(r'<title>.*?</title>', lambda _: '<title>' + html.escape(title, quote=False) + '</title>', page, count=1, flags=re.S)
     desc = plain(m.get('lede') or m['title'])[:200]
     page = re.sub(r'<meta name="description" content="[^"]*">', lambda _: '<meta name="description" content="' + html.escape(desc) + '">', page, count=1)
+    page = re.sub(r'<meta property="og:title" content="[^"]*">', lambda _: '<meta property="og:title" content="' + html.escape(title) + '">', page, count=1)
+    page = re.sub(r'<meta property="og:description" content="[^"]*">', lambda _: '<meta property="og:description" content="' + html.escape(desc) + '">', page, count=1)
     open(out, 'w', encoding='utf-8').write(page)
     for w in warn: print('warning:', w, file=sys.stderr)
     print(f'wrote {out}: {len(secs)} stories in {len(seen)} groups, {len(page)//1024} KB')
