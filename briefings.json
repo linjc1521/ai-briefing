@@ -20,21 +20,28 @@
   },
   {
    "date": "2026-12-04",
-   "href": "2026-12-04/",
-   "audio": true,
-   "summary": "Big Tech backs post-quantum switch · OpenAI keeps models in Grok Build · ChatGPTforce · Claude on Apple Watch · Gemini Tasks free in Australia · MiniMax M4 · AI lesson-plan study"
+   "href": "2026-12-04/briefing.html",
+   "summary": {
+    "en": "Big Tech backs a fast switch to post-quantum encryption. US agencies say AI labs found new weaknesses in some of today's cryptography. Also: OpenAI and SpaceX settle over Grok Build, ChatGPTforce, Claude on Apple Watch, Gemini Tasks free in Australia, MiniMax M4, and a study of what AI lesson plans really suggest.",
+    "zh": "科技巨头支持尽快转向后量子加密。 美国机构表示，AI 实验室发现了当前部分密码技术的新弱点。另外：OpenAI 与 SpaceX 就 Grok Build 达成和解、ChatGPTforce、Claude 登陆 Apple Watch、Gemini Tasks 在澳大利亚免费、MiniMax M4，以及一项关于 AI 教案究竟建议什么的研究。"
+   },
+   "audio": true
   },
   {
    "date": "2026-12-03",
-   "href": "2026-12-03/",
-   "audio": true,
-   "summary": "ChatGPT dots come to Plus worldwide · Anthropic wellbeing study · Gemini 4 Live & Live Translate · Instagram AI labels · Zhipu GLM-5.4 · Microsoft AI-for-schools guide · ACT primary-school AI ban motion"
+   "href": "2026-12-03/briefing.html",
+   "summary": {
+    "en": "OpenAI's dots come to ChatGPT Plus worldwide. The always-on personal assistants were mostly for US$100 Pro users until now. Also: Anthropic's study of AI use and wellbeing, Gemini 4 Live and Live Translate, Instagram's AI-label crackdown, Zhipu's GLM-5.4, DeepSeek's Ascend inference code, Microsoft's AI-for-schools guide, and the ACT's vote to ban student AI use in primary schools.",
+    "zh": "OpenAI 的 dots 登陆全球 ChatGPT Plus。 此前，这种常驻个人助手主要面向每月 100 美元的 Pro 用户。另外：Anthropic 关于 AI 使用与身心健康的研究、Gemini 4 Live 和 Live Translate、Instagram 整顿 AI 标注、智谱 GLM-5.4、DeepSeek 的昇腾推理代码、微软面向学校的 AI 指南，以及首都领地投票禁止小学生使用学生端 AI。"
+   }
   },
   {
    "date": "2026-12-02",
-   "href": "2026-12-02/",
-   "audio": true,
-   "summary": "Anthropic’s lattice encryption papers: no practical threat · Codex Cloud gets a browser · Claude on-prem & Claude Projects · New Mexico sues xAI · ByteDance Seed TTS 3.0 · UNESCO on AI cyberbullying"
+   "href": "2026-12-02/briefing.html",
+   "summary": {
+    "en": "Anthropic's encryption research is out, and the internet is safe. An unreleased Claude model found a theoretical quantum attack on the new post-quantum standards, but it poses no practical threat. Also: Codex Cloud gets a browser and desktop, Claude goes on-premises through AWS, Claude Projects run work in parallel, New Mexico sues xAI over Grok images, ByteDance ships Seed TTS 3.0, and UNESCO warns about AI-fuelled cyberbullying.",
+    "zh": "Anthropic 的加密研究已经发布，互联网是安全的。 未发布的 Claude 模型发现了对新后量子标准的理论上的量子攻击，但并不构成实际威胁。另外：Codex Cloud 可以用浏览器和桌面、Claude 通过 AWS 进入本地机房、Claude Projects 可并行处理任务、新墨西哥州就 Grok 图像起诉 xAI、字节跳动发布 Seed TTS 3.0，以及 UNESCO 警告 AI 加剧网络欺凌。"
+   }
   },
   {
    "date": "2026-12-01",
