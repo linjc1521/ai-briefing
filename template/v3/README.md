@@ -5,6 +5,11 @@ The daily AI briefing uses the same design as Bendigo Neighbourly Notes · 街�
 (`#000` / `#17181A` / `#6CB2FF`, plus a ☾/☀ button), inline SVG line icons in blue/orange tiles, no external scripts or fonts.
 Chinese by default with an EN/中文 button, five text sizes (A− / A+, 15–23px).
 
+Branding is baked into this template (the daily run must not edit the CSS or JS). The top-left home link is
+**JCAI Studio**. Under the title, in the About card and in the footer, every page shows **Curated by JCAI Studio** /
+**由 JCAI Studio 精选整理**, plus the existing AI-assisted note. `meta.brand` in the JSON is ignored for the top bar.
+
+
 **Layout.** Sticky top bar: home link (back to the archive `../`), A− A+ · EN/中文 · theme, then one **mini player**
 (round play/pause, current story title, `0:00 / 6:20` readout, 1× / 1.25× / 1.5× speed; no seek bar) and a 3px reading-progress line.
 Below: eyebrow, h1, date/stories/audio props, a blue lede callout, a **contents** list, **section tabs**
@@ -26,9 +31,15 @@ python3 template/v3/fill.py content.json 2026-12-07/briefing.html
 
 `fill.py` exits 1 and writes nothing on an error (missing en/zh, bad group, duplicate id, `t` outside the audio length, bad link).
 Warnings do not block (story without source link, story without `t`, audio file not next to the output).
-3. Write `YYYY-MM-DD/index.html` as a redirect to `briefing.html` (as before), and add the day to the root `index.html`
-right after `<!-- BRIEFINGS -->` (same `.item` markup as the existing entries).
-4. Commit, `git pull --rebase`, push.
+3. Register the day on the homepage (this prepends or updates that date in `briefings.json`; do **not** edit root `index.html`):
+
+```
+python3 template/v3/add_day.py content.json 2026-12-07/briefing.html
+```
+
+The homepage (`index.html`) reads `briefings.json`. The first (newest) entry is the **Latest** hero; the archive is grouped by month automatically.
+4. Write `YYYY-MM-DD/index.html` as a redirect to `briefing.html` (as before).
+5. Commit, `git pull --rebase`, push.
 
 To convert an old-format JSON (template/briefing.html): `python3 template/v3/migrate_v2.py old.json new.json` (adds `group`, prints the table).
 `template/v3/example.json` is the full 5 Dec 2026 issue in the v3 schema. Copy it as a starting point.
@@ -45,11 +56,11 @@ value is `{"en": "...", "zh": "..."}` (both required); a plain string is shown i
     "storage": "brief",            // localStorage prefix: brief-lang / brief-size / brief-theme / brief-rate. Keep it the same every day
     "brand":   {"en":"AI Briefing","zh":"AI 简报"},          // top-left home link text
     "title":   {"en":"AI Briefing","zh":"AI 简报"},          // h1 and mini-player idle title
-    "eyebrow": {"en":"Curated for JC · Sunday edition","zh":"为 JC 精选 · 周日版"},
+    "eyebrow": {"en":"Curated by JCAI Studio · Sunday edition","zh":"由 JCAI Studio 精选整理 · 周日版"},
     "dateline":{"en":"Sunday 6 December 2026","zh":"2026年12月6日 星期日"},
     "lede":    {"en":"<b>Headline.</b> Summary of the day","zh":"..."},
     "image":   {"src":"img/x.jpg","alt":"...","credit":"..."},     // optional
-    "footer":  [ {"en":"AI Briefing · Sunday 6 December 2026 · Curated for JC","zh":"..."},
+    "footer":  [ {"en":"AI Briefing · Sunday 6 December 2026 · Curated by JCAI Studio","zh":"..."},
                  {"en":"Audio narration: Gemini voice (Puck), made for this page.","zh":"..."} ],
     "links":   [ {"label":{"en":"All briefings","zh":"全部简报"},"href":"../"} ],   // optional, default is All briefings
     "home":    "../"                                            // optional

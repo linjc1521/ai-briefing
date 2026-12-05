@@ -1,0 +1,10 @@
+# Static site — no build step. Works at the site root on Netlify, and also
+# under a subpath (e.g. GitHub Pages at /ai-briefing/), because every link is relative.
+[build]
+  publish = "."
+
+# Always fetch a fresh archive list so the Latest hero is current.
+[[headers]]
+  for = "/briefings.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

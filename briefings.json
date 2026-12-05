@@ -1,0 +1,100 @@
+{
+ "briefings": [
+  {
+   "date": "2026-12-06",
+   "href": "2026-12-06/briefing.html",
+   "audio": true,
+   "summary": {
+    "en": "OpenAI & Anthropic: unreleased models found crypto weaknesses · AI-written exotic four-sphere papers · Claude Code Code Mode · YouTube stops paying fully AI songs · China Telecom Xing4.1 on Ascend · Doubao AI coworkers · PISA device-use data",
+    "zh": "OpenAI 与 Anthropic：未发布模型发现部分互联网加密弱点 · AI 撰写的怪异四维球面论文 · Claude Code 代码模式 · YouTube 不再为纯 AI 歌曲付费 · 中国电信 Xing4.1 · 豆包 AI 同事 · PISA 设备使用数据"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "href": "2026-12-05/briefing.html",
+   "audio": true,
+   "summary": {
+    "en": "DeepSeek safety framework may withhold top models · Anthropic loss curve · OpenAI–California deal · Gemini 4 Neon in Search · Copilot Code · Qwen4-35B open weights · Douyin agent CLI · Korea & Europe AI-in-school rules",
+    "zh": "DeepSeek 安全框架或将最强模型改为闭源 · Anthropic 损失曲线 · OpenAI 与加州签约 · Gemini 4 Neon 进入搜索 · Copilot Code · 开放权重的 Qwen 4 · 抖音智能体命令行 · 韩国和欧洲的 AI 校园新规"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "href": "2026-12-04/",
+   "audio": true,
+   "summary": "Big Tech backs post-quantum switch · OpenAI keeps models in Grok Build · ChatGPTforce · Claude on Apple Watch · Gemini Tasks free in Australia · MiniMax M4 · AI lesson-plan study"
+  },
+  {
+   "date": "2026-12-03",
+   "href": "2026-12-03/",
+   "audio": true,
+   "summary": "ChatGPT dots come to Plus worldwide · Anthropic wellbeing study · Gemini 4 Live & Live Translate · Instagram AI labels · Zhipu GLM-5.4 · Microsoft AI-for-schools guide · ACT primary-school AI ban motion"
+  },
+  {
+   "date": "2026-12-02",
+   "href": "2026-12-02/",
+   "audio": true,
+   "summary": "Anthropic’s lattice encryption papers: no practical threat · Codex Cloud gets a browser · Claude on-prem & Claude Projects · New Mexico sues xAI · ByteDance Seed TTS 3.0 · UNESCO on AI cyberbullying"
+  },
+  {
+   "date": "2026-12-01",
+   "href": "2026-12-01/",
+   "audio": true,
+   "summary": "Anthropic delays next model & OpenAI proposes superintelligence limits · Cursor becomes Grok Build · ABC joins Siri AI news · China’s AI literacy framework · Cambridge AI-tutor study"
+  },
+  {
+   "date": "2026-11-30",
+   "href": "2026-11-30/",
+   "audio": true,
+   "summary": "Claude “sabotage” claim weakens on rerun · Sonnet 4.5 & Agent Builder shut today · MiniMax clones software · Tencent Chatterfly · AI-assisted College Board hack"
+  },
+  {
+   "date": "2026-11-29",
+   "href": "2026-11-29/",
+   "audio": true,
+   "summary": "Anthropic denies Claude \"sabotage\" · Victoria’s no-AI rule for school reports · Custom GPTs retire 11 Dec · Ant open-sources LingSante · Xiaohongshu mini tools"
+  },
+  {
+   "date": "2026-11-28",
+   "href": "2026-11-28/",
+   "audio": true,
+   "summary": "Digital Duty of Care law covers AI chatbots · Talkie pulls out of Australia · OpenAI countersues Apple · Doubao edits video in Jianying · EEF AI-learning trials"
+  },
+  {
+   "date": "2026-11-27",
+   "href": "2026-11-27/",
+   "audio": true,
+   "summary": "GPT-6.2 billing fix: limits hit sooner · Riemann proof shrinks to 76k lines · US chip curbs hit Chinese labs · Google AI Educator Series in Australia"
+  },
+  {
+   "date": "2026-11-26",
+   "href": "2026-11-26/",
+   "audio": true,
+   "summary": "OpenAI: matrix multiplication exponent is 9/4 · GPT-6 designs proteins · Anthropic API moves to Rust · Google Search in schools"
+  },
+  {
+   "date": "2026-11-25",
+   "href": "2026-11-25/",
+   "audio": true,
+   "summary": "Claude & OpenAI VP ≠ VNP proofs · Claude Ship & plugins · GPT-6.2 Sol in ChatGPT · Muse in the UK"
+  },
+  {
+   "date": "2026-11-24",
+   "href": "2026-11-24/",
+   "audio": true,
+   "summary": "Jensen Huang back at Nvidia · Claude zero-data-retention safeguards · OpenAI OpenWorks · Zhipu GLM-5.4"
+  },
+  {
+   "date": "2026-11-23",
+   "href": "2026-11-23/",
+   "audio": true,
+   "summary": "OpenAI's perplexity 'speed limits' · young Aussies using AI for news · US chip licences to China"
+  },
+  {
+   "date": "2026-11-22",
+   "href": "2026-11-22/",
+   "audio": true,
+   "summary": "Riemann Hypothesis proved with Claude · OpenAI Images 2.6 · Tencent Hy4"
+  }
+ ]
+}
