@@ -1,11 +1,13 @@
 # briefing.html: the scrolling briefing template
 
 One self-contained page (no build step, no framework). A normal vertically scrolling document:
-sticky top bar (EN | 中文, **Aa** S/M/L/XL), thin reading-progress bar, numbered **contents** list,
-a floating **⇧ Contents / ⇧ 目录** button after you scroll past it, and a bottom audio bar
-(play/pause, seek, 1× / 1.25× / 1.5×) with a **Listen / 听这段** button on every story.
-Text reflows at every size. There is no scroll-snap and no text fitting.
-Both the audio bar and the floating button clear iOS 26 Safari's floating toolbar (`--clear-b`, set by `setChrome()`).
+sticky top bar (EN | 中文, **Aa** S/M/L/XL, and — when the issue has audio — a compact play/pause
+button, a **0:00 / 6:00** time readout, and a 1× / 1.25× / 1.5× speed button), a thin reading-progress
+bar, a numbered **contents** list, and a floating **⇧ Contents / ⇧ 目录** button after you scroll past it.
+Each story has a **Listen / 听这段** button that starts playback at that story and updates the top control.
+There is no bottom audio bar and no audio seek bar. On a narrow phone the top-bar title is dropped so the
+controls stay on one row. Text reflows at every size. There is no scroll-snap and no text fitting.
+The floating button sits just above iOS 26 Safari's floating toolbar (`--clear-b`, set by `setChrome()`).
 
 **A daily run only changes one thing: the JSON block** between `<!--DATA-START-->` and `<!--DATA-END-->`.
 Never edit the CSS or JS for a daily issue.
