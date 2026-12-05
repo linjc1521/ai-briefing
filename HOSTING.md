@@ -1,24 +1,42 @@
 # Hosting
 
-This is a static site. There is no build step. Every link and asset path is relative, so the same files work:
+This is a static site. There is no build step. Every link and asset path is relative, so the same files work at a domain root or a subpath.
 
-- on GitHub Pages at a subpath, e.g. `https://linjc1521.github.io/ai-briefing/`
-- on Netlify at the site root, e.g. `https://your-site.netlify.app/`
+## Live sites
 
-## Today (GitHub Pages)
+- **Primary (Netlify):** [https://jcai-ai-briefing.netlify.app/](https://jcai-ai-briefing.netlify.app/)
+  - Site name: `jcai-ai-briefing`
+  - Site id: `bb7bf630-1e1e-45b6-8554-8e4009358e88`
+  - Team: `linjuncai` (Visualise Project)
+  - Dashboard: [app.netlify.com/projects/jcai-ai-briefing](https://app.netlify.com/projects/jcai-ai-briefing)
+  - Daily page: `https://jcai-ai-briefing.netlify.app/YYYY-MM-DD/briefing.html`
+- **Backup (GitHub Pages):** [https://linjc1521.github.io/ai-briefing/](https://linjc1521.github.io/ai-briefing/) from repo `linjc1521/ai-briefing`, branch `main`. Leave this running.
 
-The repo `linjc1521/ai-briefing` is published with GitHub Pages from the `main` branch, site root of the repo. The live URL is currently `https://linjc1521.github.io/ai-briefing/`.
+`netlify.toml` publishes `.` and sends `briefings.json` with `Cache-Control: max-age=0, must-revalidate` so the homepage Latest hero updates as soon as a new day is deployed.
 
-## Moving to Netlify later
+## Daily publish / deploy
 
-Do not create or deploy a site until you are ready. When you are:
+Git-backed continuous deployment is **not** wired up yet. The Netlify connector can create sites and trigger a deploy, but it cannot attach a GitHub repo, and this machine has no Netlify CLI login. Do not ask JC for a Netlify token.
 
-1. Sign in to [Netlify](https://app.netlify.com/) and add a new site from the GitHub repo `linjc1521/ai-briefing`.
-2. Leave the build command empty. Set the publish directory to `.` (this is already in `netlify.toml`).
-3. Deploy. The homepage will be at the Netlify URL root (`/`), and each day at `/YYYY-MM-DD/briefing.html`.
-4. Optional: attach a custom domain in the Netlify domain settings.
-5. Once the Netlify site looks right, you can turn off GitHub Pages, or keep it as a backup. Update any short links you share (the daily routine currently uses the GitHub Pages URL).
+After `fill.py` / `add_day.py` and a commit + `git push` to `main` (that already updates GitHub Pages):
 
-`briefings.json` is sent with `Cache-Control: max-age=0, must-revalidate` so the Latest hero updates as soon as a new day is pushed.
+1. From the repo directory, call the **user-Netlify** connector tool `netlify-deploy-services-updater`, operation `deploy-site`, with `siteId` `bb7bf630-1e1e-45b6-8554-8e4009358e88`.
+2. The tool returns a one-off shell command, typically:
 
-The daily routine does not need to change for the move, apart from the public URL it puts in the morning message.
+   `npx -y @netlify/mcp@latest --site-id bb7bf630-1e1e-45b6-8554-8e4009358e88 --proxy-path "<url from the tool>"`
+
+   Run it **in the repo directory**. Wait until it prints `Deploy is ready!` (do not add `--no-wait`). The `--proxy-path` URL is a short-lived credential — never commit it, never paste it into this file or into a chat with JC.
+3. Give JC only the Netlify link: `https://jcai-ai-briefing.netlify.app/YYYY-MM-DD/briefing.html`
+
+## Optional: connect GitHub for auto-deploy
+
+If JC connects the repo once in the dashboard, every push to `main` will auto-deploy and the MCP step above can be dropped:
+
+1. Open [the project](https://app.netlify.com/projects/jcai-ai-briefing) → Project configuration → Build & deploy → Continuous deployment → Connect to Git (or Import from Git).
+2. Choose GitHub. This Netlify account already has GitHub connected as `linjc1521`. Pick `linjc1521/ai-briefing`, production branch `main`.
+3. Leave the build command empty. Publish directory `.` (already in `netlify.toml`).
+4. If Netlify asks to install or authorize the GitHub App on that repo, JC needs to approve it.
+
+After that, a push is enough. Do not also run a manual `deploy --prod` on a Git-connected site unless you intend to replace the last Git deploy (the next push will overwrite it).
+
+Do not commit `.netlify/` (see `.gitignore`).
