@@ -20,6 +20,9 @@
   --accent:#8b9cff; --paper:rgba(255,255,255,.06);
   --bar-h:76px; --top-h:52px;
   --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
+  --safe-r:env(safe-area-inset-right,0px);
+  --chrome-b:0px; /* JS: overlapping browser chrome (iOS Safari floating toolbar, etc.) */
+  --clear-b:max(var(--safe-b), var(--chrome-b));
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html[data-fs="s"]{--fs:.9}html[data-fs="l"]{--fs:1.12}
@@ -57,7 +60,7 @@ html.nodvh .stage,html.nodvh .phone{height:var(--app-h,100vh)}
 .deck::-webkit-scrollbar{display:none}
 .slide{position:relative;height:100%;min-height:100%;flex:none;background:var(--bg);scroll-snap-align:start;scroll-snap-stop:always;
   overflow:hidden;display:flex;flex-direction:column;
-  padding:calc(var(--top-h) + var(--safe-t) + 10px) 34px calc(var(--bar-h) + var(--safe-b) + 14px) 22px;
+  padding:calc(var(--top-h) + var(--safe-t) + 10px) 40px calc(var(--bar-h) + var(--clear-b) + 24px) 22px;
   background:
     radial-gradient(80% 60% at 110% -10%, color-mix(in srgb,var(--accent) 28%, transparent), transparent 55%),
     radial-gradient(60% 50% at -20% 110%, color-mix(in srgb,var(--accent) 14%, transparent), transparent 50%),
@@ -137,13 +140,13 @@ html[data-lang="zh"] .xitem b{letter-spacing:.04em;text-transform:none}
   .chev{animation:none} #prog i, .deck{transition:none;scroll-behavior:auto}
 }
 /* audio bar */
-.abar{position:absolute;left:0;right:0;bottom:0;z-index:40;
-  padding:8px 14px calc(8px + var(--safe-b));background:rgba(14,15,20,.88);
+.abar{position:absolute;left:0;right:0;bottom:var(--clear-b);z-index:40;
+  padding:8px 14px;background:rgba(14,15,20,.88);
   backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
   border-top:1px solid var(--line);display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;pointer-events:none}
 .abar button,.abar input{pointer-events:auto}
-.navbtns{position:absolute;right:3px;top:50%;transform:translateY(-50%);z-index:41;display:flex;flex-direction:column;gap:10px}
-.navbtns button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:rgba(11,12,17,.55);color:#f4f1ea;font-size:15px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0;opacity:.8}
+.navbtns{position:absolute;right:max(10px,var(--safe-r));top:calc(var(--top-h) + var(--safe-t) + 8px);bottom:calc(var(--bar-h) + var(--clear-b) + 8px);transform:none;z-index:41;display:flex;flex-direction:column;justify-content:center;gap:10px;pointer-events:none}
+.navbtns button{pointer-events:auto;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:rgba(11,12,17,.55);color:#f4f1ea;font-size:15px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0;opacity:.8}
 .navbtns button:active{transform:scale(.92)}.navbtns button[disabled]{opacity:.18;pointer-events:none}
 #pp{width:44px;height:44px;border-radius:50%;border:0;background:#f4f1ea;color:#111;font-size:16px;cursor:pointer;display:grid;place-items:center}
 #pp:active{transform:scale(.96)}
@@ -153,7 +156,7 @@ html[data-lang="zh"] .xitem b{letter-spacing:.04em;text-transform:none}
 #seek{flex:1;accent-color:var(--accent);height:22px;margin:0}
 .spd{border:1px solid var(--line);background:transparent;border-radius:999px;padding:6px 9px;font-size:11px;font-weight:700;cursor:pointer;min-width:48px}
 audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-events:none}
-.toast{position:absolute;left:50%;bottom:calc(var(--bar-h) + var(--safe-b) + 12px);transform:translateX(-50%);
+.toast{position:absolute;left:50%;bottom:calc(var(--bar-h) + var(--clear-b) + 12px);transform:translateX(-50%);
   background:#f4f1ea;color:#111;font-size:12px;font-weight:700;padding:8px 14px;border-radius:999px;
   opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;white-space:nowrap}
 .toast.show{opacity:1}
@@ -503,7 +506,17 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
       inn.classList.remove("scroll");
       s.style.removeProperty("--fs");
       if(inn.clientHeight<60) return;
-      function over(){ var last=inn.lastElementChild; return last && (last.offsetTop+last.offsetHeight) > inn.clientHeight+1; }
+      function over(){
+        var last=inn.lastElementChild; if(!last) return false;
+        if((last.offsetTop+last.offsetHeight) > inn.clientHeight+1) return true;
+        var sr=s.getBoundingClientRect();
+        if(sr.top>-2 && sr.top<2){
+          var bar=document.getElementById("abar");
+          var top=bar?bar.getBoundingClientRect().top:sr.bottom;
+          if(last.getBoundingClientRect().bottom > top-8) return true;
+        }
+        return false;
+      }
       var k=1;
       while(over() && k>0.76){ k=Math.round((k-0.04)*100)/100; s.style.setProperty("--fs", String(Math.round(base*k*1000)/1000)); }
       if(over()) inn.classList.add("scroll");
@@ -580,13 +593,43 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
   if(document.fonts && document.fonts.ready){ document.fonts.ready.then(function(){ fitSlides(); }); }
   window.addEventListener("load", function(){ fitSlides(); });
   /* old in-app browsers (e.g. WeChat on older iOS) have no dvh: size the stage from innerHeight instead */
+  function setChrome(){
+    /* Lift the audio bar above overlapping browser chrome (iOS 26 Safari's floating toolbar, etc.). */
+    var b=0;
+    try{
+      var vv=window.visualViewport;
+      if(vv){ b=Math.max(0, Math.round(window.innerHeight - (vv.height + vv.offsetTop))); }
+    }catch(e){}
+    if(b>120) b=0; /* software keyboard, not browser chrome */
+    var ua=navigator.userAgent||"";
+    var isIOS=/iP(hone|ad|od)/.test(ua) || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1);
+    var standalone=(window.navigator.standalone===true) || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
+    var wechat=/MicroMessenger|miniProgram/i.test(ua);
+    var safari=/Safari/i.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|Chrome|Android|Chromium/i.test(ua);
+    /* iOS Safari's floating glass toolbar (~90px) often overlays the page and is not
+       fully reported by safe-area-inset-bottom or visualViewport. */
+    if(isIOS && safari && !standalone && !wechat) b=Math.max(b,90);
+    else if(isIOS && wechat) b=Math.max(b,48);
+    var prev=document.documentElement.style.getPropertyValue("--chrome-b");
+    document.documentElement.style.setProperty("--chrome-b", b+"px");
+    if(prev!==(b+"px") && typeof fitSlides==="function"){
+      void document.body.offsetHeight;
+      requestAnimationFrame(fitSlides);
+    }
+  }
   function setAppH(){
     var ok=false; try{ ok = window.CSS && CSS.supports && CSS.supports("height","100dvh"); }catch(e){}
-    if(ok) return;
-    document.documentElement.classList.add("nodvh");
-    document.documentElement.style.setProperty("--app-h", window.innerHeight+"px");
+    if(!ok){
+      document.documentElement.classList.add("nodvh");
+      document.documentElement.style.setProperty("--app-h", window.innerHeight+"px");
+    }
+    setChrome();
   }
   setAppH();
+  if(window.visualViewport){
+    visualViewport.addEventListener("resize", function(){ setChrome(); });
+    visualViewport.addEventListener("scroll", function(){ setChrome(); }, {passive:true});
+  }
   /* backup for the progress/counter: derive the slide from the scroll position */
   var stimer=null;
   deck.addEventListener("scroll", function(){
@@ -709,6 +752,7 @@ audio#aud-en,audio#aud-zh{position:absolute;width:0;height:0;opacity:0;pointer-e
     function fallback(){ var i=document.createElement("input"); i.value=url; document.body.appendChild(i); i.select(); try{ document.execCommand("copy"); }catch(e){} i.remove(); ok(); }
   });
 
+  try{ window.__h5Fit=fitSlides; window.__h5Chrome=setChrome; }catch(e){}
   setLang(lang,false);
   paintTimes();
   window.addEventListener("pagehide", function(){ try{ audio().pause(); }catch(e){} });
