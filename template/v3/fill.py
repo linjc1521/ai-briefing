@@ -9,7 +9,7 @@ Warnings (missing source link, missing Listen time, audio file not next to the o
 """
 import json, re, sys, os, html
 
-GROUPS = ['companies', 'china', 'education', 'onx', 'notes']
+GROUPS = ['companies', 'china', 'education', 'onx', 'concept', 'notes']
 CHINA = {'deepseek', 'alibaba', 'bytedance', 'tencent', 'baidu', 'moonshot', 'kimi', 'zhipu', 'minimax', 'chinatelecom',
          'qwen', 'doubao', 'huawei', 'xiaomi', 'sensetime', 'iflytek', 'china'}
 EDU = re.compile(r'school|education|teacher|student|pisa|vce|vcaa|unesco|korea|europe|virginia|hong kong|australia|university|classroom', re.I)
@@ -18,6 +18,7 @@ def infer_group(s):
     sid = (s.get('id') or '').lower()
     if sid == 'onx': return 'onx'
     if sid == 'gaps': return 'notes'
+    if sid == 'concept': return 'concept'
     if sid == 'schools' or sid in ('korea', 'europe', 'virginia', 'pisa', 'hongkong'): return 'education'
     if sid in CHINA: return 'china'
     k = s.get('kicker')

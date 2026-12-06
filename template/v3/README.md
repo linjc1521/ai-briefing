@@ -72,7 +72,7 @@ value is `{"en": "...", "zh": "..."}` (both required); a plain string is shown i
   },
   "sections": [                    // one per story; page order = group order, then this order
     { "id":"crypto",               // lowercase slug, unique, used for anchors
-      "group":"companies",         // companies | china | education | onx | notes
+      "group":"companies",         // companies | china | education | onx | concept | notes
       "kicker":{"en":"Lead story · OpenAI · Security","zh":"头条 · OpenAI · 安全"},
       "title":{"en":"...","zh":"..."},
       "t":{"en":39.73,"zh":37.71}, // second this story starts in each audio file (Listen button); order may differ from the page
@@ -86,6 +86,7 @@ value is `{"en": "...", "zh": "..."}` (both required); a plain string is shown i
 
 Groups: `companies` = Major AI companies, `china` = Chinese AI, `education` = AI in education (incl. the "For schools" take),
 `onx` = On X (use `items` with `head` = Claude / ChatGPT / Notion / Grok, each item with its own `sources`),
+`concept` = "AI 小白概念课 / AI concept of the day": one beginner-friendly explainer card per issue (id `concept`; title = the concept; plain-language paragraphs with an everyday analogy and a one-line "why it matters / 跟你有什么关系"; one reputable explainer link in sources), placed after On X.
 `notes` = the closing "What we didn't find today" card (no tab, shown under All). If `group` is missing `fill.py` infers it from the id/kicker
 and warns; set it explicitly.
 
