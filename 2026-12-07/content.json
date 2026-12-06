@@ -1,0 +1,654 @@
+{
+ "meta": {
+  "storage": "brief",
+  "brand": {
+   "en": "JCAI Daily",
+   "zh": "JCAI Daily"
+  },
+  "title": {
+   "en": "JCAI Daily",
+   "zh": "JCAI Daily"
+  },
+  "eyebrow": {
+   "en": "Curated by JCAI Studio · Monday edition",
+   "zh": "由 JCAI Studio 精选整理 · 周一版"
+  },
+  "dateline": {
+   "en": "Monday 7 December 2026",
+   "zh": "2026年12月7日 星期一"
+  },
+  "lede": {
+   "en": "<b>Report: AI labs told the NSA they could plausibly break encryption, and were asked to pause.</b> A new twist after last week's warnings. Also: Apple weighs an App Store for AI agents, Antigravity hits 5 million weekly users, Qwen's Search-ASR, Tencent's Hy4 maths results, a copyright gap for Australian schools, Pangram's honest admission and free AI for Korean university students.",
+   "zh": "<b>报道：AI 实验室曾告诉美国国安局可能破解加密，并被要求暂停。</b>上周加密警告之后的新进展。另外：苹果考虑建 AI 智能体应用商店、Antigravity 周活破 500 万、千问 Search-ASR、腾讯 Hy4 数学成果、澳洲学校的版权漏洞、Pangram 的坦白，以及韩国大学生免费用付费 AI。"
+  },
+  "footer": [
+   {
+    "en": "JCAI Daily · Monday 7 December 2026 · Curated by JCAI Studio",
+    "zh": "JCAI Daily · 2026 年 12 月 7 日星期一 · 由 JCAI Studio 精选整理"
+   },
+   {
+    "en": "Audio narration: Gemini voice (Puck), made for this page, with a radio mix.",
+    "zh": "语音播报：Gemini 语音（Puck），为本页生成，并配有电台混音。"
+   }
+  ],
+  "links": [
+   {
+    "label": {
+     "en": "All briefings",
+     "zh": "全部简报"
+    },
+    "href": "../"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "encryption",
+   "group": "companies",
+   "kicker": {
+    "en": "Lead story · Security · Policy",
+    "zh": "头条 · 安全 · 政策"
+   },
+   "title": {
+    "en": "Report: AI labs told the NSA they could plausibly break encryption, and were asked to pause; UK rejects a new AI law",
+    "zh": "报道：AI 实验室曾告诉美国国安局可能破解加密，并被要求暂停；英国拒绝为 AI 单独立法"
+   },
+   "paras": [
+    {
+     "en": "A day after OpenAI and Anthropic's joint statement on cryptography weaknesses, <b>Axios</b> reported (6 Dec, US time) that Anthropic, OpenAI and, to a lesser extent, <b>Google</b> had privately told the <b>NSA</b> and the Center for AI Standards and Innovation, starting in the summer, that their AI was making far faster progress than expected on maths that could help break encryption. The labs have <b>not</b> cracked encryption, the report says, but believe they plausibly could with enough compute, and the administration asked them to <b>pause</b> that work; it's unclear whether all did. Axios also says the NSA quietly reviews unreleased models. These are reported claims, not independently confirmed.",
+     "zh": "在 OpenAI 和 Anthropic 就加密弱点发表联合声明的第二天，<b>Axios</b>（美国时间 12 月 6 日）报道称，从今年夏天开始，Anthropic、OpenAI 以及在较小程度上的<b>谷歌</b>，私下告诉美国<b>国家安全局</b>和 AI 标准与创新中心：他们的 AI 在可能用于破解加密的数学上进展远超预期。报道说，这些实验室<b>并未</b>真正破解加密，但认为只要算力足够就有可能做到，美国政府因此要求他们<b>暂停</b>相关工作，目前不清楚是否所有实验室都照做。Axios 还称，国安局会悄悄审查未发布的模型。以上均为媒体报道，尚未得到独立证实。"
+    },
+    {
+     "en": "In the UK, Business Secretary <b>Jonathan Reynolds</b> rejected calls for a new AI law on the BBC, arguing it could cost Britain access to frontier models built in the US and China, after warnings from the head of MI6 and others about AI risks.",
+     "zh": "在英国，商务大臣<b>乔纳森·雷诺兹</b>在 BBC 节目中拒绝了为 AI 单独立法的呼声。他认为，这样做可能让英国失去使用美国和中国前沿模型的机会。此前，军情六处负责人等人曾就 AI 风险发出警告。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Axios",
+     "href": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+    },
+    {
+     "label": "The Next Web",
+     "href": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios"
+    },
+    {
+     "label": "The Guardian",
+     "href": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+    }
+   ],
+   "t": {
+    "en": 42.31,
+    "zh": 47.53
+   }
+  },
+  {
+   "id": "apple",
+   "group": "companies",
+   "kicker": {
+    "en": "Apple · Agents",
+    "zh": "苹果 · 智能体"
+   },
+   "title": {
+    "en": "Apple discusses an App Store for AI agents",
+    "zh": "苹果内部讨论建一个“AI 智能体应用商店”"
+   },
+   "paras": [
+    {
+     "en": "Bloomberg's <b>Mark Gurman</b> reports that Apple has held internal discussions about an <b>App Store for AI agents</b>. In one scenario, downloading an iPhone app would automatically install its companion agent, which Siri could call on, much like iMessage extensions today. Gurman calls it a \"legacy approach to software\". This is a report on internal talks, not an Apple announcement.",
+     "zh": "彭博社的<b>马克·古尔曼</b>报道，苹果内部讨论过建一个<b>面向 AI 智能体的应用商店</b>。其中一种设想是：下载 iPhone 应用时会自动装上它配套的智能体，供 Siri 调用，类似现在的 iMessage 扩展。古尔曼认为这是一种“传统的软件思路”。这只是关于内部讨论的报道，并非苹果正式宣布。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Bloomberg",
+     "href": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
+    },
+    {
+     "label": "The Verge",
+     "href": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    }
+   ],
+   "t": {
+    "en": 88.16,
+    "zh": 96.49
+   }
+  },
+  {
+   "id": "google",
+   "group": "companies",
+   "kicker": {
+    "en": "Google · Microsoft",
+    "zh": "谷歌 · 微软"
+   },
+   "title": {
+    "en": "Google's Antigravity hits 5 million weekly users; Microsoft spells out Copilot usage limits",
+    "zh": "谷歌 Antigravity 周活破 500 万；微软说明 Copilot 使用上限"
+   },
+   "paras": [
+    {
+     "en": "<b>Antigravity</b>, Google's agent-first coding tool, \"just hit <b>5 million weekly active users</b>\", Varun Mohan posted, and Google is \"resetting Gemini quota for everyone\". Sundar Pichai replied: \"I will be enjoying my reset too!!!!\"",
+     "zh": "谷歌的智能体编程工具 <b>Antigravity</b>“刚刚突破 <b>500 万周活跃用户</b>”，Varun Mohan 发帖说，并宣布“为所有人重置 Gemini 额度”。桑达尔·皮查伊回应：“我也要好好享受这次重置！！！！”"
+    },
+    {
+     "en": "<b>Microsoft</b> updated its support pages on Copilot limits for Microsoft 365 Personal, Family, Premium and Pro: Copilot Chat gets \"extensive usage\", while <b>Cowork</b> and <b>Code</b> have separate weekly allowances (US subscribers can buy extra credits). Exact numbers are still not published.",
+     "zh": "<b>微软</b>更新了 Microsoft 365 个人版、家庭版、Premium 和 Pro 的 Copilot 使用上限说明：Copilot 聊天为“大量使用”，<b>Cowork</b> 和 <b>Code</b> 则各有独立的每周额度（美国用户可额外购买额度）。具体数字仍未公布。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "@_mohansolo on X",
+     "href": "https://x.com/_mohansolo/status/2129336314948681895"
+    },
+    {
+     "label": "@sundarpichai on X",
+     "href": "https://x.com/sundarpichai/status/2129340863381942277"
+    },
+    {
+     "label": "Windows Report",
+     "href": "https://windowsreport.com/microsoft-explains-new-copilot-usage-limits-across-microsoft-365-plans/"
+    }
+   ],
+   "t": {
+    "en": 104.86,
+    "zh": 116.69
+   }
+  },
+  {
+   "id": "qwen",
+   "group": "china",
+   "kicker": {
+    "en": "Alibaba · Qwen · Speech",
+    "zh": "阿里 · 通义千问 · 语音"
+   },
+   "title": {
+    "en": "Qwen's Search-ASR checks the web before it writes down a name",
+    "zh": "通义千问 Search-ASR：先上网查证，再写下名字"
+   },
+   "paras": [
+    {
+     "en": "Alibaba's Qwen audio team released <b>Search-ASR</b> (6 Dec), a 32-billion-parameter speech-recognition model built on Qwen3-Omni. When it is unsure how to spell a new or rare name, it <b>searches the web</b> to verify it before finishing the transcript (its demo turns a misheard \"Quin 3.8 Max\" into \"Qwen 3.8-Max\"). The team reports <b>53% lower word error rate in English</b> and <b>26% lower character error rate in Chinese</b> than Qwen3-Omni on its entity test sets. Weights and code are <b>Apache-2.0</b>; web search needs a separate search API key.",
+     "zh": "阿里通义千问语音团队发布了 <b>Search-ASR</b>（12 月 6 日），这是一个基于 Qwen3-Omni、320 亿参数的语音识别模型。遇到拿不准写法的新名字或冷门名字时，它会先<b>上网搜索</b>核实，再完成转写（演示中，把听错的“Quin 3.8 Max”纠正为“Qwen 3.8-Max”）。团队称，在其实体测试集上，与 Qwen3-Omni 相比，<b>英文词错误率降低 53%</b>，<b>中文字错误率降低 26%</b>。权重和代码采用 <b>Apache-2.0</b> 许可；联网搜索需要另配搜索 API 密钥。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Hugging Face",
+     "href": "https://huggingface.co/FunAudioLLM/Search-ASR"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/QwenAudio/Search-ASR"
+    }
+   ],
+   "t": {
+    "en": 137.0,
+    "zh": 148.88
+   }
+  },
+  {
+   "id": "tencent",
+   "group": "china",
+   "kicker": {
+    "en": "Tencent · Hunyuan · Maths",
+    "zh": "腾讯 · 混元 · 数学"
+   },
+   "title": {
+    "en": "Tencent's open Hy4 tackles 140 open maths problems and publishes every attempt",
+    "zh": "腾讯开放模型 Hy4 挑战 140 道数学开放问题，并公开全部尝试过程"
+   },
+   "paras": [
+    {
+     "en": "From Thursday, not covered earlier: Tencent Hunyuan says its open-weight <b>Hy4</b> solved <b>52</b> of 140 previously unsolved problems it collected (HYM140), and its open-source multi-agent <b>HyProver</b> solved 13 more. One result gives a negative answer to a geometric-tomography question Hammer asked in <b>1961</b>. Tencent released all <b>416</b> raw reasoning runs for the 52 problems, failures included.",
+     "zh": "补一条周四的新闻（此前未报道）：腾讯混元表示，开放权重模型 <b>Hy4</b> 在自建的 140 道未解问题集（HYM140）中解出了 <b>52</b> 道，开源多智能体系统 <b>HyProver</b> 又解出 13 道。其中一个结果，对 Hammer 在 <b>1961</b> 年提出的几何断层学问题给出了否定答案。腾讯公开了这 52 道题的全部 <b>416</b> 次原始推理过程，包括失败的尝试。"
+    },
+    {
+     "en": "Caveats: it is Tencent's own benchmark, graded by a model and Tencent-organised expert review. On single attempts Hy4 passes <b>26.4%</b>, against <b>59.3%</b> for GPT-6.1 Sol; Tencent highlights Hy4's lower rate of false \"solved\" claims (9.5%).",
+     "zh": "需要注意：这是腾讯自建的基准，由模型评判并经腾讯组织的专家复核。单次尝试通过率方面，Hy4 为 <b>26.4%</b>，GPT-6.1 Sol 为 <b>59.3%</b>；腾讯强调的是 Hy4 更少“谎称已解出”（错误率 9.5%）。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "ifeng Tech",
+     "href": "https://tech.ifeng.com/c/8ya12Um8MkK"
+    },
+    {
+     "label": "GitHub · Hyra-results",
+     "href": "https://github.com/Tencent-Hunyuan/Hyra-results"
+    },
+    {
+     "label": "Hugging Face · Hy4",
+     "href": "https://huggingface.co/tencent/Hy4"
+    }
+   ],
+   "t": {
+    "en": 164.52,
+    "zh": 178.74
+   }
+  },
+  {
+   "id": "copyright",
+   "group": "education",
+   "kicker": {
+    "en": "Australia · Copyright · Schools",
+    "zh": "澳洲 · 版权 · 学校"
+   },
+   "title": {
+    "en": "Independent schools warn an AI copyright fix could leave schools out",
+    "zh": "澳洲独立学校协会：AI 版权修法可能把学校排除在外"
+   },
+   "paras": [
+    {
+     "en": "<b>Independent Schools Australia</b> (ISA) says the federal response to the parliamentary AI inquiry must name schools. Recommendation 36 of <i>Artificial Intelligence: The Australian Way</i> seeks copyright certainty for AI businesses and researchers, but doesn't mention schools; since <i>Haines v Copyright Agency</i> (1982), courts have held the research-or-study exception doesn't extend to schools. \"Under current copyright law, schools cannot adapt AI tools to curriculum content without permission,\" ISA CEO Graham Catt said. ISA also backs Recommendation 42 on national AI literacy. The government's response is expected in early 2027.",
+     "zh": "<b>澳洲独立学校协会</b>（ISA）表示，联邦政府对议会 AI 调查报告的回应必须明确写上学校。报告《人工智能：澳洲之道》第 36 条建议为 AI 企业和研究者提供版权上的确定性，却没有提到学校；而自 1982 年 <i>Haines v Copyright Agency</i> 案以来，法院一直认为“研究或学习”例外不适用于学校。ISA 首席执行官 Graham Catt 说：“按现行版权法，学校未经许可不能把 AI 工具改编用于课程内容。”ISA 同时支持关于全国 AI 素养的第 42 条建议。政府预计 2027 年初作出回应。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "The Educator K/12",
+     "href": "https://www.theeducatoronline.com/k12/news/ai-copyright-fix-could-bypass-australias-schools-school-body-warns/289435"
+    }
+   ],
+   "t": {
+    "en": 195.82,
+    "zh": 210.73
+   }
+  },
+  {
+   "id": "pangram",
+   "group": "education",
+   "kicker": {
+    "en": "AI detection · Academic integrity",
+    "zh": "AI 检测 · 学术诚信"
+   },
+   "title": {
+    "en": "Pangram's CEO: don't treat our AI detector as infallible",
+    "zh": "Pangram 首席执行官：别把我们的 AI 检测器当成永不出错"
+   },
+   "paras": [
+    {
+     "en": "<b>Max Spero</b>, CEO of AI-detection startup <b>Pangram</b>, wrote on X: \"What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen.\" He says the company is highly confident that fully human writing scores 100% human, but fully AI text may not always score 100% AI, and <b>mixed text</b> (say, an AI draft edited by a person) has \"a lot of room to improve\". It followed author Eric S. Raymond calling the tool \"a scam\" after a LessWrong post was partly flagged. Pangram also just raised US$50 million.",
+     "zh": "AI 检测初创公司 <b>Pangram</b> 的首席执行官<b>马克斯·斯佩罗</b>在 X 上写道：“我想请大家不要假装 Pangram 永远不会错：错误是可能发生的。”他说，公司很有把握完全由人写的文字会被判为 100% 人写；但完全由 AI 生成的文字未必总被判为 100% AI，而<b>人机混合文字</b>（比如 AI 起草、人来修改）“还有很大改进空间”。起因是作家 Eric S. Raymond 的一篇 LessWrong 文章被部分标记为 AI，他称该工具是“骗局”。Pangram 刚完成 5000 万美元融资。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "href": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    }
+   ],
+   "t": {
+    "en": 226.94,
+    "zh": 245.51
+   }
+  },
+  {
+   "id": "korea",
+   "group": "education",
+   "kicker": {
+    "en": "South Korea · Universities",
+    "zh": "韩国 · 大学"
+   },
+   "title": {
+    "en": "South Korea will pay for university students' premium AI subscriptions from March",
+    "zh": "韩国从明年 3 月起为大学生支付付费 AI 订阅"
+   },
+   "paras": [
+    {
+     "en": "Korea's education ministry said on 6 Dec it will give undergraduate and graduate students <b>free access to paid generative-AI services</b> from March 2027. The government will put about <b>20 billion won</b> (about US$15.1 million) into the program, with universities sharing costs and larger subsidies for smaller universities outside Seoul, so that money doesn't decide who gets good AI tools. 167 universities have expressed interest.",
+     "zh": "韩国教育部 12 月 6 日宣布，从 2027 年 3 月起，本科生和研究生可<b>免费使用付费版生成式 AI 服务</b>。政府将投入约 <b>200 亿韩元</b>（约 1510 万美元），大学分担部分费用，首都圈以外的小型大学可获更多补贴，避免经济条件决定谁能用上好的 AI 工具。已有 167 所大学表示有意参与。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Yonhap",
+     "href": "https://en.yna.co.kr/view/AEN20261206001500315"
+    }
+   ],
+   "t": {
+    "en": 254.76,
+    "zh": 272.92
+   }
+  },
+  {
+   "id": "meta",
+   "group": "education",
+   "kicker": {
+    "en": "Australia · Under-16 ban",
+    "zh": "澳洲 · 16 岁以下禁令"
+   },
+   "title": {
+    "en": "Meta says it has removed 1.5 million Australian under-16 accounts, crediting AI detection",
+    "zh": "Meta 称已删除 150 万个澳洲未满 16 岁账号，归功于 AI 识别"
+   },
+   "paras": [
+    {
+     "en": "Nearly a year into Australia's under-16 social media ban, <b>Meta</b> says it has removed more than <b>1.5 million</b> accounts (over a million on Instagram), 750,000 of them since July, citing \"stronger proactive AI detection and AI-supported review\". Communications Minister <b>Anika Wells</b> said platforms must \"lift their game\"; eSafety's investigation of Meta, Snapchat, TikTok and YouTube continues, and its July research found more than 8 in 10 teens were still on social media in March.",
+     "zh": "澳洲 16 岁以下社交媒体禁令实施将满一年，<b>Meta</b> 表示已删除超过 <b>150 万</b>个账号（其中 Instagram 超过 100 万），7 月以来新增 75 万，并称这得益于“更强的主动 AI 识别和 AI 辅助审核”。通讯部长<b>阿妮卡·韦尔斯</b>说，平台必须“做得更好”；网络安全专员对 Meta、Snapchat、TikTok 和 YouTube 的调查仍在继续，其 7 月发布的研究显示，到 3 月仍有八成以上青少年在用社交媒体。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "ABC News",
+     "href": "https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630"
+    },
+    {
+     "label": "The Guardian",
+     "href": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says"
+    }
+   ],
+   "t": {
+    "en": 274.38,
+    "zh": 293.68
+   }
+  },
+  {
+   "id": "schools",
+   "group": "education",
+   "kicker": {
+    "en": "Schools",
+    "zh": "学校"
+   },
+   "title": {
+    "en": "For schools",
+    "zh": "给学校的建议"
+   },
+   "paras": [
+    {
+     "en": "<b>Integrity first:</b> after Pangram's admission, check that your academic integrity process treats a detector score as a reason to talk with the student (drafts, version history, a short conversation), never as proof on its own. <b>Copyright:</b> if staff build AI tools around curriculum materials, raise the copyright gap with your sector body before the government responds in early 2027. <b>Class idea:</b> Qwen's \"search before you write\" model is a neat way to teach checking facts instead of guessing (Digital Technologies, English).",
+     "zh": "<b>诚信优先：</b>Pangram 首席执行官的表态之后，不妨检查学校的学术诚信流程，确保检测分数只是和学生沟通的起点（看草稿、版本记录、简短面谈），绝不单独作为证据。<b>版权：</b>如果老师会围绕课程材料搭建 AI 工具，可在政府 2027 年初回应之前，向所属办学系统或行业组织反映这个版权漏洞。<b>课堂点子：</b>千问“先查证、再落笔”的做法，很适合用来讲“核实而不是猜”（数字技术、英语）。"
+    }
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch · Pangram",
+     "href": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+     "label": "The Educator · ISA",
+     "href": "https://www.theeducatoronline.com/k12/news/ai-copyright-fix-could-bypass-australias-schools-school-body-warns/289435"
+    },
+    {
+     "label": "Hugging Face · Search-ASR",
+     "href": "https://huggingface.co/FunAudioLLM/Search-ASR"
+    }
+   ],
+   "rows": [
+    {
+     "lead": {
+      "en": "Pangram",
+      "zh": "Pangram"
+     },
+     "text": {
+      "en": "Detector score = start of a conversation, not proof",
+      "zh": "检测分数是沟通起点，不是证据"
+     }
+    },
+    {
+     "lead": {
+      "en": "ISA · copyright",
+      "zh": "ISA · 版权"
+     },
+     "text": {
+      "en": "Schools not named in AI copyright fix · response early 2027",
+      "zh": "AI 版权修法未提学校 · 2027 年初回应"
+     }
+    },
+    {
+     "lead": {
+      "en": "Qwen Search-ASR",
+      "zh": "千问 Search-ASR"
+     },
+     "text": {
+      "en": "Classroom example of verifying before writing",
+      "zh": "课堂案例：先核实再下笔"
+     }
+    }
+   ],
+   "t": {
+    "en": 294.12,
+    "zh": 313.84
+   }
+  },
+  {
+   "id": "onx",
+   "group": "onx",
+   "kicker": {
+    "en": "Claude · ChatGPT / OpenAI · Notion · Grok",
+    "zh": "Claude · ChatGPT / OpenAI · Notion · Grok"
+   },
+   "title": {
+    "en": "𝕏 On X",
+    "zh": "𝕏 X 动态"
+   },
+   "items": [
+    {
+     "head": {
+      "en": "Claude",
+      "zh": "Claude"
+     },
+     "paras": [
+      {
+       "en": "Advent of Claude 2026 (Anthropic's Ado Kukic), Day 5: <b>artifacts that call Claude</b>. \"Ask for a game, a tutor or a coach and the page you get talks back... You never touch an API key, and nothing needs hosting.\" About 90 likes. 6 Dec, 11:00 am Melbourne time. Also Day 5: Claude Code <b>Mods</b>, which let Claude Code change its own interface and hot-reload it.",
+       "zh": "Advent of Claude 2026（Anthropic 的 Ado Kukic）第 5 天：<b>能调用 Claude 的 Artifacts</b>。“让它做一个游戏、一个辅导老师或教练，生成的页面会和你对话……你不用碰 API 密钥，也不需要部署。”墨尔本时间 12 月 6 日上午 11:00 发布。同日还介绍了 Claude Code 的 <b>Mods</b>：让 Claude Code 修改自己的界面并即时热加载。"
+      }
+     ],
+     "sources": [
+      {
+       "label": {
+        "en": "Day 5: artifacts",
+        "zh": "第 5 天：Artifacts"
+       },
+       "href": "https://x.com/adocomplete/status/2129365260142551501"
+      },
+      {
+       "label": {
+        "en": "Day 5: Mods",
+        "zh": "第 5 天：Mods"
+       },
+       "href": "https://x.com/adocomplete/status/2129305153534849089"
+      }
+     ]
+    },
+    {
+     "paras": [
+      {
+       "en": "Day 6: <b>/goal</b> in Claude Code. \"Tired of typing 'keep going'? /goal keeps Claude Code working until a condition you set is true. After every turn, a second, smaller model checks it and answers: not yet, met, or impossible.\" 7 Dec, 6:05 am Melbourne time.",
+       "zh": "第 6 天：Claude Code 的 <b>/goal</b>。“厌倦了一直输入‘继续’？/goal 会让 Claude Code 一直工作，直到你设定的条件成立。每一轮结束后，由另一个更小的模型检查并回答：还没有、已达成，或不可能。”墨尔本时间 12 月 7 日上午 6:05 发布。"
+      }
+     ],
+     "sources": [
+      {
+       "label": {
+        "en": "Day 6: /goal",
+        "zh": "第 6 天：/goal"
+       },
+       "href": "https://x.com/adocomplete/status/2129653465832165764"
+      }
+     ]
+    },
+    {
+     "head": {
+      "en": "ChatGPT / OpenAI",
+      "zh": "ChatGPT / OpenAI"
+     },
+     "paras": [
+      {
+       "en": "Sam Altman: \"If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!\" About 5.6k likes. 7 Dec, 5:29 am Melbourne time.",
+       "zh": "山姆·奥特曼：“如果你订阅 Plus，让你的 dot 帮你找省钱的办法（取消不用的订阅、找可以申请的退款、谈更低的价格等），我觉得你很有可能省下比 ChatGPT 费用更多的钱！”约 5,600 点赞。墨尔本时间 12 月 7 日上午 5:29 发布。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@sama",
+       "href": "https://x.com/sama/status/2129644484980085159"
+      }
+     ]
+    },
+    {
+     "paras": [
+      {
+       "en": "Greg Brockman's four-word post \"taste, vision, agency, judgement\" (about 11k likes, 6 Dec, 5:07 pm Melbourne time) drew wide discussion about which human skills matter most as agents do more of the work. He also invited people to \"try calling your dot\".",
+       "zh": "格雷格·布罗克曼只发了四个词：“品味、远见、能动性、判断力”（约 1.1 万点赞，墨尔本时间 12 月 6 日下午 5:07），引发大量讨论：当智能体承担越来越多工作时，哪些人的能力最重要。他还邀请大家“试试给你的 dot 打电话”。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@gdb",
+       "href": "https://x.com/gdb/status/2129457635930124301"
+      },
+      {
+       "label": {
+        "en": "@gdb: call your dot",
+        "zh": "@gdb：给 dot 打电话"
+       },
+       "href": "https://x.com/gdb/status/2129308371669184764"
+      }
+     ]
+    },
+    {
+     "head": {
+      "en": "Notion",
+      "zh": "Notion"
+     },
+     "paras": [
+      {
+       "en": "Notion co-founder <b>Akshay Kothari</b> responded to a week of pushback on new <b>block limits for new free workspaces</b>, apologising for unclear communication. His explainer says pages written by <b>agents are up 50x</b> since the start of the year, now surpassing pages written by humans, and that about 99% of new users won't hit the limits in their first month; some Plus features are coming to Free. 7 Dec, 4:27 am Melbourne time.",
+       "zh": "Notion 联合创始人 <b>Akshay Kothari</b> 回应了一周以来用户对<b>新免费工作区区块上限</b>的不满，并为沟通不清道歉。他的说明文章称，今年以来由<b>智能体写的页面增长了 50 倍</b>，已超过人写的页面；约 99% 的新用户在第一个月不会触及上限；部分 Plus 功能将下放到免费版。墨尔本时间 12 月 7 日上午 4:27 发布。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@akothari",
+       "href": "https://x.com/akothari/status/2129628727072219382"
+      },
+      {
+       "label": {
+        "en": "Notion: block limits explained",
+        "zh": "Notion：区块上限说明"
+       },
+       "href": "https://notion.notion.site/block-limits"
+      }
+     ]
+    },
+    {
+     "head": {
+      "en": "Grok",
+      "zh": "Grok"
+     },
+     "paras": [
+      {
+       "en": "Elon Musk on xAI's training cluster: \"Colossus 2 will be ~double that number within ~30 days\", meaning roughly 2.5 GW of IT power. About 10k likes. 6 Dec, 8:27 pm Melbourne time. Independent trackers expect slower growth, so treat it as a target.",
+       "zh": "埃隆·马斯克谈 xAI 的训练集群：“Colossus 2 将在大约 30 天内把这个数字翻一番”，即约 2.5 吉瓦的 IT 电力。约 1 万点赞。墨尔本时间 12 月 6 日晚 8:27 发布。独立机构预计增长会更慢，可视为目标而非现实。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@elonmusk",
+       "href": "https://x.com/elonmusk/status/2129507934644396418"
+      },
+      {
+       "label": "Epoch AI · Colossus 2",
+       "href": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
+      }
+     ]
+    },
+    {
+     "paras": [
+      {
+       "en": "Grok Bot engineering lead Lauren Tan introduced <b>samwise</b>, a Grok Bot that sets up a regular \"gardening\" routine to make a codebase more deterministic, verifiable and token-efficient for agents. About 6k likes. 6 Dec, 6:51 am Melbourne time.",
+       "zh": "Grok Bot 工程负责人 Lauren Tan 推出了 <b>samwise</b>：一个 Grok Bot，会为代码库建立定期“园艺”流程，让代码对智能体来说更确定、更易验证、更省 token。约 6,000 点赞。墨尔本时间 12 月 6 日上午 6:51 发布。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@poteto",
+       "href": "https://x.com/poteto/status/2129302748898484386"
+      }
+     ]
+    }
+   ],
+   "sources": [],
+   "t": {
+    "en": 315.78,
+    "zh": 336.52
+   }
+  },
+  {
+   "id": "concept",
+   "group": "concept",
+   "kicker": {
+    "en": "AI concept of the day",
+    "zh": "AI 小白概念课"
+   },
+   "title": {
+    "en": "False positive",
+    "zh": "误报（假阳性）"
+   },
+   "paras": [
+    {
+     "en": "<b>What it is:</b> a false positive is when a test says \"yes\" but the true answer is \"no\".",
+     "zh": "<b>是什么：</b>误报，就是检测结果说“是”，但真实答案其实是“不是”。"
+    },
+    {
+     "en": "<b>Everyday analogy:</b> the smoke alarm goes off because you burnt the toast. There's no fire, but the alarm rings anyway.",
+     "zh": "<b>打个比方：</b>烤面包烤焦了，烟雾报警器响了，可家里根本没有着火。"
+    },
+    {
+     "en": "<b>Tiny example:</b> an AI detector that is right 99 times out of 100 on human writing still wrongly flags about <b>10 of 1,000</b> honest essays as AI. In a big school, that's real students.",
+     "zh": "<b>小例子：</b>一个对人写文字准确率 99% 的 AI 检测工具，拿 <b>1000 篇</b>学生原创作文去测，仍会冤枉大约 <b>10 篇</b>。放到一所大学校里，这就是一个个真实的学生。"
+    },
+    {
+     "en": "<b>Why it matters to you:</b> any yes/no AI tool (detectors, spam filters, face matching) makes these mistakes, so a single score should start a check, never end one.",
+     "zh": "<b>跟你有什么关系：</b>任何给出“是/否”的 AI 工具（AI 检测、垃圾邮件过滤、人脸比对）都会出现误报，所以一个分数只能是核查的开始，而不是结论。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "Google ML Crash Course: accuracy, precision, recall",
+      "zh": "Google 机器学习速成课：准确率、精确率、召回率"
+     },
+     "href": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall"
+    }
+   ],
+   "t": {
+    "en": 360.93,
+    "zh": 380.15
+   }
+  },
+  {
+   "id": "gaps",
+   "group": "notes",
+   "kicker": {
+    "en": "Gaps",
+    "zh": "缺口"
+   },
+   "title": {
+    "en": "What we didn't find today",
+    "zh": "今天没找到的内容"
+   },
+   "paras": [
+    {
+     "en": "No major new model releases from OpenAI, Anthropic, Google, Meta or xAI in the window (stories about \"GPT-6.1 Terra\", \"Opus 5.5\" and \"Muse Spark Open\" recycled older launches). No verified new announcements from DeepSeek, Kimi, Zhipu or MiniMax; Tencent's Hy4 maths results date from 4 Dec. No new Victorian Department of Education, VCAA or federal AI-in-schools announcement. @AnthropicAI, @claudeai, @OpenAI and @ChatGPTapp posted nothing notable in the window. Axios's NSA report could not be independently verified; Google hasn't commented. China's micro-drama crackdown and the Google/Mozilla P-256 plan date from 3–4 Dec and are left out.",
+     "zh": "时间窗口内，OpenAI、Anthropic、谷歌、Meta 和 xAI 没有重要的新模型发布（关于“GPT-6.1 Terra”“Opus 5.5”“Muse Spark Open”的报道均为旧闻翻炒）。DeepSeek、Kimi、智谱和 MiniMax 没有可核实的新公告；腾讯 Hy4 数学成果发布于 12 月 4 日。维州教育部、VCAA 及联邦层面没有新的 AI 校园公告。@AnthropicAI、@claudeai、@OpenAI 和 @ChatGPTapp 在此期间没有值得一提的发帖。Axios 关于国安局的报道无法独立核实，谷歌未予置评。中国整治 AI 微短剧、谷歌和 Mozilla 淘汰 P-256 证书的消息发布于 12 月 3–4 日，本期未收录。"
+    }
+   ],
+   "sources": [],
+   "t": {
+    "en": 392.94,
+    "zh": 413.51
+   }
+  }
+ ],
+ "audio": {
+  "en": {
+   "src": "audio/radio-en.mp3",
+   "dur": 421.59
+  },
+  "zh": {
+   "src": "audio/radio-zh.mp3",
+   "dur": 441.025
+  }
+ }
+}

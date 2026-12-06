@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-07",
+   "href": "2026-12-07/briefing.html",
+   "summary": {
+    "en": "Report: AI labs told the NSA they could plausibly break encryption, and were asked to pause. A new twist after last week's warnings. Also: Apple weighs an App Store for AI agents, Antigravity hits 5 million weekly users, Qwen's Search-ASR, Tencent's Hy4 maths results, a copyright gap for Australian schools, Pangram's honest admission and free AI for Korean university students.",
+    "zh": "报道：AI 实验室曾告诉美国国安局可能破解加密，并被要求暂停。 上周加密警告之后的新进展。另外：苹果考虑建 AI 智能体应用商店、Antigravity 周活破 500 万、千问 Search-ASR、腾讯 Hy4 数学成果、澳洲学校的版权漏洞、Pangram 的坦白，以及韩国大学生免费用付费 AI。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-06",
    "href": "2026-12-06/briefing.html",
    "audio": true,
