@@ -1,0 +1,675 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Tuesday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周二版"
+    },
+    "dateline": {
+      "en": "Tuesday 8 December 2026",
+      "zh": "2026年12月8日 星期二"
+    },
+    "lede": {
+      "en": "<b>OpenAI, Microsoft, Nvidia and Notion pledge \"interoperable context\", so what you teach one AI agent can move to another.</b> Anthropic and Google haven't signed. Also: Meta's Muse reaches the EU, GitHub's Copilot Fusion tops a coding-agent index, China's big tech races to build personal assistants, Moore Threads lights up 20,000 GPUs, Ant open-sources a deepfake detector, and Canberra, Japan and the Netherlands set their course on AI in schools.",
+      "zh": "<b>OpenAI、微软、英伟达和 Notion 联手推动“可互通的上下文”，让你教给一个 AI 智能体的东西能带到另一个。</b>Anthropic 和谷歌没有加入。另外：Meta 的 Muse 登陆欧盟、GitHub Copilot Fusion 登顶编程智能体榜、国内大厂扎堆做个人助手、摩尔线程两万卡集群点亮、蚂蚁开源深度伪造检测模型，以及堪培拉、日本和荷兰各自为校园 AI 定方向。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Tuesday 8 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 8 日星期二 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Gemini voice (Puck), made for this page, with a radio mix.",
+        "zh": "语音播报：Gemini 语音（Puck），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "context",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · Agents · Standards",
+        "zh": "头条 · 智能体 · 标准"
+      },
+      "title": {
+        "en": "OpenAI, Microsoft, Nvidia and Notion pledge \"interoperable context\" so what you teach one agent works in others; Anthropic and Google haven't signed",
+        "zh": "OpenAI、微软、英伟达和 Notion 联手推动“可互通的上下文”，让你教给一个智能体的东西换个智能体也能用；Anthropic 和谷歌未加入"
+      },
+      "paras": [
+        {
+          "en": "On Monday (7 Dec, US time) <b>OpenAI, Microsoft, Nvidia and Notion</b> published a joint letter launching an <b>Interoperable Context</b> working group. Their argument: the context that makes an agent useful, such as a shared knowledge base, instructions, skills, plugins and documents, should belong to the customer and move between agents, so people and businesses can switch tools without starting again. They commit to <b>adopt and extend</b> existing standards (MCP, AGENTS.md, Agent Skills, Agent Plugins) and to build new ones together where none exist.",
+          "zh": "美国时间 12 月 7 日周一，<b>OpenAI、微软、英伟达和 Notion</b> 发表联合公开信，成立“<b>可互通上下文</b>”（Interoperable Context）工作组。他们的观点是：让智能体真正好用的上下文，比如共享知识库、指令、技能、插件和文档，应该属于用户，并且能在不同智能体之间流转，这样个人和企业换工具时就不用从头再来。他们承诺<b>采用并扩展</b>现有标准（MCP、AGENTS.md、Agent Skills、Agent Plugins），没有标准的地方就一起制定。"
+        },
+        {
+          "en": "The limits matter: the letter says <b>conversation histories, memories and personalisation</b> may reasonably stay private to each platform, and it names no new specification, timeline or governing body; companies join by email. <b>Anthropic</b>, which created MCP and Agent Skills, and <b>Google</b> are not among the four collaborators.",
+          "zh": "局限也值得注意：公开信说，<b>聊天记录、记忆和个性化设置</b>可以合理地只留在各自平台；信中没有提出新的技术规范、时间表或管理机构，企业发邮件即可加入。发明了 MCP 和 Agent Skills 的 <b>Anthropic</b>，以及<b>谷歌</b>，都不在这四家发起方之列。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Interoperable Context letter",
+            "zh": "Interoperable Context 公开信"
+          },
+          "href": "https://interoperable-context.org/letter"
+        },
+        {
+          "label": "The Verge",
+          "href": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        },
+        {
+          "label": "CNA / Reuters",
+          "href": "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-6618316"
+        }
+      ],
+      "t": {
+        "en": 51.36,
+        "zh": 48.55
+      }
+    },
+    {
+      "id": "muse",
+      "group": "companies",
+      "kicker": {
+        "en": "Meta · Agents · Europe",
+        "zh": "Meta · 智能体 · 欧洲"
+      },
+      "title": {
+        "en": "Meta's personal agent Muse launches in the EU",
+        "zh": "Meta 个人智能体 Muse 登陆欧盟"
+      },
+      "paras": [
+        {
+          "en": "<b>Muse</b>, Meta's personal AI agent powered by its Muse Spark model, is now available in the <b>EU</b> for people 18 and over, close to three months after its US launch. It can book travel, sort email, fill in forms and chase refunds, in the Muse app or in <b>WhatsApp</b>. Meta says Muse asks before important actions such as sending an email or buying something, can't see passwords or card details, and doesn't share conversations with its ad systems; it's free for most uses, with paid plans for more.",
+          "zh": "Meta 的个人 AI 智能体 <b>Muse</b>（基于 Muse Spark 模型）已在<b>欧盟</b>上线，面向 18 岁以上用户，距美国首发约三个月。它能订行程、整理邮件、填表、追讨退款，可以在 Muse 应用或 <b>WhatsApp</b> 里使用。Meta 表示，Muse 在发邮件、购物等重要操作前会先征求同意，看不到密码和银行卡信息，对话也不会共享给广告系统；大部分功能免费，重度使用可付费订阅。"
+        },
+        {
+          "en": "Politico reports the European Commission was told in advance and is still discussing how the launch affects Meta's compliance with the EU's digital competition rules; Ireland's data protection regulator has also held talks with Meta.",
+          "zh": "据 Politico 报道，Meta 事先通知了欧盟委员会，双方仍在讨论此次上线对 Meta 遵守欧盟数字竞争规则的影响；爱尔兰数据保护机构也曾与 Meta 沟通。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Meta",
+          "href": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+        },
+        {
+          "label": "Politico Europe",
+          "href": "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu/"
+        }
+      ],
+      "t": {
+        "en": 96.81,
+        "zh": 90.0
+      }
+    },
+    {
+      "id": "copilot",
+      "group": "companies",
+      "kicker": {
+        "en": "Microsoft · GitHub · Open models",
+        "zh": "微软 · GitHub · 开源模型"
+      },
+      "title": {
+        "en": "GitHub's Copilot Fusion picks the model for every step and tops a coding-agent index; Cohere opens Transcribe 2",
+        "zh": "GitHub Copilot Fusion 每一步自动选模型，登顶编程智能体榜；Cohere 开源 Transcribe 2"
+      },
+      "paras": [
+        {
+          "en": "<b>GitHub Copilot Fusion</b> is now generally available on all Copilot plans. Instead of one model, it chooses the models, workflow and reasoning effort for <b>each turn</b> of a coding task: a cheap model for routine steps, with stronger models judging or repairing hard ones. GitHub says Fusion Max ranks first of 17 agents on the independent <b>Artificial Analysis Coding Agent Index</b> (as of 4 Dec), at about a third of the cost per task of Claude Code with Claude Opus 5.5. Satya Nadella promoted the result.",
+          "zh": "<b>GitHub Copilot Fusion</b> 现已向所有 Copilot 套餐全面开放。它不再固定用一个模型，而是在编程任务的<b>每一轮</b>自动决定用哪些模型、怎样配合、思考多深：常规步骤交给便宜模型，难点再由更强的模型评判或修补。GitHub 称，在独立机构 <b>Artificial Analysis 编程智能体指数</b>（截至 12 月 4 日）上，Fusion Max 在 17 个智能体中排名第一，单任务成本约为 Claude Code 搭配 Claude Opus 5.5 的三分之一。纳德拉也转发宣传了这一结果。"
+        },
+        {
+          "en": "Canada's <b>Cohere</b> released <b>Transcribe 2</b> (2B parameters) and <b>Transcribe 2 Nano</b> (450M, small enough for consumer devices), open-weight speech recognition models for 14 languages with word-level timestamps, automatic language detection and verbatim or cleaned-up transcripts, under the Apache 2.0 licence.",
+          "zh": "加拿大公司 <b>Cohere</b> 发布了开源权重语音识别模型 <b>Transcribe 2</b>（20 亿参数）和 <b>Transcribe 2 Nano</b>（4.5 亿参数，可在普通消费设备上运行），支持 14 种语言、逐词时间戳、自动识别语种，可输出逐字稿或整理稿，采用 Apache 2.0 许可证。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "GitHub Blog",
+          "href": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+        },
+        {
+          "label": "TechCrunch · Cohere",
+          "href": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        },
+        {
+          "label": {
+            "en": "Cohere changelog",
+            "zh": "Cohere 更新日志"
+          },
+          "href": "https://docs.cohere.com/changelog/transcribe-2"
+        }
+      ],
+      "t": {
+        "en": 134.75,
+        "zh": 125.18
+      }
+    },
+    {
+      "id": "assistants",
+      "group": "china",
+      "kicker": {
+        "en": "Alibaba · Tencent · Ant · ByteDance",
+        "zh": "阿里 · 腾讯 · 蚂蚁 · 字节"
+      },
+      "title": {
+        "en": "China's big tech firms race to build personal assistants that do the job for you",
+        "zh": "国内大厂扎堆推出“小字辈”个人 AI 助手，主打替你办事"
+      },
+      "paras": [
+        {
+          "en": "<b>Beijing Daily</b> (7 Dec) reports that Alibaba, Tencent, Ant Group and ByteDance have all launched consumer AI assistants that act on your behalf rather than just answer questions: <b>Qwen Go</b> inside the Qwen app, <b>Xiaowei</b> inside WeChat, Ant's <b>Lingguang 2.0</b>, Tencent's <b>Xiaoyuan</b> and ByteDance's <b>Xiaodou</b>. Xiaodou, in invite-only testing since 24 Nov, can send reminders, phone a restaurant to ask about a table, and turn a goal like \"lose 8 kg in 3 months\" into daily tasks; its invite codes were resold for hundreds of yuan. Analysts quoted say the real hurdles are privacy permissions, getting rival companies' apps to work together, and cost: heavy users can burn far more compute than a monthly fee covers.",
+          "zh": "<b>北京日报</b>（12 月 7 日）报道，阿里巴巴、腾讯、蚂蚁和字节跳动都已推出面向个人的 AI 助手，重心从“问一句答一句”转向主动代办：千问 App 里的<b>千问 Go</b>、微信里的<b>小微</b>、蚂蚁<b>灵光 2.0</b>、腾讯<b>小元</b>，以及字节的<b>小豆</b>。小豆自 11 月 24 日起邀请制公测，能主动提醒、代打电话问餐厅有没有位子，还能把“3 个月减 8 公斤”拆成每日任务，邀请码一度被炒到数百元。文中分析人士认为，真正的门槛是隐私授权、跨公司应用互通和成本：重度用户消耗的算力远超月费。"
+        },
+        {
+          "en": "Separately, Doubao said (7 Dec) the official <b>Jianying</b> (CapCut) plugin in <b>Doubao Work</b> passed <b>10 million</b> uses in its first week, letting people edit video with a single sentence.",
+          "zh": "另外，豆包官方 12 月 7 日公布，<b>豆包工作</b>中独家上线的<b>剪映</b>官方插件一周使用次数超过 <b>1000 万</b>，一句话就能调用剪映剪视频。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Beijing Daily",
+            "zh": "北京日报"
+          },
+          "href": "https://news.bjd.com.cn/2026/12/07/12058389.shtml"
+        },
+        {
+          "label": {
+            "en": "Sina Finance · Doubao",
+            "zh": "新浪财经 · 豆包"
+          },
+          "href": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchuwp3436607.d.html"
+        }
+      ],
+      "t": {
+        "en": 175.64,
+        "zh": 167.12
+      }
+    },
+    {
+      "id": "moore",
+      "group": "china",
+      "kicker": {
+        "en": "Chips · Compute",
+        "zh": "芯片 · 算力"
+      },
+      "title": {
+        "en": "Moore Threads switches on a 20,000-GPU training cluster, its biggest order yet",
+        "zh": "摩尔线程两万卡集群全部点亮，创单一集群最大交付"
+      },
+      "paras": [
+        {
+          "en": "Beijing chipmaker <b>Moore Threads</b> says all <b>20,000 MTT S5000</b> GPUs for a single AI computing cluster have been delivered, racked and powered on, mainly for training large models. It's the company's largest single-cluster delivery; the customer and order value weren't disclosed, and it warned future orders are uncertain. Its shares rose as much as <b>9.3%</b> on Monday, despite a lock-up expiry freeing nearly 40% of its equity.",
+          "zh": "北京芯片公司<b>摩尔线程</b>公告称，用于单个 AI 算力集群的 <b>2 万张 MTT S5000</b> GPU 已全部交付、上架并点亮，主要用于大模型训练，也支持推理。这是公司迄今最大的单一集群交付；客户与金额未披露，公司提示后续订单存在不确定性。周一其股价一度上涨 <b>9.3%</b>，即便当天有近四成股份解禁。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SCMP",
+          "href": "https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry"
+        },
+        {
+          "label": "Bloomberg via The Edge",
+          "href": "https://www.theedgesingapore.com/news/tech/chinas-moore-threads-delivers-20000-gpus-ai-cluster"
+        }
+      ],
+      "t": {
+        "en": 218.89,
+        "zh": 212.43
+      }
+    },
+    {
+      "id": "defaker",
+      "group": "china",
+      "kicker": {
+        "en": "Ant Group · Deepfakes",
+        "zh": "蚂蚁 · 深度伪造"
+      },
+      "title": {
+        "en": "Ant open-sources DefakerOne2, one model to spot fake images and videos",
+        "zh": "蚂蚁开源视觉防伪大模型 DefakerOne2，一个模型识别真假图像和视频"
+      },
+      "paras": [
+        {
+          "en": "Ant Group's AI security team and the China Society of Image and Graphics have open-sourced <b>DefakerOne2</b>, a 2B-parameter model trained on about 50 million samples that judges whether an image or video is real or fake. It covers <b>digital</b> fakes (AI-generated or edited media) and <b>physical</b> attacks (re-filmed screens, masks), and can point to the tampered area. On RRVBench, a new set of fake \"rumour\" videos made by the latest generators, the team reports about <b>95%</b> detection and says it beats other methods. These are the developers' own results.",
+          "zh": "蚂蚁 AI 安全实验室联合中国图象图形学学会开源了 <b>DefakerOne2</b>：一个 20 亿参数、用约 5000 万条样本训练的模型，用来判断图片或视频是真是假。它同时覆盖<b>数字</b>伪造（AI 生成或篡改）和<b>物理</b>攻击（翻拍屏幕、戴面具），还能标出被篡改的位置。在用最新生成器制作的谣言类假视频测试集 RRVBench 上，团队报告的识别率约为 <b>95%</b>，并称超过其他方法。以上为开发方自测结果。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "DefakerOne2 project page",
+            "zh": "DefakerOne2 项目页"
+          },
+          "href": "https://venus-guangjian.github.io/Venus-DeFakerOne2/"
+        },
+        {
+          "label": "Hugging Face",
+          "href": "https://huggingface.co/qcf568/DefakerOne2"
+        },
+        {
+          "label": {
+            "en": "AIChaAI report",
+            "zh": "爱查AI 报道"
+          },
+          "href": "https://www.aichaai.com/ai-hotspots/102522"
+        }
+      ],
+      "t": {
+        "en": 241.9,
+        "zh": 233.45
+      }
+    },
+    {
+      "id": "act",
+      "group": "education",
+      "kicker": {
+        "en": "Australia · ACT · Screens & AI",
+        "zh": "澳洲 · 首都领地 · 屏幕与 AI"
+      },
+      "title": {
+        "en": "Canberra's Assembly backs screen limits and a generative-AI ban in primary schools",
+        "zh": "堪培拉议会支持限制屏幕，并在小学禁用生成式 AI"
+      },
+      "paras": [
+        {
+          "en": "The <b>ACT Legislative Assembly</b> unanimously passed a motion from independent <b>Thomas Emerson</b> asking the government to develop policies limiting screen time for young children in preschools and schools, end Bring Your Own Device in primary schools, and introduce evidence-based restrictions on <b>generative AI</b> in classrooms, <b>including a ban in primary schools</b>. Education Minister <b>Rachel Stephen-Smith</b> said it builds on November's national agreement on a schools digital detox, including clear guidance on generative AI in ACT public secondary assessments. The government reports back in <b>June 2027</b>.",
+          "zh": "<b>澳大利亚首都领地议会</b>一致通过独立议员<b>托马斯·埃默森</b>的动议，要求政府制定政策：限制幼儿在幼儿园和学校的屏幕时间，取消小学“自带设备”（BYOD）政策，并对课堂上的<b>生成式 AI</b> 实行基于证据的限制，<b>包括在小学禁用</b>。教育部长<b>蕾切尔·斯蒂芬-史密斯</b>表示，这是在 11 月全国学校“数字排毒”共识基础上的推进，包括为首都领地公立中学考核制定生成式 AI 使用指引。政府须在 <b>2027 年 6 月</b>向议会汇报。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Region Canberra",
+          "href": "https://region.com.au/government-agrees-to-develop-new-policies-to-limit-kids-screen-time-in-schools/1020574/"
+        },
+        {
+          "label": {
+            "en": "Digital detox (Australian Government)",
+            "zh": "数字排毒（澳洲联邦政府）"
+          },
+          "href": "https://www.education.gov.au/schooling/announcements/digital-detox-rebalancing-technology-use-australian-schools"
+        }
+      ],
+      "t": {
+        "en": 271.88,
+        "zh": 264.57
+      }
+    },
+    {
+      "id": "japan",
+      "group": "education",
+      "kicker": {
+        "en": "Japan · Curriculum",
+        "zh": "日本 · 课程"
+      },
+      "title": {
+        "en": "Japan drafts a curriculum overhaul for the generative-AI era",
+        "zh": "日本草拟课程改革，应对生成式 AI 时代"
+      },
+      "paras": [
+        {
+          "en": "A draft from a subgroup of Japan's <b>Central Council for Education</b> (7 Dec) sets out changes under the next curriculum guidelines: more on judging whether information is accurate, the basics of <b>probability and statistics</b> in compulsory high-school maths, how science connects to society to counter misinformation, mock elections and lessons on the media, and a <b>much larger informatics</b> component, with hours taken evenly from other subjects.",
+          "zh": "日本<b>中央教育审议会</b>下属小组 12 月 7 日公布草案，提出下一版课程纲要的改革方向：加强判断信息真伪的能力，在高中必修数学中加入<b>概率与统计</b>基础，讲授科学与社会的联系以应对社交媒体上的错误信息，开展模拟选举和媒体角色课程，并<b>大幅扩充信息课</b>，所需课时从其他科目中统一削减。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Japan Times",
+          "href": "https://www.japantimes.co.jp/news/2026/12/07/japan/japan-school-curricula-revamp/"
+        }
+      ],
+      "t": {
+        "en": 302.12,
+        "zh": 292.3
+      }
+    },
+    {
+      "id": "netherlands",
+      "group": "education",
+      "kicker": {
+        "en": "Netherlands · Policy",
+        "zh": "荷兰 · 政策"
+      },
+      "title": {
+        "en": "The Netherlands picks national AI agreements for schools over a ban",
+        "zh": "荷兰选择为学校制定全国 AI 约定，而不是禁用"
+      },
+      "paras": [
+        {
+          "en": "Education State Secretary <b>Judith Tielen</b> said (7 Dec) there will be <b>no ban</b> on AI in schools, despite a parliamentary majority voting in October for a ban in primary schools. National agreements on responsible use will be set next year, with school sector bodies, which have already agreed that AI must never take over students' <b>\"thinking and learning\"</b>. The plan also covers age-appropriate AI learning, teacher training and schools' digital resilience by 2030.",
+          "zh": "荷兰教育国务秘书<b>朱迪丝·蒂伦</b> 12 月 7 日表示，学校<b>不会禁止</b> AI，尽管议会多数在 10 月投票支持在小学禁用。明年将与教育界各方一起制定全国性的负责任使用约定；各方已达成共识：AI 绝不能取代学生的<b>“思考和学习”</b>。该计划还包括适龄的 AI 学习、教师培训，以及到 2030 年提升学校的数字韧性。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NL Times",
+          "href": "https://nltimes.nl/2026/12/07/netherlands-plans-national-ai-guidelines-classrooms-instead-ban"
+        }
+      ],
+      "t": {
+        "en": 320.87,
+        "zh": 309.12
+      }
+    },
+    {
+      "id": "schools",
+      "group": "education",
+      "kicker": {
+        "en": "Schools",
+        "zh": "学校"
+      },
+      "title": {
+        "en": "For schools",
+        "zh": "给学校的建议"
+      },
+      "paras": [],
+      "sources": [
+        {
+          "label": {
+            "en": "Interoperable Context letter",
+            "zh": "Interoperable Context 公开信"
+          },
+          "href": "https://interoperable-context.org/letter"
+        },
+        {
+          "label": "Region Canberra",
+          "href": "https://region.com.au/government-agrees-to-develop-new-policies-to-limit-kids-screen-time-in-schools/1020574/"
+        },
+        {
+          "label": "NL Times",
+          "href": "https://nltimes.nl/2026/12/07/netherlands-plans-national-ai-guidelines-classrooms-instead-ban"
+        }
+      ],
+      "bullets": [
+        {
+          "en": "<b>Ask about portability.</b> Before committing to an AI tool, ask whether your prompts, rubrics, skills and resources can be exported and reused in another tool. The interoperable-context pledge doesn't cover chat history or memories.",
+          "zh": "<b>问清能不能带走。</b>选定 AI 工具前，先问清楚提示词、评分标准、技能和教学资源能否导出、在其他工具里复用。“可互通上下文”承诺并不包括聊天记录和记忆。"
+        },
+        {
+          "en": "<b>Watch for state guidance.</b> After the national digital detox, the ACT is moving on primary-school AI and assessment; expect other jurisdictions, including Victoria, to set their own timing and scope.",
+          "zh": "<b>留意各州指引。</b>全国“数字排毒”共识之后，首都领地已在小学 AI 和考核上行动；包括维州在内的其他州也会自行决定时间和范围。"
+        },
+        {
+          "en": "<b>Borrow a principle.</b> The Dutch line, AI must never take over students' thinking and learning, is a clear first sentence for a school AI policy.",
+          "zh": "<b>借一句原则。</b>荷兰那句“AI 绝不能取代学生的思考和学习”，很适合作为学校 AI 政策的第一句。"
+        },
+        {
+          "en": "<b>Detectors aren't verdicts.</b> Deepfake detectors like DefakerOne2 help with media literacy lessons, but like any detector they make mistakes; teach students to check sources too.",
+          "zh": "<b>检测不是定论。</b>DefakerOne2 这类深度伪造检测工具可用于媒体素养教学，但和所有检测工具一样会出错，也要教学生核查信息来源。"
+        }
+      ],
+      "t": {
+        "en": 340.48,
+        "zh": 327.98
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "Claude · ChatGPT / OpenAI · Notion · Grok",
+        "zh": "Claude · ChatGPT / OpenAI · Notion · Grok"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "items": [
+        {
+          "head": {
+            "en": "Claude",
+            "zh": "Claude"
+          },
+          "paras": [
+            {
+              "en": "Advent of Claude 2026 (Anthropic's Ado Kukic), Day 6: <b>interactive visuals</b>. \"Instead of a fourth paragraph, Claude can draw you something\": diagrams, charts and small visuals with working sliders and buttons, right in the reply. 7 Dec, 8:21 am Melbourne time. Also Day 6 on the Claude Platform: <b>computer use</b> is now one line in the tools array, with no beta header.",
+              "zh": "Advent of Claude 2026（Anthropic 的 Ado Kukic）第 6 天：<b>互动可视化</b>。“与其再写第四段，不如让 Claude 给你画出来”：图表、示意图和带可用滑块、按钮的小互动图，直接出现在回复里。墨尔本时间 12 月 7 日上午 8:21 发布。同日 Claude 平台篇：<b>电脑操作（computer use）</b>现在只需在工具列表里加一行，不再需要 beta 标头。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "Day 6: interactive visuals",
+                "zh": "第 6 天：互动可视化"
+              },
+              "href": "https://x.com/adocomplete/status/2129687809091121614"
+            },
+            {
+              "label": {
+                "en": "Day 6: computer use",
+                "zh": "第 6 天：电脑操作"
+              },
+              "href": "https://x.com/adocomplete/status/2129702102318629257"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "Day 7: <b>Advisor</b> in Claude Code. \"Pair a fast model with a stronger one that steps in only when it matters.\" Claude asks the advisor before choosing an approach, when the same error keeps coming back, or before saying \"done\"; switching it on or off doesn't break the prompt cache. 8 Dec, 4:35 am Melbourne time.",
+              "zh": "第 7 天：Claude Code 的<b>顾问（Advisor）</b>。“把快速模型和更强的模型配对，后者只在关键时刻出手。”Claude 会在选定方案前、同一个错误反复出现时、或宣布“完成”前请教顾问；中途开关它也不会让提示缓存失效。墨尔本时间 12 月 8 日凌晨 4:35 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "Day 7: Advisor",
+                "zh": "第 7 天：顾问"
+              },
+              "href": "https://x.com/adocomplete/status/2129993308147777780"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "Dario Amodei posted a long reply (about 5.9k likes) to Charlie Bullock's criticism of Anthropic's lobbying, saying Anthropic will support the five elements from his \"pacing\" essay, including mandatory testing and auditing and a waiting period to slow recursive self-improvement, and walking through its policy history. 7 Dec, 4:42 pm Melbourne time.",
+              "zh": "Dario Amodei 发长文（约 5,900 点赞）回应 Charlie Bullock 对 Anthropic 游说活动的批评，表示 Anthropic 会支持他“放慢前沿”文章中的五项要素，包括强制测试与审计、为放慢 AI 递归自我改进设置等待期等，并回顾了公司的政策历史。墨尔本时间 12 月 7 日下午 4:42 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@DarioAmodei",
+              "href": "https://x.com/DarioAmodei/status/2129813875638100084"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "ChatGPT / OpenAI",
+            "zh": "ChatGPT / OpenAI"
+          },
+          "paras": [
+            {
+              "en": "Greg Brockman quoted researcher <b>Jack Morris</b>: \"I asked GPT 6.2 Astra to write raw embeddings from scratch. It hand-wrote vectors that outperformed prior state-of-the-art embedding models (including my own!)\" (about 3.1k likes; Brockman's \"Astra for embeddings\" about 1.8k). 7 Dec, 8:58 am and 9:57 am Melbourne time. A single researcher's experiment, not a product launch.",
+              "zh": "Greg Brockman 引用研究员 <b>Jack Morris</b> 的帖子：“我让 GPT 6.2 Astra 从零手写嵌入向量，它写出的向量超过了以前最先进的嵌入模型（包括我自己的！）”（约 3,100 点赞；Brockman 的“用 Astra 做嵌入”约 1,800 点赞）。墨尔本时间 12 月 7 日上午 8:58 和 9:57 发布。这是个人研究实验，不是产品发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@jxmnop",
+              "href": "https://x.com/jxmnop/status/2129696948122943677"
+            },
+            {
+              "label": "@gdb",
+              "href": "https://x.com/gdb/status/2129711927203098814"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "Notion",
+            "zh": "Notion"
+          },
+          "paras": [
+            {
+              "en": "@NotionHQ: \"Every era had its own way to keep context: ledgers, filing cabinets, documents, databases. Agents are the next era.\" Co-founder <b>Ivan Zhao</b>: \"Customers' context belongs to customers, and it should work across every model and every agent.\" 8 Dec, 5:11 am and 4:33 am Melbourne time.",
+              "zh": "@NotionHQ：“每个时代都有保存上下文的方式：账本、档案柜、文档、数据库。智能体是下一个时代。”联合创始人 <b>Ivan Zhao</b>：“客户的上下文属于客户，它应该能在每个模型、每个智能体之间通用。”墨尔本时间 12 月 8 日凌晨 5:11 和 4:33 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@NotionHQ",
+              "href": "https://x.com/NotionHQ/status/2130002384978141426"
+            },
+            {
+              "label": "@ivanhzhao",
+              "href": "https://x.com/ivanhzhao/status/2129992661776175355"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "Tip shared by @NotionHQ: creator Kashvi connected ChatGPT to Notion for her annual reflection and was \"interviewed about my own life\" for a few hours, then turned it into a free template. 8 Dec, 12:26 am Melbourne time.",
+              "zh": "@NotionHQ 转发的小技巧：创作者 Kashvi 把 ChatGPT 连到 Notion 做年度复盘，让 AI “就我自己的生活采访我”好几个小时，之后做成了免费模板。墨尔本时间 12 月 8 日凌晨 0:26 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@kashvi",
+              "href": "https://x.com/kashvi/status/2129930606167699885"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "Grok",
+            "zh": "Grok"
+          },
+          "paras": [
+            {
+              "en": "xAI's <b>Agrim Singh</b>: \"we quietly launched <b>Grok University</b> in beta\": free, self-paced courses on Grok Bot, Grok Build and directing agents, with shareable badges (about 2.8k likes). 7 Dec, 5:35 pm Melbourne time.",
+              "zh": "xAI 的 <b>Agrim Singh</b>：“我们悄悄上线了 <b>Grok University</b> 测试版”：免费、自定进度的 Grok Bot、Grok Build 和“指挥智能体”课程，完成后可获分享徽章（约 2,800 点赞）。墨尔本时间 12 月 7 日下午 5:35 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@agrimsingh",
+              "href": "https://x.com/agrimsingh/status/2129827127319052424"
+            },
+            {
+              "label": "TeslaNorth",
+              "href": "https://teslanorth.com/2026/12/07/grok-university-opens-with-free-courses-on-ai-agents/"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "Elon Musk: \"Grok Bot can preheat your oven for you while you're on your way home\", quoting a parent who texts the bot to preheat the oven every night (about 6.4k likes). 7 Dec, 8:36 am Melbourne time.",
+              "zh": "马斯克：“你在回家路上，Grok Bot 就能帮你预热烤箱”，引用的是一位家长每天发短信让机器人预热烤箱的例子（约 6,400 点赞）。墨尔本时间 12 月 7 日上午 8:36 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2129691375545303187"
+            }
+          ]
+        }
+      ],
+      "sources": [],
+      "t": {
+        "en": 362.74,
+        "zh": 349.51
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Interoperability",
+        "zh": "互操作性"
+      },
+      "paras": [
+        {
+          "en": "<b>What it is:</b> interoperability means different systems can work together and share information, without you redoing everything by hand.",
+          "zh": "<b>是什么：</b>互操作性，就是不同的系统能一起工作、互相交换信息，不用你手动再做一遍。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> USB-C. One cable now charges phones, laptops and headphones from different brands, where every brand used to have its own plug.",
+          "zh": "<b>打个比方：</b>就像 USB-C。以前每个品牌都有自己的插头，现在一根线就能给不同品牌的手机、电脑和耳机充电。"
+        },
+        {
+          "en": "<b>Tiny example:</b> a teacher writes instructions for an AI helper: \"mark these essays with this rubric and keep the feedback encouraging\". With interoperability, the same instruction file works in a different AI tool instead of being typed in again.",
+          "zh": "<b>小例子：</b>一位老师给 AI 助手写了一套指令：“用这个评分标准批改作文，评语多鼓励”。有了互操作性，这份指令换到另一个 AI 工具里照样能用，不用重新输入。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> it gives you choice. If you or your school switch AI tools, your prompts, resources and settings come with you instead of being locked in.",
+          "zh": "<b>跟你有什么关系：</b>它让你有选择。你或学校换 AI 工具时，提示词、资料和设置都能带走，不会被一家公司“锁住”。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IBM: What is interoperability?",
+            "zh": "IBM：什么是互操作性？"
+          },
+          "href": "https://www.ibm.com/think/topics/interoperability"
+        }
+      ],
+      "t": {
+        "en": 416.9,
+        "zh": 404.07
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "缺口"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到的内容"
+      },
+      "paras": [
+        {
+          "en": "No major new model releases from OpenAI, Anthropic, Google, Meta or xAI in the window (Gemini 4 Neon in AI Mode and GPT-6.1 Terra coverage repeats earlier launches). No new announcements from DeepSeek, Qwen, Kimi, Zhipu or MiniMax; Qwen4-35B-A3B and MiniMax M4 date from 4 Dec. No new Victorian Department of Education, VCAA or federal AI-in-schools announcement; the ACT item is an Assembly motion, not yet policy. @OpenAI, @ChatGPTapp, @AnthropicAI, @claudeai, @grok and @xai posted nothing notable beyond replies. OpenAI's AI-written four-sphere claim is still not independently verified. Moore Threads' filing came on 6 Dec; we include it for Monday's market reaction. DefakerOne2 and Copilot Fusion rankings are the developers' own or vendor-reported figures.",
+          "zh": "时间窗口内，OpenAI、Anthropic、谷歌、Meta 和 xAI 没有重要的新模型发布（Gemini 4 Neon 进入 AI 模式、GPT-6.1 Terra 等报道均为旧闻）。DeepSeek、通义千问、Kimi、智谱和 MiniMax 没有新公告；Qwen4-35B-A3B 和 MiniMax M4 发布于 12 月 4 日。维州教育部、VCAA 及联邦层面没有新的 AI 校园公告；首都领地的消息是议会动议，尚未成为正式政策。@OpenAI、@ChatGPTapp、@AnthropicAI、@claudeai、@grok 和 @xai 除回复外没有值得一提的发帖。OpenAI 用 AI 写出的“奇异四维球面”论文仍未获独立验证。摩尔线程的公告发布于 12 月 6 日，本期因周一股价反应收录。DefakerOne2 和 Copilot Fusion 的排名均为开发方或厂商自报数据。"
+        }
+      ],
+      "sources": [],
+      "t": {
+        "en": 451.47,
+        "zh": 440.85
+      }
+    }
+  ],
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 480.209
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 470.073
+    }
+  }
+}

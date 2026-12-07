@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-08",
+   "href": "2026-12-08/briefing.html",
+   "summary": {
+    "en": "OpenAI, Microsoft, Nvidia and Notion pledge \"interoperable context\", so what you teach one AI agent can move to another. Anthropic and Google haven't signed. Also: Meta's Muse reaches the EU, GitHub's Copilot Fusion tops a coding-agent index, China's big tech races to build personal assistants, Moore Threads lights up 20,000 GPUs, Ant open-sources a deepfake detector, and Canberra, Japan and the Netherlands set their course on AI in schools.",
+    "zh": "OpenAI、微软、英伟达和 Notion 联手推动“可互通的上下文”，让你教给一个 AI 智能体的东西能带到另一个。 Anthropic 和谷歌没有加入。另外：Meta 的 Muse 登陆欧盟、GitHub Copilot Fusion 登顶编程智能体榜、国内大厂扎堆做个人助手、摩尔线程两万卡集群点亮、蚂蚁开源深度伪造检测模型，以及堪培拉、日本和荷兰各自为校园 AI 定方向。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-07",
    "href": "2026-12-07/briefing.html",
    "summary": {
