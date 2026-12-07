@@ -96,6 +96,19 @@ One TTS call per language, whole script, saved next to the page as `audio/briefi
 `sections[i].t.en/.zh` is where that story begins in each file (from Whisper word timestamps or chunk boundaries). Switching language
 while playing continues from the same spot in the same story. Speed and language persist in `localStorage`.
 
+### Joining voice parts (when a script needed more than one TTS call)
+
+Keep each script under about 6.8k EN / 2.6k ZH characters so each language fits ONE TTS call. If it still had to be split,
+join the parts ONLY with `join_voice.py` (16-bit PCM throughout, sample-accurate silence gap, bit-exact check):
+
+```
+python3 template/v3/join_voice.py wav/part1a.wav wav/part1b.wav --out YYYY-MM-DD/audio/briefing-en.mp3 --gap 0.7
+```
+It must print `CHECK: OK`. Never join with an 8-bit / u8 intermediate (e.g. `-c:a pcm_u8`, `sample_fmts=u8`, numpy `uint8`,
+or a byte-wise concat): on 8 Dec 2026 that cut the joined WAV to 8 bits (low byte zero), which put a steady hiss
+(about -42 dB) into every pause of both languages plus a DC offset of about -0.004, and the radio mix carried it on.
+Quick test for any voice file: in its pauses the level should be below about -60 dB, and DC offset about 0.000x.
+
 ## Checks before publishing
 
 Open the page at 390×844: ZH and EN, light and dark, smallest and largest text size. No horizontal scroll (`scrollWidth == clientWidth`),
