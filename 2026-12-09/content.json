@@ -1,0 +1,700 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Wednesday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周三版"
+    },
+    "dateline": {
+      "en": "Wednesday 9 December 2026",
+      "zh": "2026年12月9日 星期三"
+    },
+    "lede": {
+      "en": "<b>Microsoft says AI safety can't wait and asks for binding rules, with Australia invited to help lead; Anthropic bans using Claude to find new ways to break encryption.</b> Also: Google's Nano Banana 3, Canva's Cora agent, Meta's cheaper Muse Ember 1.1, Alibaba's 45-second HappyWan videos, a ByteDance shake-up, MiniMax reining in code-breaking, a Wharton study on teachers using AI, Australia's first national AI skills units, and parents suing Google over Gemini in schools.",
+      "zh": "<b>微软称 AI 安全刻不容缓，呼吁出台有约束力的规则，并邀请澳大利亚带头；Anthropic 禁止用 Claude 研究破解加密的新方法。</b>另外：谷歌 Nano Banana 3、Canva 智能体 Cora、Meta 更便宜的 Muse Ember 1.1、阿里 45 秒视频模型 HappyWan、字节跳动架构调整、MiniMax 收紧密码破解能力，以及沃顿关于老师用 AI 备课的研究、澳大利亚首批国家认证 AI 技能单元、美国家长就 Gemini 进校园起诉谷歌。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Wednesday 9 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 9 日星期三 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Gemini voice (Puck), made for this page, with a radio mix.",
+        "zh": "语音播报：Gemini 语音（Puck），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "safety",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · Policy · Safety",
+        "zh": "头条 · 政策 · 安全"
+      },
+      "title": {
+        "en": "Microsoft asks for binding AI safety laws and wants Australia to help lead; Anthropic bans using Claude to find new ways to break encryption",
+        "zh": "微软呼吁出台有约束力的 AI 安全法，并希望澳大利亚带头；Anthropic 禁止用 Claude 研究破解加密的新方法"
+      },
+      "paras": [
+        {
+          "en": "Microsoft President <b>Brad Smith</b> published a white paper, <i>AI Safety Can't Wait</i> (8 Dec, US time), and asked the US Congress to pass comprehensive AI safety legislation in the first half of 2027. His five steps: legal limits on the most dangerous capabilities (for example, private apps designed to break encryption); <b>government evaluations of true-frontier models before release</b>, with power to halt or delay them, but not for smaller or open-weight models; \"know your customer\" rules for cloud providers serving powerful models; better incident response; and stronger international cooperation.",
+          "zh": "微软总裁<b>布拉德·史密斯</b>（美国时间 12 月 8 日）发布白皮书《AI 安全刻不容缓》，呼吁美国国会在 2027 年上半年通过全面的 AI 安全立法。他提出五步：对最危险的能力设定法律界限（比如专门用来破解加密的私人应用）；<b>真正前沿的模型发布前须接受政府评估</b>，政府有权叫停或推迟，但不适用于较小模型和开放权重模型；要求提供强大模型的云服务商“了解你的客户”；完善 AI 事故应对；加强国际合作。"
+        },
+        {
+          "en": "The <i>Australian Financial Review</i> reports Microsoft is also urging the <b>Albanese government</b> to play a leading role in a global push for stronger controls on frontier AI.",
+          "zh": "据《澳大利亚金融评论报》报道，微软还敦促<b>阿尔巴尼斯政府</b>在全球加强前沿 AI 管控的行动中发挥带头作用。"
+        },
+        {
+          "en": "The same day, <b>Anthropic</b> updated its Usage Policy: Claude may no longer be used to develop new or improved methods to break widely used cryptography, or to solve the maths problems its security relies on. The safeguards are live on its newest models and expected to affect fewer than 0.006% of Opus sessions; adding encryption to an app or fixing weak crypto code is still allowed. It follows last week's reports that AI labs paused some cryptography work at the NSA's request.",
+          "zh": "同一天，<b>Anthropic</b> 更新使用政策：不得再用 Claude 开发新的或改进的方法去破解广泛使用的加密技术，也不得用它攻克加密安全所依赖的数学难题。相关防护已在其最新模型上线，预计只影响不到 0.006% 的 Opus 会话；给应用加上加密、修复薄弱的加密代码仍然允许。此前有报道称，多家 AI 实验室应美国国家安全局要求暂停了部分密码学研究。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Microsoft blog",
+            "zh": "微软博客"
+          },
+          "href": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "label": "AFR",
+          "href": "https://www.afr.com/technology/enormous-peril-microsoft-says-frontier-ai-too-risky-for-public-use-20261209-p61kvo"
+        },
+        {
+          "label": {
+            "en": "Anthropic: cryptanalysis policy",
+            "zh": "Anthropic：密码分析政策"
+          },
+          "href": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "label": "Reuters",
+          "href": "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"
+        }
+      ],
+      "t": {
+        "en": 45.05,
+        "zh": 49.67
+      }
+    },
+    {
+      "id": "nanobanana",
+      "group": "companies",
+      "kicker": {
+        "en": "Google · Images",
+        "zh": "谷歌 · 图像"
+      },
+      "title": {
+        "en": "Google's Nano Banana 3 edits one object at a time, splits images into layers and makes transparent backgrounds",
+        "zh": "谷歌 Nano Banana 3：可以只改图里的某一样东西、把图拆成图层、直接生成透明背景"
+      },
+      "paras": [
+        {
+          "en": "<b>Nano Banana 3</b> (8 Dec) is Google's new image model. Tap, doodle or describe an object and edit just that piece; split a flat image into background, object and text layers; generate <b>transparent backgrounds</b>; keep characters consistent across many edits; and, in the API, output editable layered SVG files and images up to 8K. The Gemini app also gets a new gallery and saved custom styles.",
+          "zh": "<b>Nano Banana 3</b>（12 月 8 日）是谷歌的新一代图像模型。点一下、圈一下或用文字描述某个物体，就能只修改它；可以把平面图拆成背景、物体和文字图层；直接生成<b>透明背景</b>；多轮修改后人物保持一致；API 里还能输出可编辑的分层 SVG 文件，图片最高 8K。Gemini 应用同时推出新的灵感库和可保存的自定义风格。"
+        },
+        {
+          "en": "It's rolling out in the Gemini app, Search and Gemini Notebook, and for <b>Google AI Pro for Education</b> and other paid plans inside Docs, Slides and Drive. Images carry an invisible SynthID watermark and C2PA credentials; the Gemini app version is for users 18 and over.",
+          "zh": "它正陆续上线 Gemini 应用、谷歌搜索和 Gemini Notebook；<b>Google AI Pro 教育版</b>等付费方案还能在文档、幻灯片和云端硬盘里使用。生成的图片带隐形 SynthID 水印和 C2PA 内容凭证；Gemini 应用里的版本面向 18 岁以上用户。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Google: Nano Banana 3",
+            "zh": "谷歌：Nano Banana 3"
+          },
+          "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        },
+        {
+          "label": {
+            "en": "Gemini app update",
+            "zh": "Gemini 应用更新"
+          },
+          "href": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        }
+      ],
+      "t": {
+        "en": 91.87,
+        "zh": 95.59
+      }
+    },
+    {
+      "id": "canva",
+      "group": "companies",
+      "kicker": {
+        "en": "Canva · Agents · Australia",
+        "zh": "Canva · 智能体 · 澳大利亚"
+      },
+      "title": {
+        "en": "Canva launches Cora, one AI agent that builds whole projects in the editor",
+        "zh": "Canva 推出 Cora：一个能在编辑器里完成整个项目的 AI 智能体"
+      },
+      "paras": [
+        {
+          "en": "Sydney-based <b>Canva</b> has launched <b>Cora</b> (8 Dec), replacing its many single-task AI helpers with <b>one agent</b> that understands Canva's own design format. Ask for a campaign, a week of social posts or a résumé and it plans the brief, picks the tools and builds fully editable designs, checking in along the way; it can keep working in the background and pull context from Slack, Gmail or Zoom. Three tiers (Standard, Premium, Ultra) trade cost for capability.",
+          "zh": "总部在悉尼的 <b>Canva</b> 于 12 月 8 日推出 <b>Cora</b>，用<b>一个智能体</b>取代过去各管一摊的多个 AI 助手，它能直接理解 Canva 自家的设计格式。让它做一套营销方案、一周的社媒帖子或一份简历，它会先理清需求、挑选工具，再做出完全可编辑的设计，中途还会征求你的意见；它可以在后台继续工作，并从 Slack、Gmail 或 Zoom 调取背景信息。分标准、高级、旗舰三档，按需在成本和能力之间取舍。"
+        },
+        {
+          "en": "Canva says usage tripled after its April AI relaunch, so it rebuilt the technology and cut AI costs by up to 95%; Cora is available on Free and Pro plans worldwide. TechCrunch notes the launch follows layoffs of 22% of staff and a cut to growth forecasts.",
+          "zh": "Canva 说，四月 AI 改版后使用量暴增三倍，于是重建了整套技术，AI 成本最多降低 95%；Cora 已向全球免费版和专业版用户开放。TechCrunch 指出，这次发布前 Canva 刚裁员 22%，并下调了增长预期。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Canva newsroom",
+            "zh": "Canva 新闻室"
+          },
+          "href": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+        },
+        {
+          "label": "TechCrunch",
+          "href": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+        }
+      ],
+      "t": {
+        "en": 119.29,
+        "zh": 125.16
+      }
+    },
+    {
+      "id": "ember",
+      "group": "companies",
+      "kicker": {
+        "en": "Meta · Models",
+        "zh": "Meta · 模型"
+      },
+      "title": {
+        "en": "Meta's small Muse Ember 1.1 halves the cost per task",
+        "zh": "Meta 小模型 Muse Ember 1.1：每项任务成本减半"
+      },
+      "paras": [
+        {
+          "en": "<b>Muse Ember 1.1</b> (8 Dec) is Meta's smallest, most efficient model, built for coding sub-tasks, tool calling and reading long documents, often as a helper to a bigger model. Meta says it scores higher than version 1.0 at about <b>half the cost per task</b>, with 30% lower token prices and no long-prompt premium. Free on Muse Code and the Meta Model API until 15 Dec.",
+          "zh": "<b>Muse Ember 1.1</b>（12 月 8 日）是 Meta 最小、最省的模型，专门做编程子任务、调用工具、读长文档，常给更大的模型打下手。Meta 称它比 1.0 版得分更高，每项任务成本约<b>减半</b>，token 价格下调 30%，长提示不再加价。12 月 15 日前在 Muse Code 和 Meta Model API 免费使用。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Meta research blog",
+            "zh": "Meta 研究博客"
+          },
+          "href": "https://research.meta.ai/blog/muse-ember-1-1"
+        }
+      ],
+      "t": {
+        "en": 147.35,
+        "zh": 153.75
+      }
+    },
+    {
+      "id": "happywan",
+      "group": "china",
+      "kicker": {
+        "en": "Alibaba · Video",
+        "zh": "阿里巴巴 · 视频"
+      },
+      "title": {
+        "en": "Alibaba's HappyWan makes 45-second AI videos in one go, undercutting ByteDance's Seedance",
+        "zh": "阿里 HappyWan 一次生成 45 秒视频，价格低于字节 Seedance"
+      },
+      "paras": [
+        {
+          "en": "<b>HappyWan</b> (8 Dec) generates videos up to <b>45 seconds</b> in a single run and accepts up to 70 references (50 images, 10 videos, 10 audio clips), with dialogue and on-screen text in dozens of languages and dialects, and timestamp-based editing. It's on happywan.cn, the Qwen app and partner platforms. <i>Yicai</i> reports API prices from CNY 0.3 per second, about 68% below ByteDance's Seedance 2.5 at 1080p.",
+          "zh": "<b>HappyWan</b>（12 月 8 日）单次最长生成 <b>45 秒</b>视频，最多接收 70 份参考素材（50 张图片、10 段视频、10 段音频），台词和画面文字支持几十种语言与方言，还能按时间戳精准修改。已上线 happywan.cn、千问 App 及合作平台。据第一财经报道，API 价格每秒 0.3 元起，1080p 价格比字节 Seedance 2.5 低约 68%。"
+        },
+        {
+          "en": "Alibaba Cloud also made several Qwen models available to global customers on 8 Dec, including <b>Qwen3.8-Flash</b> with a one-million-token context window and <b>Qwen-Audio-3.1</b>, which transcribes multi-speaker recordings and labels who said what.",
+          "zh": "阿里云 12 月 8 日还向全球客户开放了多款通义千问模型，包括支持百万 token 上下文的 <b>Qwen3.8-Flash</b>，以及能转写多人录音并标注“谁说了什么”的 <b>Qwen-Audio-3.1</b>。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IT Home (official intro)",
+            "zh": "IT之家（含官方介绍）"
+          },
+          "href": "https://www.ithome.com/1/038/316.htm"
+        },
+        {
+          "label": "Yicai Global",
+          "href": "https://www.yicaiglobal.com/news/alibaba-challenges-bytedances-ai-video-dominance-with-happywans-longer-cheaper-clips"
+        },
+        {
+          "label": {
+            "en": "Qwen Cloud model releases",
+            "zh": "千问云模型更新"
+          },
+          "href": "https://docs.qwencloud.com/changelog/models"
+        }
+      ],
+      "t": {
+        "en": 159.59,
+        "zh": 165.07
+      }
+    },
+    {
+      "id": "bytedance",
+      "group": "china",
+      "kicker": {
+        "en": "ByteDance · Organisation",
+        "zh": "字节跳动 · 组织架构"
+      },
+      "title": {
+        "en": "ByteDance's CEO takes direct charge of its large-model division",
+        "zh": "字节跳动 CEO 梁汝波直接掌管大模型部门"
+      },
+      "paras": [
+        {
+          "en": "ByteDance said on 8 Dec that chief executive <b>Liang Rubo</b> will directly lead its large-model division. <i>Caixin</i> reports the overhaul moves away from a business-unit structure and centralises product strategy, engineering and algorithms across major services, while keeping most product leaders in place, so apps like Doubao, Douyin and Feishu can share AI technology.",
+          "zh": "字节跳动 12 月 8 日宣布，CEO <b>梁汝波</b>将直接负责大模型部门。据财新报道，此次调整告别事业部制，把各主要业务的产品策略、工程和算法集中统筹，大部分产品负责人留任，让豆包、抖音、飞书等应用共享 AI 技术。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Caixin Global",
+          "href": "https://www.caixinglobal.com/2026-12-08/bytedance-ceo-takes-charge-of-ai-model-division-in-overhaul-102513336.html"
+        }
+      ],
+      "t": {
+        "en": 186.45,
+        "zh": 191.99
+      }
+    },
+    {
+      "id": "minimax",
+      "group": "china",
+      "kicker": {
+        "en": "MiniMax · Safety · Chips",
+        "zh": "MiniMax · 安全 · 芯片"
+      },
+      "title": {
+        "en": "MiniMax limits its model's code-breaking skills and delays open weights, but opens a memory-saving tool for Huawei chips",
+        "zh": "MiniMax 限制模型的密码破解能力、推迟开源，同时开源适配华为芯片的省内存组件"
+      },
+      "paras": [
+        {
+          "en": "MiniMax's new head of AI safety, <b>Atum Li</b>, told the <i>South China Morning Post</i> (7 Dec) that the company is restricting the advanced cryptanalysis abilities of its latest model, M4, to qualified researchers and institutions, and has <b>delayed open-sourcing</b> it, amid fears AI could undermine the encryption behind the internet.",
+          "zh": "MiniMax 新任 AI 安全负责人 <b>Atum Li</b> 对《南华早报》表示（12 月 7 日），由于担心 AI 会削弱支撑互联网的加密体系，公司已将最新模型 M4 的高级密码分析能力限定给合格的研究人员和机构使用，并<b>推迟了开源</b>。"
+        },
+        {
+          "en": "On the evening of 7 Dec (China time), MiniMax open-sourced <b>MFlashKV</b>, which lets AI chips read and write part of a model's working memory (the KV cache) on solid-state drives instead of costly high-bandwidth memory. It supports <b>Huawei's Ascend 950DT</b>, and MiniMax says an all-Chinese SSD setup cuts that cost by about 99.4% with the same speed per token.",
+          "zh": "12 月 7 日晚，MiniMax 开源 <b>MFlashKV</b>，让 AI 芯片把模型的部分“工作记忆”（KV 缓存）放在固态硬盘上读写，不必全部占用昂贵的高带宽显存。它已适配<b>华为昇腾 950DT</b>，MiniMax 称全国产 SSD 方案在每个 token 速度不变的情况下，可把这部分成本降低约 99.4%。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SCMP",
+          "href": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+        },
+        {
+          "label": {
+            "en": "10jqka (MFlashKV)",
+            "zh": "同花顺（MFlashKV）"
+          },
+          "href": "https://field.10jqka.com.cn/20261208/c682642185.shtml"
+        }
+      ],
+      "t": {
+        "en": 199.36,
+        "zh": 203.09
+      }
+    },
+    {
+      "id": "wharton",
+      "group": "education",
+      "kicker": {
+        "en": "Research · Teachers",
+        "zh": "研究 · 教师"
+      },
+      "title": {
+        "en": "Wharton study: students lose motivation when teachers use AI to prepare lessons",
+        "zh": "沃顿研究：老师用 AI 备课，学生学习动力下降"
+      },
+      "paras": [
+        {
+          "en": "A year-long field study in Turkey (2,816 students, 193 teachers, 14 schools, 11 subjects) gave half the teachers a GPT-powered chatbot loaded with Ministry of Education resources. Students in AI-assisted classes rated lessons <b>less interesting, less enjoyable and less important</b>, and their motivation fell, more so with heavy AI users.",
+          "zh": "一项在土耳其开展、为期一年的实地研究（2,816 名学生、193 位老师、14 所学校、11 个科目）给一半老师配备了装有教育部资源库的 GPT 聊天机器人。AI 辅助班级的学生觉得课程<b>没那么有趣、没那么愉快、也没那么重要</b>，学习动力下降，老师用得越多降得越明显。"
+        },
+        {
+          "en": "Average results didn't fall, but students of <b>lower-performing teachers</b> did worse and lost confidence; students of strong teachers were unaffected. Co-author Alp Sungu: the lesson isn't that AI is bad, but that teachers can lose their own voice, and off-the-shelf tools weren't designed for teaching.",
+          "zh": "平均成绩没有下降，但<b>较弱老师</b>的学生成绩变差、自信心下降；优秀老师的学生不受影响。作者之一 Alp Sungu 说，结论不是 AI 不好，而是老师可能失去自己的风格，现成的通用工具本来也不是为教学设计的。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Knowledge at Wharton",
+          "href": "https://knowledge.wharton.upenn.edu/article/students-lose-motivation-when-teachers-use-ai/"
+        }
+      ],
+      "t": {
+        "en": 221.41,
+        "zh": 222.98
+      }
+    },
+    {
+      "id": "aiskills",
+      "group": "education",
+      "kicker": {
+        "en": "Australia · Skills · VET",
+        "zh": "澳大利亚 · 技能 · 职业教育"
+      },
+      "title": {
+        "en": "Australia launches its first nationally recognised AI skills training; a TAFE NSW student says AI passed 87 tasks for him",
+        "zh": "澳大利亚推出首批国家认证 AI 技能培训；新州一名 TAFE 学员称 AI 替他通过 87 项考核"
+      },
+      "paras": [
+        {
+          "en": "Federal ministers Amanda Rishworth and Andrew Giles announced (8 Dec) <b>four nationally recognised AI units</b>, from basic to highly advanced, developed by Future Skills Organisation: using AI tools safely in everyday work, selecting and evaluating tools, and managing AI in workplaces. They sit in a 32-unit \"Essential Digital and AI Capabilities\" suite (search \"BSBDIG\" on the National Training Register); delivery rolls out during 2027.",
+          "zh": "联邦部长 Amanda Rishworth 和 Andrew Giles 12 月 8 日宣布推出<b>四个国家认证的 AI 培训单元</b>，由未来技能组织（Future Skills Organisation）开发，从入门到高阶，涵盖日常工作中安全使用 AI 工具、挑选和评估工具、在职场部署管理 AI。它们属于共 32 个单元的“基础数字与 AI 能力”套件（在国家培训登记系统搜索“BSBDIG”），2027 年陆续开课。"
+        },
+        {
+          "en": "Meanwhile, a Griffith-based student told Region Riverina (7 Dec) he used AI for all 87 assessment tasks in TAFE NSW's online Certificate IV in Building and Construction and was marked competent on each. TAFE NSW didn't answer whether it checks for AI, but said confirmed unauthorised use can lead to assessment decisions being reviewed.",
+          "zh": "另外，新州格里菲斯一名学员对 Region Riverina 表示（12 月 7 日），他在 TAFE NSW 在线建筑四级证书课程中，87 项考核全部交给 AI 完成，每项都被判定“合格”。TAFE NSW 没有回答是否检查 AI 使用，但表示一经确认未经授权使用 AI，考核结果可被复查。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Ministers' media release",
+            "zh": "部长新闻稿"
+          },
+          "href": "https://ministers.dewr.gov.au/rishworth/australias-first-nationally-recognised-ai-skills-training-now-live"
+        },
+        {
+          "label": "Region Riverina",
+          "href": "https://regionriverina.com.au/griffith-based-tafe-student-says-he-used-ai-to-pass-87-assessment-tasks/139948/"
+        }
+      ],
+      "t": {
+        "en": 247.43,
+        "zh": 247.55
+      }
+    },
+    {
+      "id": "gemini-schools",
+      "group": "education",
+      "kicker": {
+        "en": "United States · Policy",
+        "zh": "美国 · 政策"
+      },
+      "title": {
+        "en": "Parents sue Google over Gemini in school products; LA switches off AI summaries; Massachusetts teachers want a pause",
+        "zh": "美国家长起诉谷歌要求把 Gemini 撤出学校产品；洛杉矶关闭 AI 摘要；麻省教师呼吁暂停"
+      },
+      "paras": [
+        {
+          "en": "Parents from eight states filed a class action asking a federal court to remove <b>Gemini</b> from Google's education products unless parents give verifiable consent, after Google said school accounts can't fully switch off its AI without losing basic search. Google says it gives schools control and doesn't train its AI on students' school-device data. <b>Los Angeles Unified</b> has already disabled AI Overviews and AI Mode for students.",
+          "zh": "来自美国八个州的家长提起集体诉讼，要求联邦法院判令谷歌：未经家长可核实的同意，不得在教育产品中使用 <b>Gemini</b>。起因是谷歌表示，学校账号若要彻底关闭 AI，就会失去基础搜索功能。谷歌说学校可以自行管控，也不会用学生在学校设备上的数据训练 AI。<b>洛杉矶联合学区</b>已为学生关闭了 AI 摘要和 AI 模式。"
+        },
+        {
+          "en": "The <b>Massachusetts Teachers Association</b> (117,000 members) is calling for a one-year statewide moratorium on student-facing AI, citing a poll where almost 70% of voters backed one.",
+          "zh": "<b>马萨诸塞州教师协会</b>（11.7 万会员）呼吁全州暂停面向学生的 AI 一年，并援引民调称近七成选民支持。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Los Angeles Times / AP",
+          "href": "https://www.latimes.com/world-nation/story/2026-12-08/parents-sue-google-ai-in-schools-lausd"
+        },
+        {
+          "label": "Boston.com",
+          "href": "https://www.boston.com/news/local-news/2026/12/08/mass-teachers-association-calls-for-ai-moratorium-in-schools/"
+        }
+      ],
+      "t": {
+        "en": 271.59,
+        "zh": 273.97
+      }
+    },
+    {
+      "id": "schools",
+      "group": "education",
+      "kicker": {
+        "en": "Schools",
+        "zh": "学校"
+      },
+      "title": {
+        "en": "For schools",
+        "zh": "给学校的建议"
+      },
+      "paras": [],
+      "sources": [
+        {
+          "label": "Knowledge at Wharton",
+          "href": "https://knowledge.wharton.upenn.edu/article/students-lose-motivation-when-teachers-use-ai/"
+        },
+        {
+          "label": {
+            "en": "Ministers' media release",
+            "zh": "部长新闻稿"
+          },
+          "href": "https://ministers.dewr.gov.au/rishworth/australias-first-nationally-recognised-ai-skills-training-now-live"
+        },
+        {
+          "label": {
+            "en": "Google: Nano Banana 3",
+            "zh": "谷歌：Nano Banana 3"
+          },
+          "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+      ],
+      "bullets": [
+        {
+          "en": "<b>Keep your voice.</b> If AI drafts your lesson materials, rewrite them in your own words and examples. The Wharton study suggests students notice generic, AI-flavoured lessons.",
+          "zh": "<b>保留自己的风格。</b>用 AI 起草课件后，用自己的话和例子改写。沃顿的研究提示，学生能感觉到千篇一律的“AI 味”课堂。"
+        },
+        {
+          "en": "<b>Stress-test your assessments.</b> The TAFE case is a reminder: try running a task through an AI tool yourself, and add checkpoints such as drafts, oral questions or in-class work for VCE SACs and other school-based tasks.",
+          "zh": "<b>给考核做“压力测试”。</b>TAFE 的事例提醒我们：自己先把任务丢给 AI 试试，并为 VCE SAC 等校内评估加入草稿、口头提问或课堂完成环节。"
+        },
+        {
+          "en": "<b>Tell families what's switched on.</b> With Nano Banana 3 arriving in Docs and Slides for AI Pro for Education, and Gemini age limits of 18+ in the consumer app, check your admin settings and let parents know which AI features students can see.",
+          "zh": "<b>告诉家长开了哪些功能。</b>Nano Banana 3 进入 AI Pro 教育版的文档和幻灯片，而 Gemini 消费版应用限 18 岁以上，请检查管理后台设置，并告诉家长学生能看到哪些 AI 功能。"
+        },
+        {
+          "en": "<b>Staff PD option.</b> The new national AI units (BSBDIG) could give support staff and VET teachers a recognised pathway once delivery starts in 2027.",
+          "zh": "<b>教职员培训新选择。</b>新的国家 AI 单元（BSBDIG）2027 年开课后，可为教辅人员和职业教育老师提供获得认证的学习路径。"
+        }
+      ],
+      "t": {
+        "en": 288.25,
+        "zh": 290.05
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "Claude · ChatGPT / OpenAI · Notion · Grok",
+        "zh": "Claude · ChatGPT / OpenAI · Notion · Grok"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "sources": [],
+      "items": [
+        {
+          "paras": [
+            {
+              "en": "@claudeai: <b>QuickBooks in Claude</b>. \"Categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.\" All Claude plans, US only (about 8.3k likes). 9 Dec, 12:16 am Melbourne time.",
+              "zh": "@claudeai：<b>QuickBooks 接入 Claude</b>。“为你的生意分类交易、对账、管理账单。所有改动保存前都由你审核确认。”所有 Claude 方案可用，仅限美国（约 8,300 点赞）。墨尔本时间 12 月 9 日凌晨 0:16 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@claudeai",
+              "href": "https://x.com/claudeai/status/2130290328305565878"
+            }
+          ],
+          "head": {
+            "en": "Claude",
+            "zh": "Claude"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@OpenAIDevs: the <b>Capture</b> plugin for Codex. \"Your next PR can come with its own video walkthrough\": Codex records your app in action, edits the footage and makes a shareable demo (about 5.6k likes). 8 Dec, 7:27 am Melbourne time.",
+              "zh": "@OpenAIDevs：Codex 新插件 <b>Capture</b>。“你的下一个 PR 可以自带视频讲解”：Codex 会录下应用运行过程、剪辑素材，做成可分享的演示（约 5,600 点赞）。墨尔本时间 12 月 8 日上午 7:27 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@OpenAIDevs",
+              "href": "https://x.com/OpenAIDevs/status/2130036423755780118"
+            }
+          ],
+          "head": {
+            "en": "ChatGPT / OpenAI",
+            "zh": "ChatGPT / OpenAI"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@1Password: <b>1Password for ChatGPT Work</b> is available. When ChatGPT needs to sign in somewhere, you approve access and 1Password fills the login without exposing your credentials. 8 Dec, 5:08 am Melbourne time.",
+              "zh": "@1Password：<b>1Password for ChatGPT Work</b> 上线。ChatGPT 需要登录某个网站时，由你批准，1Password 代填登录信息，不暴露你的账号密码。墨尔本时间 12 月 8 日凌晨 5:08 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@1Password",
+              "href": "https://x.com/1Password/status/2130001406513852893"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "@NotionHQ: <b>Custom Blocks</b> now in beta. \"Use your Notion Agent or favorite coding agent to build a custom block, database view, or full-screen page\": dashboards, CRM views, even RSVP invitations or a team game. Business and Enterprise workspaces with Notion Workers. 9 Dec, 5:43 am Melbourne time.",
+              "zh": "@NotionHQ：<b>Custom Blocks（自定义区块）</b>开启测试。“用 Notion Agent 或你常用的编程智能体，搭建自定义区块、数据库视图或全屏页面”：仪表盘、CRM 视图，甚至能收集回复的派对邀请或团队小游戏。面向开通 Notion Workers 的商业版和企业版工作区。墨尔本时间 12 月 9 日上午 5:43 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@NotionHQ: Custom Blocks",
+                "zh": "@NotionHQ：自定义区块"
+              },
+              "href": "https://x.com/NotionHQ/status/2130372794101932270"
+            }
+          ],
+          "head": {
+            "en": "Notion",
+            "zh": "Notion"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@NotionHQ: \"Copy/paste this to your agents and they'll use Notion as the context system that connects them all\" (about 800 likes), following this week's interoperable-context letter. 8 Dec, 2:37 pm Melbourne time.",
+              "zh": "@NotionHQ：“把这段复制给你的智能体，它们就会把 Notion 当作连接彼此的上下文系统”（约 800 点赞），承接本周的“可互通上下文”公开信。墨尔本时间 12 月 8 日下午 2:37 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@NotionHQ",
+              "href": "https://x.com/NotionHQ/status/2130144833054572839"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "@bot: \"Grok Bot can now edit Pages from your comments. Comment on any part of a report, memo, or dashboard, and Bot makes the change.\" Pages can also pull live data from connected apps (about 5.3k likes). 8 Dec, 8:58 am Melbourne time.",
+              "zh": "@bot：“Grok Bot 现在可以根据你的评论修改 Pages。在报告、备忘录或仪表盘的任何位置留言，Bot 就会改好。”Pages 还能从已连接的应用拉取实时数据（约 5,300 点赞）。墨尔本时间 12 月 8 日上午 8:58 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@bot",
+              "href": "https://x.com/bot/status/2130059351486570836"
+            }
+          ],
+          "head": {
+            "en": "Grok",
+            "zh": "Grok"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@build: \"Grok Build agents are now multiplayer by default.\" Tag @Build in Slack, Microsoft Teams, Linear, Jira or GitHub and teammates can steer the same coding agent while it works (about 2.8k likes). 8 Dec, 6:17 am Melbourne time.",
+              "zh": "@build：“Grok Build 智能体现在默认支持多人协作。”在 Slack、Microsoft Teams、Linear、Jira 或 GitHub 里 @Build，团队成员就能在它工作时一起指挥同一个编程智能体（约 2,800 点赞）。墨尔本时间 12 月 8 日上午 6:17 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@build",
+              "href": "https://x.com/build/status/2130018821020987417"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 298.25,
+        "zh": 302.01
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "AI agent",
+        "zh": "AI 智能体（AI Agent）"
+      },
+      "paras": [
+        {
+          "en": "<b>What it is:</b> an AI agent is an AI that doesn't just answer; you give it a goal and it carries out the steps itself: planning, using tools such as a browser, an app or a file, checking the result and carrying on.",
+          "zh": "<b>是什么：</b>AI 智能体不只是回答问题。你给它一个目标，它会自己一步步去完成：先做计划，再用浏览器、应用、文件等工具动手，检查结果，接着往下做。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> a chatbot is a friend who tells you a recipe. An agent is a friend who goes to the shop, cooks the dinner and asks you to taste it before serving.",
+          "zh": "<b>打个比方：</b>聊天机器人像一个告诉你菜谱的朋友；智能体则像一个帮你去买菜、把饭做好、端上桌前先请你尝一口的朋友。"
+        },
+        {
+          "en": "<b>Tiny example:</b> you type \"make a five-slide lesson intro on the water cycle in our school colours\". An agent like Canva's Cora plans the slides, picks images, applies your brand kit and hands you an editable deck to check.",
+          "zh": "<b>小例子：</b>你输入“用学校配色做一个五页的水循环导入课件”。像 Canva Cora 这样的智能体会规划每一页、挑选图片、套用学校的品牌风格，最后交给你一份可编辑的幻灯片让你检查。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> agents can save hours on routine work, but because they act rather than just talk, a human should still check before anything is sent, submitted or shared.",
+          "zh": "<b>跟你有什么关系：</b>智能体能帮你在重复性工作上省下好几个小时；但因为它会真的动手，而不只是说说，任何东西发出、提交或分享之前，都还需要人来把关。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IBM: What are AI agents?",
+            "zh": "IBM：什么是 AI 智能体？"
+          },
+          "href": "https://www.ibm.com/think/topics/ai-agents"
+        }
+      ],
+      "t": {
+        "en": 334.15,
+        "zh": 340.43
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "缺口"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到的内容"
+      },
+      "paras": [
+        {
+          "en": "No new frontier model launches from OpenAI, Anthropic or xAI in the window; OpenAI's 8 Dec posts were customer stories (Millennium, Perplexity), and we left out unconfirmed talk of GPT 6.3 and a Grok 4.8 date. Reports that Claude Tag in Slack is now generally available conflict with Anthropic's own page, which still calls it a beta, so we left it out. No new model announcements from DeepSeek, Kimi or Zhipu; Tencent's Hy4 was covered on 7 Dec. No new Victorian Department of Education or VCAA guidance on AI. @OpenAI, @ChatGPTapp and @AnthropicAI posted nothing notable beyond reposts and replies. The Wharton study is from schools in Turkey; the TAFE claim is one student's account that TAFE NSW didn't confirm; Canva, Meta and Alibaba cost and benchmark figures are the companies' own.",
+          "zh": "时间窗口内，OpenAI、Anthropic 和 xAI 没有发布新的前沿模型；OpenAI 12 月 8 日发布的是客户案例（Millennium、Perplexity），关于 GPT 6.3 和 Grok 4.8 发布日期的未证实传闻我们没有收录。有报道称 Claude Tag 在 Slack 上已正式发布，但 Anthropic 官方页面仍标为测试版，说法不一，本期未收录。DeepSeek、Kimi 和智谱没有新模型公告；腾讯 Hy4 已在 12 月 7 日报道。维州教育部和 VCAA 没有新的 AI 指引。@OpenAI、@ChatGPTapp 和 @AnthropicAI 除转发和回复外没有值得一提的发帖。沃顿研究的样本来自土耳其学校；TAFE 事件是一名学员的说法，TAFE NSW 未予证实；Canva、Meta 和阿里的成本与评测数据均为公司自报。"
+        }
+      ],
+      "sources": [],
+      "t": {
+        "en": 366.6,
+        "zh": 374.87
+      }
+    }
+  ],
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 390.583
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 398.785
+    }
+  }
+}

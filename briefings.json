@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-09",
+   "href": "2026-12-09/briefing.html",
+   "summary": {
+    "en": "Microsoft says AI safety can't wait and asks for binding rules, with Australia invited to help lead; Anthropic bans using Claude to find new ways to break encryption. Also: Google's Nano Banana 3, Canva's Cora agent, Meta's cheaper Muse Ember 1.1, Alibaba's 45-second HappyWan videos, a ByteDance shake-up, MiniMax reining in code-breaking, a Wharton study on teachers using AI, Australia's first national AI skills units, and parents suing Google over Gemini in schools.",
+    "zh": "微软称 AI 安全刻不容缓，呼吁出台有约束力的规则，并邀请澳大利亚带头；Anthropic 禁止用 Claude 研究破解加密的新方法。 另外：谷歌 Nano Banana 3、Canva 智能体 Cora、Meta 更便宜的 Muse Ember 1.1、阿里 45 秒视频模型 HappyWan、字节跳动架构调整、MiniMax 收紧密码破解能力，以及沃顿关于老师用 AI 备课的研究、澳大利亚首批国家认证 AI 技能单元、美国家长就 Gemini 进校园起诉谷歌。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-08",
    "href": "2026-12-08/briefing.html",
    "summary": {

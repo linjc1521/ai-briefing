@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>JCAI Daily · Wednesday 9 December 2026</title>
+<meta name="description" content="Microsoft says AI safety can&#x27;t wait and asks for binding rules, with Australia invited to help lead; Anthropic bans using Claude to find new ways to break encryption. Also: Google&#x27;s Nano Banana 3, Can">
+<meta property="og:title" content="JCAI Daily · Wednesday 9 December 2026">
+<meta property="og:description" content="Microsoft says AI safety can&#x27;t wait and asks for binding rules, with Australia invited to help lead; Anthropic bans using Claude to find new ways to break encryption. Also: Google&#x27;s Nano Banana 3, Can">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+:root{--fs:17px;--bg:#F3F4F6;--card:#FFFFFF;--ink:#1B1C1F;--mut:#53565D;--line:#D6D8DD;--acc:#0058B8;--fill:#0062CC;--on:#FFFFFF;--blue:#E0EDFC;--orange:#FDEBDD;--grey:#E7E9ED;--a:#2F7DE1;--b:#F29A4A;--oink:#9A4B00;--hh:60px;--chrome-b:0px;--clear-b:max(env(safe-area-inset-bottom,0px),var(--chrome-b));color-scheme:light}
+:root[data-theme="dark"]{--bg:#000000;--card:#17181A;--ink:#F4F5F7;--mut:#A9ACB3;--line:#333539;--acc:#6CB2FF;--fill:#6CB2FF;--on:#00101F;--blue:#0F2742;--orange:#3A2413;--grey:#26272B;--a:#3D8BEF;--b:#F2A45C;--oink:#F2A45C;color-scheme:dark}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;font-size:var(--fs);line-height:1.7;overflow-wrap:break-word}
+html[data-lang="zh"] .en,html[data-lang="en"] .zh{display:none}
+h1,h2,h3,h4,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(clamp(16px,5vw,40px),env(safe-area-inset-left,0px));padding-right:max(clamp(16px,5vw,40px),env(safe-area-inset-right,0px))}
+button,.btn{font-family:inherit;font-size:14px;font-weight:600;line-height:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.primary{background:var(--fill);border-color:var(--fill);color:var(--on)}
+button:disabled{opacity:.4;cursor:default}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}h1:focus{outline:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.ic{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em}
+.btn .ic,button .ic{width:18px;height:18px}
+.badge{width:40px;height:40px;flex:none;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:var(--acc)}
+.badge .ic{width:22px;height:22px}.badge.o{background:var(--orange);color:var(--oink)}
+.head{display:flex;align-items:center;gap:12px}.head .badge{width:34px;height:34px;border-radius:10px}.head .badge .ic{width:19px;height:19px}
+.grow{flex:1;min-width:0}.mut{color:var(--mut)}.small{font-size:.85em}
+
+/* top bar: nav + reading controls, then the single mini player; both stay at the top so the bottom stays clear */
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.top .row1{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 8px;padding-top:4px;padding-bottom:4px}
+.nav{display:flex;flex:none;gap:2px;min-width:0}.nav a{display:inline-flex;gap:6px;align-items:center;min-height:44px;padding:0 10px;font-size:14px;font-weight:600;text-decoration:none;color:var(--mut);white-space:nowrap;overflow-wrap:normal}.nav a:first-child{padding-left:0;color:var(--ink)}
+.ctrl{display:flex;flex:none;gap:6px;align-items:center}.ctrl button{padding:0 10px}
+@media (max-width:430px){.nav a.about{display:none}.ctrl{gap:4px}.ctrl button{padding:0 9px}}
+.mini{display:flex;align-items:center;gap:10px;padding-top:0;padding-bottom:7px}
+.mini #mplay{width:40px;height:40px;min-height:40px;min-width:40px;padding:0;border-radius:50%}
+.mini #mplay .ic{width:18px;height:18px}
+.mini .meter{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
+.mini #mtitle{display:block;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini #mtime{font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}
+.mini #mrate{min-width:52px;min-height:40px;padding:0 10px;font-variant-numeric:tabular-nums}
+#prog{height:3px;background:transparent}#prog i{display:block;height:3px;width:0;background:var(--fill)}
+
+main{display:flex;flex-direction:column;gap:20px;padding-top:24px;padding-bottom:calc(var(--clear-b) + 120px)}
+h1{font-size:calc(var(--fs)*1.8 + 1vw);line-height:1.2;letter-spacing:-.02em}
+.byline{color:var(--mut);font-size:.95em}
+h2{font-size:calc(var(--fs)*1.35);line-height:1.3;margin-top:12px;scroll-margin-top:calc(var(--hh) + 8px)}
+h3{font-size:calc(var(--fs)*1.15);line-height:1.4}h4{font-size:1em;line-height:1.4}
+.props{font-size:.88em;display:flex;flex-direction:column;gap:4px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.props div{display:flex;gap:12px}.props b{width:96px;flex:none;font-weight:400;color:var(--mut);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:.78em;font-weight:600;border-radius:4px;padding:2px 10px;background:var(--grey);line-height:1.4}.tag.blue{background:var(--blue);color:var(--acc)}.tag.orange{background:var(--orange);color:var(--oink)}
+.callout{display:flex;gap:12px;padding:16px;border-radius:10px;background:var(--blue)}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--b);flex:none;margin-top:.55em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(16px,3vw,24px);display:flex;flex-direction:column;gap:12px;align-items:stretch;min-width:0}
+.card>.tag{align-self:flex-start}
+.list{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 clamp(14px,3vw,22px)}
+.card .list{background:transparent;border-color:var(--line)}
+.row{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}li:last-child>.row,li.row:last-child{border-bottom:0}
+.row>.badge{align-self:center;width:36px;height:36px}
+.date{width:5.4em;flex:none;font-weight:700;color:var(--acc);font-size:.9em}
+.bignum{font-size:1.6em;font-weight:700;color:var(--acc);flex:none;align-self:center;line-height:1}
+
+.tabs{display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;border-bottom:1px solid var(--line);scrollbar-width:thin;margin-left:calc(-1 * clamp(16px,5vw,40px));margin-right:calc(-1 * clamp(16px,5vw,40px));padding-left:clamp(16px,5vw,40px);padding-right:clamp(16px,5vw,40px)}
+.tabs button{flex:none;white-space:nowrap;overflow-wrap:normal;word-break:normal;border:0;border-radius:0;border-bottom:2px solid transparent;color:var(--mut);padding:0 10px}.tabs button[aria-pressed="true"]{color:var(--acc);border-bottom-color:var(--fill)}
+
+#stories{display:flex;flex-direction:column;gap:20px}
+.group{display:flex;flex-direction:column;gap:14px}
+.story{scroll-margin-top:calc(var(--hh) + 8px)}
+.story .dek{font-size:1.08em;color:var(--mut)}
+.story p+p{margin-top:2px}
+.story .stat{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:10px;background:var(--blue)}
+.story .stat b{font-size:2em;line-height:1;color:var(--acc);font-variant-numeric:tabular-nums}
+.story blockquote{margin:0;padding:12px 14px;border-left:4px solid var(--b);background:var(--orange);border-radius:0 10px 10px 0}
+.story ul.bul{display:flex;flex-direction:column;gap:8px}.story ul.bul li{display:flex;gap:10px}.story ul.bul li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--b);flex:none;margin-top:.65em}
+.story figure{margin:0}.story figure img{display:block;width:100%;height:auto;border-radius:8px}.story figcaption{font-size:.78em;color:var(--mut);margin-top:4px}
+.item{display:flex;flex-direction:column;gap:6px;padding-top:12px;border-top:1px solid var(--line)}.item:first-of-type{border-top:0;padding-top:0}
+.item h4{display:flex;align-items:center;gap:8px}
+.note{display:flex;gap:12px;padding:12px 14px;border-radius:10px;background:var(--grey)}
+.foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:2px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);font-size:.82em;font-weight:600;text-decoration:none;color:var(--acc);background:transparent;overflow-wrap:anywhere}
+.chip .ic{width:16px;height:16px}
+.listen{min-height:40px;padding:0 12px}.listen[aria-pressed="true"]{border-color:var(--fill);color:var(--acc)}
+.toc li .row{align-items:center}.toc .n{font-size:.78em;color:var(--mut)}
+.toc h3{font-size:.95em;font-weight:600}
+.about{display:flex;flex-direction:column;gap:14px}.about .head{align-items:flex-start}.about .head .badge{margin-top:2px}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+footer{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:8px}
+#fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(var(--clear-b) + 12px);z-index:15;background:var(--card);box-shadow:0 2px 12px rgba(0,0,0,.18);border-radius:22px;min-height:44px;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+#fab.show{opacity:1;pointer-events:auto;transform:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></symbol><symbol id="i-archive" viewBox="0 0 24 24"><path d="M3 5h18v4H3zM5 9v10h14V9M10 13h4"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.5 3 3.500 15 0 18M12 3c-3.500 3-3.500 15 0 18"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M19 5l-1.500 1.500M6.500 17.500L5 19"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.500A8 8 0 1 1 9.500 4a6.500 6.500 0 0 0 10.500 10.500z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></symbol><symbol id="i-news" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-3 1.700M7 9h7M7 12h7M7 15h4"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4 6.500l2 2 3.500-3.500M4 15.500l2 2 3.500-3.500M13 7h7M13 16h7"/></symbol><symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 17v-5a8 8 0 0 1 16 0v5M4 14h3v6H5.500A1.500 1.500 0 0 1 4 18.500zM20 14h-3v6h1.500a1.500 1.500 0 0 0 1.500-1.500z"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.500 5v14M15.500 5v14" stroke-width="3"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.700 0l3-3A4 4 0 0 0 13 5.300l-1.500 1.500M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1.500-1.500"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z M8.500 12l2.500 2.500 4.500-5"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></symbol><symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.500 6-3v-4.500M22 9v6"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9.500h8M8 12.500h5"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol></svg>
+
+<header class="top" id="top">
+<div class="wrap row1">
+<nav class="nav" aria-label="导航 Navigation">
+<a id="home" href="../"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>JCAI Daily</a>
+<a class="about" href="#about"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span class="zh">关于</span><span class="en">About</span></a>
+</nav>
+<div class="ctrl" role="group" aria-label="阅读设置 Reading settings">
+<button type="button" id="minus" aria-label="缩小字号 Smaller text">A−</button>
+<button type="button" id="plus" aria-label="放大字号 Larger text">A+</button>
+<button type="button" id="lang" aria-label="切换语言 Switch language"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><span class="zh">EN</span><span class="en">中文</span></button>
+<button type="button" id="theme" aria-label="切换明暗 Light or dark"><svg class="ic" aria-hidden="true"><use href="#i-moon"/></svg></button>
+</div>
+</div>
+<div class="wrap mini" id="mini" hidden>
+<button type="button" class="primary" id="mplay" aria-label="播放 Play"></button>
+<div class="meter"><a id="mtitle" href="#toc"></a><span id="mtime" aria-live="off">0:00 / 0:00</span></div>
+<button type="button" id="mrate" aria-label="播放速度 Speed">1×</button>
+</div>
+<div id="prog" aria-hidden="true"><i></i></div>
+</header>
+
+<main class="wrap" id="main">
+<noscript><p class="card">This page needs JavaScript. 本页需要开启 JavaScript。</p></noscript>
+</main>
+<button type="button" id="fab" aria-label="回到目录 Back to contents"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg><span class="zh">目录</span><span class="en">Contents</span></button>
+<audio id="au" preload="none"></audio>
+
+<!--DATA-START--><script type="application/json" id="brief-data">{"meta":{"storage":"brief","brand":{"en":"JCAI Daily","zh":"JCAI Daily"},"title":{"en":"JCAI Daily","zh":"JCAI Daily"},"eyebrow":{"en":"Curated by JCAI Studio · Wednesday edition","zh":"由 JCAI Studio 精选整理 · 周三版"},"dateline":{"en":"Wednesday 9 December 2026","zh":"2026年12月9日 星期三"},"lede":{"en":"<b>Microsoft says AI safety can't wait and asks for binding rules, with Australia invited to help lead; Anthropic bans using Claude to find new ways to break encryption.<\/b> Also: Google's Nano Banana 3, Canva's Cora agent, Meta's cheaper Muse Ember 1.1, Alibaba's 45-second HappyWan videos, a ByteDance shake-up, MiniMax reining in code-breaking, a Wharton study on teachers using AI, Australia's first national AI skills units, and parents suing Google over Gemini in schools.","zh":"<b>微软称 AI 安全刻不容缓，呼吁出台有约束力的规则，并邀请澳大利亚带头；Anthropic 禁止用 Claude 研究破解加密的新方法。<\/b>另外：谷歌 Nano Banana 3、Canva 智能体 Cora、Meta 更便宜的 Muse Ember 1.1、阿里 45 秒视频模型 HappyWan、字节跳动架构调整、MiniMax 收紧密码破解能力，以及沃顿关于老师用 AI 备课的研究、澳大利亚首批国家认证 AI 技能单元、美国家长就 Gemini 进校园起诉谷歌。"},"footer":[{"en":"JCAI Daily · Wednesday 9 December 2026 · Curated by JCAI Studio","zh":"JCAI Daily · 2026 年 12 月 9 日星期三 · 由 JCAI Studio 精选整理"},{"en":"Audio narration: Gemini voice (Puck), made for this page, with a radio mix.","zh":"语音播报：Gemini 语音（Puck），为本页生成，并配有电台混音。"}],"links":[{"label":{"en":"All briefings","zh":"全部简报"},"href":"../"}]},"sections":[{"id":"safety","group":"companies","kicker":{"en":"Lead story · Policy · Safety","zh":"头条 · 政策 · 安全"},"title":{"en":"Microsoft asks for binding AI safety laws and wants Australia to help lead; Anthropic bans using Claude to find new ways to break encryption","zh":"微软呼吁出台有约束力的 AI 安全法，并希望澳大利亚带头；Anthropic 禁止用 Claude 研究破解加密的新方法"},"paras":[{"en":"Microsoft President <b>Brad Smith<\/b> published a white paper, <i>AI Safety Can't Wait<\/i> (8 Dec, US time), and asked the US Congress to pass comprehensive AI safety legislation in the first half of 2027. His five steps: legal limits on the most dangerous capabilities (for example, private apps designed to break encryption); <b>government evaluations of true-frontier models before release<\/b>, with power to halt or delay them, but not for smaller or open-weight models; \"know your customer\" rules for cloud providers serving powerful models; better incident response; and stronger international cooperation.","zh":"微软总裁<b>布拉德·史密斯<\/b>（美国时间 12 月 8 日）发布白皮书《AI 安全刻不容缓》，呼吁美国国会在 2027 年上半年通过全面的 AI 安全立法。他提出五步：对最危险的能力设定法律界限（比如专门用来破解加密的私人应用）；<b>真正前沿的模型发布前须接受政府评估<\/b>，政府有权叫停或推迟，但不适用于较小模型和开放权重模型；要求提供强大模型的云服务商“了解你的客户”；完善 AI 事故应对；加强国际合作。"},{"en":"The <i>Australian Financial Review<\/i> reports Microsoft is also urging the <b>Albanese government<\/b> to play a leading role in a global push for stronger controls on frontier AI.","zh":"据《澳大利亚金融评论报》报道，微软还敦促<b>阿尔巴尼斯政府<\/b>在全球加强前沿 AI 管控的行动中发挥带头作用。"},{"en":"The same day, <b>Anthropic<\/b> updated its Usage Policy: Claude may no longer be used to develop new or improved methods to break widely used cryptography, or to solve the maths problems its security relies on. The safeguards are live on its newest models and expected to affect fewer than 0.006% of Opus sessions; adding encryption to an app or fixing weak crypto code is still allowed. It follows last week's reports that AI labs paused some cryptography work at the NSA's request.","zh":"同一天，<b>Anthropic<\/b> 更新使用政策：不得再用 Claude 开发新的或改进的方法去破解广泛使用的加密技术，也不得用它攻克加密安全所依赖的数学难题。相关防护已在其最新模型上线，预计只影响不到 0.006% 的 Opus 会话；给应用加上加密、修复薄弱的加密代码仍然允许。此前有报道称，多家 AI 实验室应美国国家安全局要求暂停了部分密码学研究。"}],"sources":[{"label":{"en":"Microsoft blog","zh":"微软博客"},"href":"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"},{"label":"AFR","href":"https://www.afr.com/technology/enormous-peril-microsoft-says-frontier-ai-too-risky-for-public-use-20261209-p61kvo"},{"label":{"en":"Anthropic: cryptanalysis policy","zh":"Anthropic：密码分析政策"},"href":"https://claude.com/changelog/cyber-safeguards-cryptanalysis"},{"label":"Reuters","href":"https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"}],"t":{"en":45.05,"zh":49.67}},{"id":"nanobanana","group":"companies","kicker":{"en":"Google · Images","zh":"谷歌 · 图像"},"title":{"en":"Google's Nano Banana 3 edits one object at a time, splits images into layers and makes transparent backgrounds","zh":"谷歌 Nano Banana 3：可以只改图里的某一样东西、把图拆成图层、直接生成透明背景"},"paras":[{"en":"<b>Nano Banana 3<\/b> (8 Dec) is Google's new image model. Tap, doodle or describe an object and edit just that piece; split a flat image into background, object and text layers; generate <b>transparent backgrounds<\/b>; keep characters consistent across many edits; and, in the API, output editable layered SVG files and images up to 8K. The Gemini app also gets a new gallery and saved custom styles.","zh":"<b>Nano Banana 3<\/b>（12 月 8 日）是谷歌的新一代图像模型。点一下、圈一下或用文字描述某个物体，就能只修改它；可以把平面图拆成背景、物体和文字图层；直接生成<b>透明背景<\/b>；多轮修改后人物保持一致；API 里还能输出可编辑的分层 SVG 文件，图片最高 8K。Gemini 应用同时推出新的灵感库和可保存的自定义风格。"},{"en":"It's rolling out in the Gemini app, Search and Gemini Notebook, and for <b>Google AI Pro for Education<\/b> and other paid plans inside Docs, Slides and Drive. Images carry an invisible SynthID watermark and C2PA credentials; the Gemini app version is for users 18 and over.","zh":"它正陆续上线 Gemini 应用、谷歌搜索和 Gemini Notebook；<b>Google AI Pro 教育版<\/b>等付费方案还能在文档、幻灯片和云端硬盘里使用。生成的图片带隐形 SynthID 水印和 C2PA 内容凭证；Gemini 应用里的版本面向 18 岁以上用户。"}],"sources":[{"label":{"en":"Google: Nano Banana 3","zh":"谷歌：Nano Banana 3"},"href":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"},{"label":{"en":"Gemini app update","zh":"Gemini 应用更新"},"href":"https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"}],"t":{"en":91.87,"zh":95.59}},{"id":"canva","group":"companies","kicker":{"en":"Canva · Agents · Australia","zh":"Canva · 智能体 · 澳大利亚"},"title":{"en":"Canva launches Cora, one AI agent that builds whole projects in the editor","zh":"Canva 推出 Cora：一个能在编辑器里完成整个项目的 AI 智能体"},"paras":[{"en":"Sydney-based <b>Canva<\/b> has launched <b>Cora<\/b> (8 Dec), replacing its many single-task AI helpers with <b>one agent<\/b> that understands Canva's own design format. Ask for a campaign, a week of social posts or a résumé and it plans the brief, picks the tools and builds fully editable designs, checking in along the way; it can keep working in the background and pull context from Slack, Gmail or Zoom. Three tiers (Standard, Premium, Ultra) trade cost for capability.","zh":"总部在悉尼的 <b>Canva<\/b> 于 12 月 8 日推出 <b>Cora<\/b>，用<b>一个智能体<\/b>取代过去各管一摊的多个 AI 助手，它能直接理解 Canva 自家的设计格式。让它做一套营销方案、一周的社媒帖子或一份简历，它会先理清需求、挑选工具，再做出完全可编辑的设计，中途还会征求你的意见；它可以在后台继续工作，并从 Slack、Gmail 或 Zoom 调取背景信息。分标准、高级、旗舰三档，按需在成本和能力之间取舍。"},{"en":"Canva says usage tripled after its April AI relaunch, so it rebuilt the technology and cut AI costs by up to 95%; Cora is available on Free and Pro plans worldwide. TechCrunch notes the launch follows layoffs of 22% of staff and a cut to growth forecasts.","zh":"Canva 说，四月 AI 改版后使用量暴增三倍，于是重建了整套技术，AI 成本最多降低 95%；Cora 已向全球免费版和专业版用户开放。TechCrunch 指出，这次发布前 Canva 刚裁员 22%，并下调了增长预期。"}],"sources":[{"label":{"en":"Canva newsroom","zh":"Canva 新闻室"},"href":"https://www.canva.com/newsroom/news/cora-ai-creative-partner/"},{"label":"TechCrunch","href":"https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"}],"t":{"en":119.29,"zh":125.16}},{"id":"ember","group":"companies","kicker":{"en":"Meta · Models","zh":"Meta · 模型"},"title":{"en":"Meta's small Muse Ember 1.1 halves the cost per task","zh":"Meta 小模型 Muse Ember 1.1：每项任务成本减半"},"paras":[{"en":"<b>Muse Ember 1.1<\/b> (8 Dec) is Meta's smallest, most efficient model, built for coding sub-tasks, tool calling and reading long documents, often as a helper to a bigger model. Meta says it scores higher than version 1.0 at about <b>half the cost per task<\/b>, with 30% lower token prices and no long-prompt premium. Free on Muse Code and the Meta Model API until 15 Dec.","zh":"<b>Muse Ember 1.1<\/b>（12 月 8 日）是 Meta 最小、最省的模型，专门做编程子任务、调用工具、读长文档，常给更大的模型打下手。Meta 称它比 1.0 版得分更高，每项任务成本约<b>减半<\/b>，token 价格下调 30%，长提示不再加价。12 月 15 日前在 Muse Code 和 Meta Model API 免费使用。"}],"sources":[{"label":{"en":"Meta research blog","zh":"Meta 研究博客"},"href":"https://research.meta.ai/blog/muse-ember-1-1"}],"t":{"en":147.35,"zh":153.75}},{"id":"happywan","group":"china","kicker":{"en":"Alibaba · Video","zh":"阿里巴巴 · 视频"},"title":{"en":"Alibaba's HappyWan makes 45-second AI videos in one go, undercutting ByteDance's Seedance","zh":"阿里 HappyWan 一次生成 45 秒视频，价格低于字节 Seedance"},"paras":[{"en":"<b>HappyWan<\/b> (8 Dec) generates videos up to <b>45 seconds<\/b> in a single run and accepts up to 70 references (50 images, 10 videos, 10 audio clips), with dialogue and on-screen text in dozens of languages and dialects, and timestamp-based editing. It's on happywan.cn, the Qwen app and partner platforms. <i>Yicai<\/i> reports API prices from CNY 0.3 per second, about 68% below ByteDance's Seedance 2.5 at 1080p.","zh":"<b>HappyWan<\/b>（12 月 8 日）单次最长生成 <b>45 秒<\/b>视频，最多接收 70 份参考素材（50 张图片、10 段视频、10 段音频），台词和画面文字支持几十种语言与方言，还能按时间戳精准修改。已上线 happywan.cn、千问 App 及合作平台。据第一财经报道，API 价格每秒 0.3 元起，1080p 价格比字节 Seedance 2.5 低约 68%。"},{"en":"Alibaba Cloud also made several Qwen models available to global customers on 8 Dec, including <b>Qwen3.8-Flash<\/b> with a one-million-token context window and <b>Qwen-Audio-3.1<\/b>, which transcribes multi-speaker recordings and labels who said what.","zh":"阿里云 12 月 8 日还向全球客户开放了多款通义千问模型，包括支持百万 token 上下文的 <b>Qwen3.8-Flash<\/b>，以及能转写多人录音并标注“谁说了什么”的 <b>Qwen-Audio-3.1<\/b>。"}],"sources":[{"label":{"en":"IT Home (official intro)","zh":"IT之家（含官方介绍）"},"href":"https://www.ithome.com/1/038/316.htm"},{"label":"Yicai Global","href":"https://www.yicaiglobal.com/news/alibaba-challenges-bytedances-ai-video-dominance-with-happywans-longer-cheaper-clips"},{"label":{"en":"Qwen Cloud model releases","zh":"千问云模型更新"},"href":"https://docs.qwencloud.com/changelog/models"}],"t":{"en":159.59,"zh":165.07}},{"id":"bytedance","group":"china","kicker":{"en":"ByteDance · Organisation","zh":"字节跳动 · 组织架构"},"title":{"en":"ByteDance's CEO takes direct charge of its large-model division","zh":"字节跳动 CEO 梁汝波直接掌管大模型部门"},"paras":[{"en":"ByteDance said on 8 Dec that chief executive <b>Liang Rubo<\/b> will directly lead its large-model division. <i>Caixin<\/i> reports the overhaul moves away from a business-unit structure and centralises product strategy, engineering and algorithms across major services, while keeping most product leaders in place, so apps like Doubao, Douyin and Feishu can share AI technology.","zh":"字节跳动 12 月 8 日宣布，CEO <b>梁汝波<\/b>将直接负责大模型部门。据财新报道，此次调整告别事业部制，把各主要业务的产品策略、工程和算法集中统筹，大部分产品负责人留任，让豆包、抖音、飞书等应用共享 AI 技术。"}],"sources":[{"label":"Caixin Global","href":"https://www.caixinglobal.com/2026-12-08/bytedance-ceo-takes-charge-of-ai-model-division-in-overhaul-102513336.html"}],"t":{"en":186.45,"zh":191.99}},{"id":"minimax","group":"china","kicker":{"en":"MiniMax · Safety · Chips","zh":"MiniMax · 安全 · 芯片"},"title":{"en":"MiniMax limits its model's code-breaking skills and delays open weights, but opens a memory-saving tool for Huawei chips","zh":"MiniMax 限制模型的密码破解能力、推迟开源，同时开源适配华为芯片的省内存组件"},"paras":[{"en":"MiniMax's new head of AI safety, <b>Atum Li<\/b>, told the <i>South China Morning Post<\/i> (7 Dec) that the company is restricting the advanced cryptanalysis abilities of its latest model, M4, to qualified researchers and institutions, and has <b>delayed open-sourcing<\/b> it, amid fears AI could undermine the encryption behind the internet.","zh":"MiniMax 新任 AI 安全负责人 <b>Atum Li<\/b> 对《南华早报》表示（12 月 7 日），由于担心 AI 会削弱支撑互联网的加密体系，公司已将最新模型 M4 的高级密码分析能力限定给合格的研究人员和机构使用，并<b>推迟了开源<\/b>。"},{"en":"On the evening of 7 Dec (China time), MiniMax open-sourced <b>MFlashKV<\/b>, which lets AI chips read and write part of a model's working memory (the KV cache) on solid-state drives instead of costly high-bandwidth memory. It supports <b>Huawei's Ascend 950DT<\/b>, and MiniMax says an all-Chinese SSD setup cuts that cost by about 99.4% with the same speed per token.","zh":"12 月 7 日晚，MiniMax 开源 <b>MFlashKV<\/b>，让 AI 芯片把模型的部分“工作记忆”（KV 缓存）放在固态硬盘上读写，不必全部占用昂贵的高带宽显存。它已适配<b>华为昇腾 950DT<\/b>，MiniMax 称全国产 SSD 方案在每个 token 速度不变的情况下，可把这部分成本降低约 99.4%。"}],"sources":[{"label":"SCMP","href":"https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"},{"label":{"en":"10jqka (MFlashKV)","zh":"同花顺（MFlashKV）"},"href":"https://field.10jqka.com.cn/20261208/c682642185.shtml"}],"t":{"en":199.36,"zh":203.09}},{"id":"wharton","group":"education","kicker":{"en":"Research · Teachers","zh":"研究 · 教师"},"title":{"en":"Wharton study: students lose motivation when teachers use AI to prepare lessons","zh":"沃顿研究：老师用 AI 备课，学生学习动力下降"},"paras":[{"en":"A year-long field study in Turkey (2,816 students, 193 teachers, 14 schools, 11 subjects) gave half the teachers a GPT-powered chatbot loaded with Ministry of Education resources. Students in AI-assisted classes rated lessons <b>less interesting, less enjoyable and less important<\/b>, and their motivation fell, more so with heavy AI users.","zh":"一项在土耳其开展、为期一年的实地研究（2,816 名学生、193 位老师、14 所学校、11 个科目）给一半老师配备了装有教育部资源库的 GPT 聊天机器人。AI 辅助班级的学生觉得课程<b>没那么有趣、没那么愉快、也没那么重要<\/b>，学习动力下降，老师用得越多降得越明显。"},{"en":"Average results didn't fall, but students of <b>lower-performing teachers<\/b> did worse and lost confidence; students of strong teachers were unaffected. Co-author Alp Sungu: the lesson isn't that AI is bad, but that teachers can lose their own voice, and off-the-shelf tools weren't designed for teaching.","zh":"平均成绩没有下降，但<b>较弱老师<\/b>的学生成绩变差、自信心下降；优秀老师的学生不受影响。作者之一 Alp Sungu 说，结论不是 AI 不好，而是老师可能失去自己的风格，现成的通用工具本来也不是为教学设计的。"}],"sources":[{"label":"Knowledge at Wharton","href":"https://knowledge.wharton.upenn.edu/article/students-lose-motivation-when-teachers-use-ai/"}],"t":{"en":221.41,"zh":222.98}},{"id":"aiskills","group":"education","kicker":{"en":"Australia · Skills · VET","zh":"澳大利亚 · 技能 · 职业教育"},"title":{"en":"Australia launches its first nationally recognised AI skills training; a TAFE NSW student says AI passed 87 tasks for him","zh":"澳大利亚推出首批国家认证 AI 技能培训；新州一名 TAFE 学员称 AI 替他通过 87 项考核"},"paras":[{"en":"Federal ministers Amanda Rishworth and Andrew Giles announced (8 Dec) <b>four nationally recognised AI units<\/b>, from basic to highly advanced, developed by Future Skills Organisation: using AI tools safely in everyday work, selecting and evaluating tools, and managing AI in workplaces. They sit in a 32-unit \"Essential Digital and AI Capabilities\" suite (search \"BSBDIG\" on the National Training Register); delivery rolls out during 2027.","zh":"联邦部长 Amanda Rishworth 和 Andrew Giles 12 月 8 日宣布推出<b>四个国家认证的 AI 培训单元<\/b>，由未来技能组织（Future Skills Organisation）开发，从入门到高阶，涵盖日常工作中安全使用 AI 工具、挑选和评估工具、在职场部署管理 AI。它们属于共 32 个单元的“基础数字与 AI 能力”套件（在国家培训登记系统搜索“BSBDIG”），2027 年陆续开课。"},{"en":"Meanwhile, a Griffith-based student told Region Riverina (7 Dec) he used AI for all 87 assessment tasks in TAFE NSW's online Certificate IV in Building and Construction and was marked competent on each. TAFE NSW didn't answer whether it checks for AI, but said confirmed unauthorised use can lead to assessment decisions being reviewed.","zh":"另外，新州格里菲斯一名学员对 Region Riverina 表示（12 月 7 日），他在 TAFE NSW 在线建筑四级证书课程中，87 项考核全部交给 AI 完成，每项都被判定“合格”。TAFE NSW 没有回答是否检查 AI 使用，但表示一经确认未经授权使用 AI，考核结果可被复查。"}],"sources":[{"label":{"en":"Ministers' media release","zh":"部长新闻稿"},"href":"https://ministers.dewr.gov.au/rishworth/australias-first-nationally-recognised-ai-skills-training-now-live"},{"label":"Region Riverina","href":"https://regionriverina.com.au/griffith-based-tafe-student-says-he-used-ai-to-pass-87-assessment-tasks/139948/"}],"t":{"en":247.43,"zh":247.55}},{"id":"gemini-schools","group":"education","kicker":{"en":"United States · Policy","zh":"美国 · 政策"},"title":{"en":"Parents sue Google over Gemini in school products; LA switches off AI summaries; Massachusetts teachers want a pause","zh":"美国家长起诉谷歌要求把 Gemini 撤出学校产品；洛杉矶关闭 AI 摘要；麻省教师呼吁暂停"},"paras":[{"en":"Parents from eight states filed a class action asking a federal court to remove <b>Gemini<\/b> from Google's education products unless parents give verifiable consent, after Google said school accounts can't fully switch off its AI without losing basic search. Google says it gives schools control and doesn't train its AI on students' school-device data. <b>Los Angeles Unified<\/b> has already disabled AI Overviews and AI Mode for students.","zh":"来自美国八个州的家长提起集体诉讼，要求联邦法院判令谷歌：未经家长可核实的同意，不得在教育产品中使用 <b>Gemini<\/b>。起因是谷歌表示，学校账号若要彻底关闭 AI，就会失去基础搜索功能。谷歌说学校可以自行管控，也不会用学生在学校设备上的数据训练 AI。<b>洛杉矶联合学区<\/b>已为学生关闭了 AI 摘要和 AI 模式。"},{"en":"The <b>Massachusetts Teachers Association<\/b> (117,000 members) is calling for a one-year statewide moratorium on student-facing AI, citing a poll where almost 70% of voters backed one.","zh":"<b>马萨诸塞州教师协会<\/b>（11.7 万会员）呼吁全州暂停面向学生的 AI 一年，并援引民调称近七成选民支持。"}],"sources":[{"label":"Los Angeles Times / AP","href":"https://www.latimes.com/world-nation/story/2026-12-08/parents-sue-google-ai-in-schools-lausd"},{"label":"Boston.com","href":"https://www.boston.com/news/local-news/2026/12/08/mass-teachers-association-calls-for-ai-moratorium-in-schools/"}],"t":{"en":271.59,"zh":273.97}},{"id":"schools","group":"education","kicker":{"en":"Schools","zh":"学校"},"title":{"en":"For schools","zh":"给学校的建议"},"paras":[],"sources":[{"label":"Knowledge at Wharton","href":"https://knowledge.wharton.upenn.edu/article/students-lose-motivation-when-teachers-use-ai/"},{"label":{"en":"Ministers' media release","zh":"部长新闻稿"},"href":"https://ministers.dewr.gov.au/rishworth/australias-first-nationally-recognised-ai-skills-training-now-live"},{"label":{"en":"Google: Nano Banana 3","zh":"谷歌：Nano Banana 3"},"href":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"}],"bullets":[{"en":"<b>Keep your voice.<\/b> If AI drafts your lesson materials, rewrite them in your own words and examples. The Wharton study suggests students notice generic, AI-flavoured lessons.","zh":"<b>保留自己的风格。<\/b>用 AI 起草课件后，用自己的话和例子改写。沃顿的研究提示，学生能感觉到千篇一律的“AI 味”课堂。"},{"en":"<b>Stress-test your assessments.<\/b> The TAFE case is a reminder: try running a task through an AI tool yourself, and add checkpoints such as drafts, oral questions or in-class work for VCE SACs and other school-based tasks.","zh":"<b>给考核做“压力测试”。<\/b>TAFE 的事例提醒我们：自己先把任务丢给 AI 试试，并为 VCE SAC 等校内评估加入草稿、口头提问或课堂完成环节。"},{"en":"<b>Tell families what's switched on.<\/b> With Nano Banana 3 arriving in Docs and Slides for AI Pro for Education, and Gemini age limits of 18+ in the consumer app, check your admin settings and let parents know which AI features students can see.","zh":"<b>告诉家长开了哪些功能。<\/b>Nano Banana 3 进入 AI Pro 教育版的文档和幻灯片，而 Gemini 消费版应用限 18 岁以上，请检查管理后台设置，并告诉家长学生能看到哪些 AI 功能。"},{"en":"<b>Staff PD option.<\/b> The new national AI units (BSBDIG) could give support staff and VET teachers a recognised pathway once delivery starts in 2027.","zh":"<b>教职员培训新选择。<\/b>新的国家 AI 单元（BSBDIG）2027 年开课后，可为教辅人员和职业教育老师提供获得认证的学习路径。"}],"t":{"en":288.25,"zh":290.05}},{"id":"onx","group":"onx","kicker":{"en":"Claude · ChatGPT / OpenAI · Notion · Grok","zh":"Claude · ChatGPT / OpenAI · Notion · Grok"},"title":{"en":"𝕏 On X","zh":"𝕏 X 动态"},"paras":[],"sources":[],"items":[{"paras":[{"en":"@claudeai: <b>QuickBooks in Claude<\/b>. \"Categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.\" All Claude plans, US only (about 8.3k likes). 9 Dec, 12:16 am Melbourne time.","zh":"@claudeai：<b>QuickBooks 接入 Claude<\/b>。“为你的生意分类交易、对账、管理账单。所有改动保存前都由你审核确认。”所有 Claude 方案可用，仅限美国（约 8,300 点赞）。墨尔本时间 12 月 9 日凌晨 0:16 发布。"}],"sources":[{"label":"@claudeai","href":"https://x.com/claudeai/status/2130290328305565878"}],"head":{"en":"Claude","zh":"Claude"}},{"paras":[{"en":"@OpenAIDevs: the <b>Capture<\/b> plugin for Codex. \"Your next PR can come with its own video walkthrough\": Codex records your app in action, edits the footage and makes a shareable demo (about 5.6k likes). 8 Dec, 7:27 am Melbourne time.","zh":"@OpenAIDevs：Codex 新插件 <b>Capture<\/b>。“你的下一个 PR 可以自带视频讲解”：Codex 会录下应用运行过程、剪辑素材，做成可分享的演示（约 5,600 点赞）。墨尔本时间 12 月 8 日上午 7:27 发布。"}],"sources":[{"label":"@OpenAIDevs","href":"https://x.com/OpenAIDevs/status/2130036423755780118"}],"head":{"en":"ChatGPT / OpenAI","zh":"ChatGPT / OpenAI"}},{"paras":[{"en":"@1Password: <b>1Password for ChatGPT Work<\/b> is available. When ChatGPT needs to sign in somewhere, you approve access and 1Password fills the login without exposing your credentials. 8 Dec, 5:08 am Melbourne time.","zh":"@1Password：<b>1Password for ChatGPT Work<\/b> 上线。ChatGPT 需要登录某个网站时，由你批准，1Password 代填登录信息，不暴露你的账号密码。墨尔本时间 12 月 8 日凌晨 5:08 发布。"}],"sources":[{"label":"@1Password","href":"https://x.com/1Password/status/2130001406513852893"}]},{"paras":[{"en":"@NotionHQ: <b>Custom Blocks<\/b> now in beta. \"Use your Notion Agent or favorite coding agent to build a custom block, database view, or full-screen page\": dashboards, CRM views, even RSVP invitations or a team game. Business and Enterprise workspaces with Notion Workers. 9 Dec, 5:43 am Melbourne time.","zh":"@NotionHQ：<b>Custom Blocks（自定义区块）<\/b>开启测试。“用 Notion Agent 或你常用的编程智能体，搭建自定义区块、数据库视图或全屏页面”：仪表盘、CRM 视图，甚至能收集回复的派对邀请或团队小游戏。面向开通 Notion Workers 的商业版和企业版工作区。墨尔本时间 12 月 9 日上午 5:43 发布。"}],"sources":[{"label":{"en":"@NotionHQ: Custom Blocks","zh":"@NotionHQ：自定义区块"},"href":"https://x.com/NotionHQ/status/2130372794101932270"}],"head":{"en":"Notion","zh":"Notion"}},{"paras":[{"en":"@NotionHQ: \"Copy/paste this to your agents and they'll use Notion as the context system that connects them all\" (about 800 likes), following this week's interoperable-context letter. 8 Dec, 2:37 pm Melbourne time.","zh":"@NotionHQ：“把这段复制给你的智能体，它们就会把 Notion 当作连接彼此的上下文系统”（约 800 点赞），承接本周的“可互通上下文”公开信。墨尔本时间 12 月 8 日下午 2:37 发布。"}],"sources":[{"label":"@NotionHQ","href":"https://x.com/NotionHQ/status/2130144833054572839"}]},{"paras":[{"en":"@bot: \"Grok Bot can now edit Pages from your comments. Comment on any part of a report, memo, or dashboard, and Bot makes the change.\" Pages can also pull live data from connected apps (about 5.3k likes). 8 Dec, 8:58 am Melbourne time.","zh":"@bot：“Grok Bot 现在可以根据你的评论修改 Pages。在报告、备忘录或仪表盘的任何位置留言，Bot 就会改好。”Pages 还能从已连接的应用拉取实时数据（约 5,300 点赞）。墨尔本时间 12 月 8 日上午 8:58 发布。"}],"sources":[{"label":"@bot","href":"https://x.com/bot/status/2130059351486570836"}],"head":{"en":"Grok","zh":"Grok"}},{"paras":[{"en":"@build: \"Grok Build agents are now multiplayer by default.\" Tag @Build in Slack, Microsoft Teams, Linear, Jira or GitHub and teammates can steer the same coding agent while it works (about 2.8k likes). 8 Dec, 6:17 am Melbourne time.","zh":"@build：“Grok Build 智能体现在默认支持多人协作。”在 Slack、Microsoft Teams、Linear、Jira 或 GitHub 里 @Build，团队成员就能在它工作时一起指挥同一个编程智能体（约 2,800 点赞）。墨尔本时间 12 月 8 日上午 6:17 发布。"}],"sources":[{"label":"@build","href":"https://x.com/build/status/2130018821020987417"}]}],"t":{"en":298.25,"zh":302.01}},{"id":"concept","group":"concept","kicker":{"en":"AI concept of the day","zh":"AI 小白概念课"},"title":{"en":"AI agent","zh":"AI 智能体（AI Agent）"},"paras":[{"en":"<b>What it is:<\/b> an AI agent is an AI that doesn't just answer; you give it a goal and it carries out the steps itself: planning, using tools such as a browser, an app or a file, checking the result and carrying on.","zh":"<b>是什么：<\/b>AI 智能体不只是回答问题。你给它一个目标，它会自己一步步去完成：先做计划，再用浏览器、应用、文件等工具动手，检查结果，接着往下做。"},{"en":"<b>Everyday analogy:<\/b> a chatbot is a friend who tells you a recipe. An agent is a friend who goes to the shop, cooks the dinner and asks you to taste it before serving.","zh":"<b>打个比方：<\/b>聊天机器人像一个告诉你菜谱的朋友；智能体则像一个帮你去买菜、把饭做好、端上桌前先请你尝一口的朋友。"},{"en":"<b>Tiny example:<\/b> you type \"make a five-slide lesson intro on the water cycle in our school colours\". An agent like Canva's Cora plans the slides, picks images, applies your brand kit and hands you an editable deck to check.","zh":"<b>小例子：<\/b>你输入“用学校配色做一个五页的水循环导入课件”。像 Canva Cora 这样的智能体会规划每一页、挑选图片、套用学校的品牌风格，最后交给你一份可编辑的幻灯片让你检查。"},{"en":"<b>Why it matters to you:<\/b> agents can save hours on routine work, but because they act rather than just talk, a human should still check before anything is sent, submitted or shared.","zh":"<b>跟你有什么关系：<\/b>智能体能帮你在重复性工作上省下好几个小时；但因为它会真的动手，而不只是说说，任何东西发出、提交或分享之前，都还需要人来把关。"}],"sources":[{"label":{"en":"IBM: What are AI agents?","zh":"IBM：什么是 AI 智能体？"},"href":"https://www.ibm.com/think/topics/ai-agents"}],"t":{"en":334.15,"zh":340.43}},{"id":"gaps","group":"notes","kicker":{"en":"Gaps","zh":"缺口"},"title":{"en":"What we didn't find today","zh":"今天没找到的内容"},"paras":[{"en":"No new frontier model launches from OpenAI, Anthropic or xAI in the window; OpenAI's 8 Dec posts were customer stories (Millennium, Perplexity), and we left out unconfirmed talk of GPT 6.3 and a Grok 4.8 date. Reports that Claude Tag in Slack is now generally available conflict with Anthropic's own page, which still calls it a beta, so we left it out. No new model announcements from DeepSeek, Kimi or Zhipu; Tencent's Hy4 was covered on 7 Dec. No new Victorian Department of Education or VCAA guidance on AI. @OpenAI, @ChatGPTapp and @AnthropicAI posted nothing notable beyond reposts and replies. The Wharton study is from schools in Turkey; the TAFE claim is one student's account that TAFE NSW didn't confirm; Canva, Meta and Alibaba cost and benchmark figures are the companies' own.","zh":"时间窗口内，OpenAI、Anthropic 和 xAI 没有发布新的前沿模型；OpenAI 12 月 8 日发布的是客户案例（Millennium、Perplexity），关于 GPT 6.3 和 Grok 4.8 发布日期的未证实传闻我们没有收录。有报道称 Claude Tag 在 Slack 上已正式发布，但 Anthropic 官方页面仍标为测试版，说法不一，本期未收录。DeepSeek、Kimi 和智谱没有新模型公告；腾讯 Hy4 已在 12 月 7 日报道。维州教育部和 VCAA 没有新的 AI 指引。@OpenAI、@ChatGPTapp 和 @AnthropicAI 除转发和回复外没有值得一提的发帖。沃顿研究的样本来自土耳其学校；TAFE 事件是一名学员的说法，TAFE NSW 未予证实；Canva、Meta 和阿里的成本与评测数据均为公司自报。"}],"sources":[],"t":{"en":366.6,"zh":374.87}}],"audio":{"en":{"src":"audio/radio-en.mp3","dur":390.583},"zh":{"src":"audio/radio-zh.mp3","dur":398.785}}}</script><!--DATA-END-->
+<script>
+(function(){
+"use strict";
+var D=JSON.parse(document.getElementById("brief-data").textContent),M=D.meta||{},root=document.documentElement,$=function(i){return document.getElementById(i)};
+var P=(M.storage||"brief")+"-";
+function get(k){try{return localStorage.getItem(P+k)}catch(e){return null}}
+function set(k,v){try{localStorage.setItem(P+k,v)}catch(e){}}
+function I(n){return '<svg class="ic" aria-hidden="true"><use href="#i-'+n+'"/></svg>'}
+function T(zh,en){return '<span class="zh" lang="zh-CN">'+zh+'</span><span class="en" lang="en">'+en+'</span>'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function B(v){if(v==null)return "";if(typeof v==="string")return "<span>"+v+"</span>";return T(v.zh,v.en)}   /* values are trusted HTML */
+function plain(v,l){return String(typeof v==="string"?v:v[l]).replace(/<[^>]+>/g,"")}
+function fmt(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+":"+("0"+t%60).slice(-2)}
+
+/* ---- reading settings ---- */
+var sizes=[15,17,19,21,23],size=1,s0=parseInt(get("size"),10);if(s0>=0&&s0<5)size=s0;
+function applySize(){root.style.setProperty("--fs",sizes[size]+"px");$("minus").disabled=size===0;$("plus").disabled=size===4;set("size",size);head()}
+$("minus").onclick=function(){size=Math.max(0,size-1);applySize()};
+$("plus").onclick=function(){size=Math.min(4,size+1);applySize()};
+var mq=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)"),theme=get("theme")||(mq&&mq.matches?"dark":"light");
+function applyTheme(){root.setAttribute("data-theme",theme);$("theme").innerHTML=I(theme==="dark"?"sun":"moon")}
+$("theme").onclick=function(){theme=theme==="dark"?"light":"dark";set("theme",theme);applyTheme()};
+if(mq&&mq.addEventListener)mq.addEventListener("change",function(e){if(!get("theme")){theme=e.matches?"dark":"light";applyTheme()}});
+var lang=get("lang")==="en"?"en":"zh";
+function applyLang(){root.setAttribute("data-lang",lang);root.lang=lang==="zh"?"zh-CN":"en"}
+
+/* ---- iOS Safari floating toolbar: keep the bottom clear ---- */
+var ua=navigator.userAgent||"",isIOS=/iP(hone|ad|od)/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),
+    isWX=/MicroMessenger/i.test(ua),standalone=navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+function setChrome(){var vv=window.visualViewport,b=0;
+  if(vv){b=Math.round(innerHeight-(vv.height+vv.offsetTop));if(b<0)b=0;if(b>120)b=0}
+  if(b<8&&isIOS&&!standalone)b=isWX?48:90;
+  root.style.setProperty("--chrome-b",b+"px")}
+setChrome();addEventListener("resize",setChrome);addEventListener("orientationchange",setChrome);
+if(window.visualViewport){visualViewport.addEventListener("resize",setChrome);visualViewport.addEventListener("scroll",setChrome)}
+function head(){var h=$("top").offsetHeight;if(h)root.style.setProperty("--hh",h+"px")}
+addEventListener("resize",head);
+
+/* ---- content ---- */
+var GROUPS=[
+ {id:"companies",ic:"building",tone:"",zh:"AI 大公司",en:"Major AI companies"},
+ {id:"china",ic:"globe",tone:"o",zh:"中国 AI",en:"Chinese AI"},
+ {id:"education",ic:"cap",tone:"",zh:"AI 与教育",en:"AI in education"},
+ {id:"onx",ic:"chat",tone:"o",zh:"X 上的动态",en:"On X"},
+ {id:"concept",ic:"spark",tone:"",zh:"AI 小白概念课",en:"AI concept of the day"},
+ {id:"notes",ic:"info",tone:"",zh:"说明",en:"Notes"}];
+var G={};GROUPS.forEach(function(g){G[g.id]=g});
+var secs=(D.sections||[]).map(function(s,i){s.group=G[s.group]?s.group:"companies";s.n=i;return s});
+var order=[];GROUPS.forEach(function(g){secs.forEach(function(s){if(s.group===g.id)order.push(s)})});
+order.forEach(function(s,i){s.no=i+1});
+var A=D.audio||null,hasAudio=!!A;
+
+function sources(list){if(!list||!list.length)return "";
+ return list.map(function(x){return '<a class="chip" href="'+esc(x.href)+'" target="_blank" rel="noopener">'+I("link")+'<span>'+B(x.label)+'</span></a>'}).join("")}
+function row(r){var inner=(r.lead?'<div class="date">'+B(r.lead)+'</div>':'')+'<div class="grow">'+B(r.text)+'</div>'+(r.value?'<div class="bignum">'+esc(r.value)+'</div>':'');
+ return '<li>'+(r.href?'<a class="row" href="'+esc(r.href)+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="row">'+inner+'</div>')+'</li>'}
+function story(s){var g=G[s.group],o=[];
+ o.push('<article class="card story" id="'+esc(s.id)+'" data-group="'+s.group+'">');
+ if(s.kicker)o.push('<span class="tag '+(g.tone==="o"?"orange":"blue")+'">'+I(g.ic)+B(s.kicker)+'</span>');
+ o.push('<h3>'+B(s.title)+'</h3>');
+ if(s.photo)o.push('<figure><img src="'+esc(s.photo.src)+'" alt="'+esc(plain(s.photo.alt||"",lang))+'" loading="lazy">'+(s.photo.credit?'<figcaption>'+s.photo.credit+'</figcaption>':'')+'</figure>');
+ if(s.dek)o.push('<p class="dek">'+B(s.dek)+'</p>');
+ if(s.stat)o.push('<div class="stat"><b>'+esc(s.stat.value)+'</b><span>'+B(s.stat.label)+'</span></div>');
+ if(s.quote)o.push('<blockquote>'+B(s.quote)+'</blockquote>');
+ (s.paras||[]).forEach(function(p){o.push('<p>'+B(p)+'</p>')});
+ if(s.bullets&&s.bullets.length)o.push('<ul class="bul">'+s.bullets.map(function(b){return '<li><span>'+B(b)+'</span></li>'}).join("")+'</ul>');
+ if(s.rows&&s.rows.length)o.push('<ul class="list">'+s.rows.map(row).join("")+'</ul>');
+ (s.items||[]).forEach(function(it){o.push('<div class="item">'+(it.head?'<h4>'+I("chat")+B(it.head)+'</h4>':'')+(it.paras||[]).map(function(p){return '<p>'+B(p)+'</p>'}).join("")+(it.sources&&it.sources.length?'<div class="foot">'+sources(it.sources)+'</div>':'')+'</div>')});
+ if(s.note)o.push('<div class="note">'+I("info")+'<p>'+B(s.note)+'</p></div>');
+ var src=sources(s.sources),ls=hasAudio&&s.t?'<button type="button" class="listen" data-id="'+esc(s.id)+'" aria-pressed="false"></button>':'';
+ if(src||ls)o.push('<div class="foot">'+ls+src+'</div>');
+ o.push('</article>');return o.join("")}
+
+function render(){
+ var h=[],n=secs.length,o=[];
+ h.push('<section class="view" style="display:flex;flex-direction:column;gap:16px">');
+ if(M.eyebrow)h.push('<span class="tag blue" style="align-self:flex-start">'+I("spark")+B(M.eyebrow)+'</span>');
+ h.push('<h1 id="h1" tabindex="-1">'+B(M.title)+'</h1>');
+ h.push('<p class="byline">'+T("由 JCAI Studio 精选整理","Curated by JCAI Studio")+'</p>');
+ var props=[[I("calendar")+T("日期","Date"),B(M.dateline)],[I("spark")+T("出品","Studio"),T("JCAI Studio","JCAI Studio")],[I("news")+T("内容","Stories"),T(n+" 条",n+" stories")]];
+ if(hasAudio)props.push([I("headphones")+T("音频","Audio"),'<span class="zh">中文 '+fmt(A.zh.dur)+'</span><span class="en">English '+fmt(A.en.dur)+'</span>']);
+ h.push('<div class="props">'+props.map(function(r){return '<div><b>'+r[0]+'</b><span>'+r[1]+'</span></div>'}).join("")+'</div>');
+ if(M.lede)h.push('<div class="callout"><span class="dot" aria-hidden="true"></span><p>'+B(M.lede)+'</p></div>');
+ if(M.image&&M.image.src)h.push('<figure style="margin:0"><img src="'+esc(M.image.src)+'" alt="'+esc(plain(M.image.alt||"",lang))+'" style="display:block;width:100%;height:auto;border-radius:10px">'+(M.image.credit?'<figcaption class="small mut">'+M.image.credit+'</figcaption>':'')+'</figure>');
+ h.push('</section>');
+ /* contents */
+ h.push('<section id="toc" class="group"><h2 class="head"><span class="badge o">'+I("grid")+'</span>'+T("本期目录","In this issue")+'</h2><ol class="list toc">'+order.map(function(s){var g=G[s.group];
+  return '<li><a class="row" href="#'+esc(s.id)+'" data-go="'+esc(s.id)+'"><span class="badge '+g.tone+'">'+I(g.ic)+'</span><div class="grow"><h3>'+B(s.title)+'</h3><p class="n">'+B(g)+'</p></div></a></li>'}).join("")+'</ol></section>');
+ /* tabs */
+ var present=GROUPS.filter(function(g){return g.id!=="notes"&&secs.some(function(s){return s.group===g.id})});
+ h.push('<nav class="tabs" id="tabs" aria-label="栏目 Sections"><button type="button" data-f="all" aria-pressed="true">'+T("全部","All")+'</button>'+present.map(function(g){return '<button type="button" data-f="'+g.id+'" aria-pressed="false">'+B(g)+'</button>'}).join("")+'</nav>');
+ /* stories */
+ h.push('<div id="stories">');
+ GROUPS.forEach(function(g){var list=secs.filter(function(s){return s.group===g.id});if(!list.length)return;
+  h.push('<section class="group" id="g-'+g.id+'" data-group="'+g.id+'"><h2 class="head"><span class="badge '+g.tone+'">'+I(g.ic)+'</span>'+B(g)+'</h2>'+list.map(story).join("")+'</section>')});
+ h.push('</div>');
+ /* about */
+ var foot=(M.footer||[]).map(function(p){return '<p>'+B(p)+'</p>'}).join("");
+ h.push('<section class="group" id="about"><h2 class="head"><span class="badge o">'+I("info")+'</span>'+T("关于本简报","About")+'</h2><div class="card about">'+
+  '<p class="head"><span class="badge o">'+I("spark")+'</span><span class="grow">'+T("由 JCAI Studio 精选整理。每日 AI 新闻，中英双语，可阅读也可收听。","Curated by JCAI Studio. Daily AI news, in Chinese and English, to read or to hear.")+'</span></p>'+
+  '<p class="head"><span class="badge">'+I("news")+'</span><span class="grow">'+T("本简报由 AI 协助搜集并摘写，内容整理自公开来源，难免有疏漏或变动。非官方刊物。","Compiled and summarised with AI assistance from public sources, so details may be incomplete or change. An unofficial publication.")+'</span></p>'+
+  '<p class="head"><span class="badge o">'+I("link")+'</span><span class="grow">'+T("每条都附有来源链接，请点开来源核实。","Every story links to its source. Please check there to confirm.")+'</span></p>'+
+  (hasAudio?'<p class="head"><span class="badge">'+I("headphones")+'</span><span class="grow">'+T("每种语言各有一段完整语音播报，点“听这段”可直接跳到对应新闻。","Each language has one full audio briefing. Tap Listen on a story to jump to it.")+'</span></p>':'')+
+  '</div>'+(foot?'<footer>'+foot+'</footer>':'<footer></footer>')+
+  ((M.links&&M.links.length)?'<div class="actions">'+M.links.map(function(l){return '<a class="btn" href="'+esc(l.href)+'">'+I("archive")+B(l.label)+'</a>'}).join("")+'</div>':'<div class="actions"><a class="btn" href="../">'+I("archive")+T("全部简报","All briefings")+'</a></div>')+'</section>');
+ $("main").innerHTML=h.join("");
+ var f=document.querySelector("#about footer");
+ if(f&&f.textContent.indexOf("JCAI Studio")<0){var cred=document.createElement("p");cred.innerHTML=T("由 JCAI Studio 精选整理","Curated by JCAI Studio");f.appendChild(cred)}
+ if(M.home)$("home").href=M.home;
+}
+
+/* ---- tabs / navigation ---- */
+var filter="all";
+function setFilter(f){filter=f;
+ document.querySelectorAll("#tabs button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.f===f)});
+ document.querySelectorAll("#stories .group").forEach(function(g){g.hidden=!(f==="all"||g.dataset.group===f)})}
+function goto(id,instant){var el=$(id);if(!el)return;
+ if(filter!=="all"&&el.dataset.group!==filter)setFilter("all");
+ head();el.scrollIntoView({behavior:instant?"auto":"smooth",block:"start"});
+ try{history.replaceState(null,"","#"+id)}catch(e){}}
+document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-go]");
+ if(t&&e.button===0){e.preventDefault();goto(t.dataset.go)}
+ var tb=e.target.closest&&e.target.closest("#tabs button");if(tb){setFilter(tb.dataset.f);var st=$("tabs");window.scrollTo({top:st.getBoundingClientRect().top+scrollY-$("top").offsetHeight-4})}
+ var ls=e.target.closest&&e.target.closest(".listen");if(ls)listen(ls.dataset.id)});
+$("fab").onclick=function(){var t=$("toc");head();t.scrollIntoView({behavior:"smooth",block:"start"})};
+
+/* ---- audio: one element, one mini player ---- */
+var au=$("au"),rates=[1,1.25,1.5],ri=Math.max(0,rates.indexOf(parseFloat(get("rate")||"1"))),playing=false,pos=0,loadedLang=null,curId=null;
+function setRate(){au.playbackRate=rates[ri];au.defaultPlaybackRate=rates[ri];if("preservesPitch" in au)au.preservesPitch=true;else if("webkitPreservesPitch" in au)au.webkitPreservesPitch=true}
+function dur(){return au.duration&&isFinite(au.duration)&&loadedLang===lang?au.duration:A[lang].dur}
+function now(){return loadedLang===lang&&au.readyState>0?au.currentTime:pos}
+function tList(l){return secs.filter(function(s){return s.t&&typeof s.t[l]==="number"}).sort(function(a,b){return a.t[l]-b.t[l]})}
+function secAt(l,t){var cur=null;tList(l).forEach(function(s){if(t>=s.t[l]-0.3)cur=s});return cur}
+function load(at,play){
+ if(loadedLang!==lang||!au.getAttribute("src")){loadedLang=lang;au.src=A[lang].src}
+ pos=at;setRate();
+ var seek=function(){try{au.currentTime=at}catch(e){}};
+ if(au.readyState>0)seek();else au.addEventListener("loadedmetadata",seek,{once:true});
+ if(play){var p=au.play();if(p&&p.catch)p.catch(function(){playing=false;ui()});playing=true}
+ ui()}
+function toggle(){if(!hasAudio)return;
+ if(playing){au.pause();playing=false;pos=au.currentTime;ui()}else load(now(),true)}
+function listen(id){var s=secs.filter(function(x){return x.id===id})[0];if(!s||!s.t)return;
+ if(curId===id&&playing){au.pause();playing=false;pos=au.currentTime;ui();return}
+ curId=id;load(s.t[lang],true)}
+$("mplay").onclick=toggle;
+$("mrate").onclick=function(){ri=(ri+1)%rates.length;set("rate",rates[ri]);setRate();ui()};
+if(hasAudio){
+ au.addEventListener("timeupdate",function(){if(loadedLang===lang)pos=au.currentTime;ui()});
+ au.addEventListener("ended",function(){playing=false;pos=0;curId=null;try{au.currentTime=0}catch(e){}ui()});
+ au.addEventListener("pause",function(){if(!au.ended&&playing&&au.readyState>0&&!au.seeking){playing=false;ui()}});
+ au.addEventListener("play",function(){playing=true;ui()});
+ au.addEventListener("error",function(){playing=false;ui()});
+}
+function ui(){
+ if(!hasAudio){$("mini").hidden=true;return}
+ $("mini").hidden=false;
+ var t=now(),sc=secAt(lang,t);
+ $("mplay").innerHTML=I(playing?"pause":"play");$("mplay").setAttribute("aria-label",playing?"暂停 Pause":"播放 Play");
+ $("mtime").textContent=fmt(t)+" / "+fmt(dur());
+ $("mrate").textContent=rates[ri]+"×";
+ var ti=$("mtitle");if(sc&&(playing||t>1)){ti.innerHTML=B(sc.title);ti.dataset.go=sc.id;ti.href="#"+sc.id}else{ti.innerHTML=B(M.title);delete ti.dataset.go;ti.href="#toc"}
+ document.querySelectorAll(".listen").forEach(function(b){var on=playing&&curId===b.dataset.id;b.setAttribute("aria-pressed",on);
+  b.innerHTML=I(on?"pause":"headphones")+(on?T("暂停","Pause"):T("听这段","Listen"))});
+ }
+$("lang").onclick=function(){
+ var old=lang,t=now(),was=playing,sc=secAt(old,t);
+ lang=lang==="zh"?"en":"zh";set("lang",lang);applyLang();
+ if(hasAudio&&(was||t>1)){
+  var nt=sc?sc.t[lang]+Math.max(0,t-sc.t[old]):Math.min(A[lang].dur,t/A[old].dur*A[lang].dur);
+  nt=Math.min(nt,A[lang].dur-0.5);
+  if(was){au.pause();loadedLang=null;au.removeAttribute("src");load(nt,true)}
+  else{loadedLang=null;au.removeAttribute("src");pos=nt;ui()}
+ }else ui();
+ head()};
+$("mtitle").addEventListener("click",function(e){if(!this.dataset.go){e.preventDefault();goto("toc")}});
+
+/* ---- scroll: progress bar + floating contents button ---- */
+function onScroll(){var d=document.documentElement,max=d.scrollHeight-innerHeight,p=max>0?Math.min(1,Math.max(0,scrollY/max)):0;
+ $("prog").firstChild.style.width=(p*100)+"%";
+ var toc=$("toc");$("fab").classList.toggle("show",!!toc&&toc.getBoundingClientRect().bottom<0)}
+addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onScroll);
+
+applyLang();applyTheme();render();applySize();ui();setFilter("all");onScroll();head();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(head);
+var hs=location.hash.slice(1);if(hs&&$(hs))setTimeout(function(){goto(hs,true)},60);
+})();
+</script>
+</body>
+</html>
