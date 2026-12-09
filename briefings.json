@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-10",
+   "href": "2026-12-10/briefing.html",
+   "summary": {
+    "en": "Google rolls out its Gemini agent to businesses worldwide, with \"minis\" helper agents and Claude models inside, though not yet for Workspace for Education. Also: Claude's Explore page and an AI-assisted dwarf planet find, ChatGPT's dotmail, a UK probe into Meta's WhatsApp rules, Alibaba's new enterprise AI division, MiniMax in CAICT's global top ten, DeepSeek's robotics bets, NSW's smart-glasses ban, England's AI photo rules for nurseries and Maryland's ban on AI grading.",
+    "zh": "谷歌向全球企业推出 Gemini 智能体，附带 minis 小助手并可选用 Claude 模型，但暂不含 Workspace 教育版。 另外：Claude 上线“探索”页面并助力发现矮行星候选天体、ChatGPT 推出 dotmail、英国调查 Meta 的 WhatsApp 规则、阿里成立企业 AI 事业部、MiniMax 跻身信通院全球前十、DeepSeek 押注机器人，以及新州禁用智能眼镜、英国幼教 AI 照片规定、马里兰州禁止 AI 打分。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-09",
    "href": "2026-12-09/briefing.html",
    "summary": {
