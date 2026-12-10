@@ -1,0 +1,839 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Friday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周五版"
+    },
+    "dateline": {
+      "en": "Friday 11 December 2026",
+      "zh": "2026年12月11日 星期五"
+    },
+    "lede": {
+      "en": "<b>Time names Anthropic's Dario Amodei its 2026 Person of the Year, as Anthropic shares what nearly half a million people want from AI.</b> Also: Claude Duet opens in 150+ countries, OpenAI measures the power and water behind a ChatGPT question, Google's Gemini Transcribe, Meta's Muse for Australian small businesses, Microsoft's MAI Code 2.1, a reported DeepSeek listing, Xiaomi's looped model, China Telecom's home-grown Xing4.1, Catalonia's AI prompt logs for senior students, Ireland's new school AI guidance and Australian research on how students draw AI lines.",
+      "zh": "<b>《时代》周刊评 Anthropic CEO 阿莫代伊为 2026 年度人物，Anthropic 同日公布近 50 万人对 AI 的期望。</b>另外：Claude Duet 向 150 多个国家开放，OpenAI 测算 ChatGPT 每次问答的用电用水，谷歌推出 Gemini Transcribe，Meta 的 Muse 小企业版登陆澳洲，微软 MAI Code 2.1，DeepSeek 据报考虑上市，小米循环模型，中国电信全国产 Xing4.1，加泰罗尼亚要求高中生记录 AI 提示词，爱尔兰新版学校 AI 指引，以及澳洲关于学生如何把握 AI 分寸的研究。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Friday 11 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 11 日星期五 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "time-amodei",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · Anthropic · People",
+        "zh": "头条 · Anthropic · 人物"
+      },
+      "title": {
+        "en": "Time names Anthropic's Dario Amodei its 2026 Person of the Year; Anthropic shares what nearly half a million people want from AI",
+        "zh": "《时代》周刊评 Anthropic CEO 阿莫代伊为 2026 年度人物；Anthropic 公布近 50 万人对 AI 的期望"
+      },
+      "paras": [
+        {
+          "en": "<i>Time</i> named Anthropic co-founder and CEO <b>Dario Amodei</b> its 2026 Person of the Year (10 Dec, US time), \"for pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-defining race\". Editor-in-chief Sam Jacobs also wrote that many worry AI's gains \"will be shared only by the few\".",
+          "zh": "《时代》周刊（美国时间 12 月 10 日）把 Anthropic 联合创始人兼 CEO <b>达里奥·阿莫代伊</b>评为 2026 年度人物，理由是他“开创了一种新的智能，讲出了这个新时代的希望与风险，并领跑一场定义时代的竞赛”。主编 Sam Jacobs 也写道，许多人担心 AI 带来的好处“只会被少数人分享”。"
+        },
+        {
+          "en": "The same day, Anthropic published <b>\"Your thoughts on AI\"</b>: in October it interviewed <b>490,074 people</b> in 180 countries and is releasing 187,098 transcripts with permission. Globally the top ask was <b>safer AI</b>; in lower-income countries it was <b>better access</b> (people in sub-Saharan Africa were four times as likely as North Americans to say AI costs too much). Jobs, friendships and the arts topped what people want AI to leave alone, and <b>education</b>, work and government topped what they want it to reshape, from more personalised teaching to students learning to think for themselves.",
+          "zh": "同一天，Anthropic 发布<b>《你对 AI 的看法》</b>：10 月在 180 个国家采访了 <b>490,074 人</b>，并在获得许可后公开 187,098 份访谈记录。全球呼声最高的是<b>更安全的 AI</b>；低收入国家最想要的则是<b>用得上、用得起</b>（撒哈拉以南非洲受访者说 AI 太贵的比例是北美的四倍）。大家最不希望 AI 改变的是工作、友谊和艺术；最希望 AI 改变的是<b>教育</b>、工作和政府服务，包括更个性化的教学，也包括让学生学会独立思考。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "TIME",
+            "zh": "《时代》周刊"
+          },
+          "href": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+        },
+        {
+          "label": {
+            "en": "ABC News",
+            "zh": "ABC 新闻"
+          },
+          "href": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216"
+        },
+        {
+          "label": {
+            "en": "Anthropic: Your thoughts on AI",
+            "zh": "Anthropic：你对 AI 的看法"
+          },
+          "href": "https://institute.anthropic.com/your-thoughts-on-ai/"
+        }
+      ],
+      "t": {
+        "en": 54.84,
+        "zh": 50.03
+      }
+    },
+    {
+      "id": "duet",
+      "group": "companies",
+      "kicker": {
+        "en": "Anthropic · Agents",
+        "zh": "Anthropic · 智能体"
+      },
+      "title": {
+        "en": "Claude Duet leaves research preview: a proactive work agent for paid plans in 150+ countries, no waitlist",
+        "zh": "Claude Duet 结束研究预览：主动型工作智能体向 150 多个国家的付费用户开放，无需排队"
+      },
+      "paras": [
+        {
+          "en": "<b>Claude Duet</b> checks connected tools such as email and calendar and picks up tasks without waiting to be asked. From 10 Dec (US time) it's open with no waitlist on <b>Pro, Max, Ultra and Team</b> plans in more than 150 countries; the EEA, UK and Switzerland are next. It runs on its own cloud computer, so your device doesn't need to stay on.",
+          "zh": "<b>Claude Duet</b> 会自己查看邮箱、日历等已连接的工具，不等你开口就把任务接过去。从（美国时间）12 月 10 日起，<b>Pro、Max、Ultra 和团队版</b>用户在 150 多个国家可直接使用，无需排队；欧洲经济区、英国和瑞士将是下一批。它在自己的云端电脑上运行，你的设备不用一直开着。"
+        },
+        {
+          "en": "Anthropic says Duet now finishes more steps before handing work back and asks for approval about a third less often. You can set standing permissions for routine actions, but it still asks before <b>payments and deletions</b>; you can watch or take over its browser in a Tasks tab. Claude also launched a single <b>changelog</b> page for the apps, Claude Code and the developer platform, with filters and RSS.",
+          "zh": "Anthropic 表示，Duet 现在会先完成更多步骤再交回成果，请求批准的次数减少约三分之一。你可以给日常操作设置长期许可，但<b>付款和删除</b>前它仍会询问；在“任务”标签里还能看它的浏览器操作、随时接手。Claude 同时推出统一的<b>更新日志</b>页面，涵盖各个应用、Claude Code 和开发者平台，可筛选、可 RSS 订阅。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Claude changelog",
+          "href": "https://claude.com/changelog"
+        },
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/"
+        }
+      ],
+      "t": {
+        "en": 91.69,
+        "zh": 81.3
+      }
+    },
+    {
+      "id": "openai-energy",
+      "group": "companies",
+      "kicker": {
+        "en": "OpenAI · Energy · Agents",
+        "zh": "OpenAI · 能耗 · 智能体"
+      },
+      "title": {
+        "en": "OpenAI measures the power and water behind a ChatGPT question: about 0.33 watt-hours for a typical query",
+        "zh": "OpenAI 测算 ChatGPT 每次问答的用电用水：典型问题约 0.33 瓦时"
+      },
+      "paras": [
+        {
+          "en": "OpenAI published (9 Dec, US time) a technical report on the electricity, water and emissions of answering ChatGPT and Codex queries in July 2026, based on real requests and data-centre records. A <b>median (typical) query</b> used <b>0.33 Wh</b> (about 15 seconds of TV) and <b>0.002 mL</b> of water at the data centre, a drop the size of a sesame seed. The <b>average</b> is far higher, <b>2.9 Wh</b> and 0.97 mL, because a small share of long, demanding jobs (such as big Codex tasks) use much more. Counting water used to generate the electricity (US sites only) adds 0.91 mL for a median query.",
+          "zh": "OpenAI（美国时间 12 月 9 日）发布技术报告，根据真实请求和数据中心记录，测算 2026 年 7 月 ChatGPT 和 Codex 回答问题所用的电、水和排放。<b>中位数（典型）问题</b>用电约 <b>0.33 瓦时</b>（相当于电视开 15 秒），数据中心用水 <b>0.002 毫升</b>，只有芝麻粒大小的一滴。<b>平均值</b>则高得多，约 <b>2.9 瓦时</b>和 0.97 毫升，因为少数又长又重的任务（比如大型 Codex 任务）耗能很多。若把发电所用的水算进去（仅限美国站点），典型问题还要再加 0.91 毫升。"
+        },
+        {
+          "en": "OpenAI lists what the study leaves out: it covers just over a quarter of its inference capacity, one month only, and excludes <b>training</b>, API traffic, building data centres and making chips. Separately, Dots lead Samir Ahmed said OpenAI is testing <b>outbound phone calls</b> by dots for a small group of users, with each dot identifying itself as an AI on every call.",
+          "zh": "OpenAI 也列出了研究的局限：只覆盖略多于四分之一的推理算力，只统计一个月，且不包括<b>模型训练</b>、API 流量、数据中心建设和芯片制造。另外，Dots 负责人 Samir Ahmed 表示，OpenAI 正让一小部分用户试用 dot <b>替人拨打电话</b>，每次通话 dot 都会表明自己是 AI。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "OpenAI: water and electricity",
+            "zh": "OpenAI：用水与用电"
+          },
+          "href": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        },
+        {
+          "label": {
+            "en": "OpenAI technical report (PDF)",
+            "zh": "OpenAI 技术报告（PDF）"
+          },
+          "href": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+        },
+        {
+          "label": {
+            "en": "Quartz: dots phone calls",
+            "zh": "Quartz：dot 打电话"
+          },
+          "href": "https://qz.com/openai-testing-outbound-phone-calls-chatgpt-dots-121026"
+        }
+      ],
+      "t": {
+        "en": 120.56,
+        "zh": 110.78
+      }
+    },
+    {
+      "id": "gemini-transcribe",
+      "group": "companies",
+      "kicker": {
+        "en": "Google · Speech · Chrome",
+        "zh": "谷歌 · 语音 · Chrome"
+      },
+      "title": {
+        "en": "Google launches Gemini Transcribe models for long recordings and live calls; Chrome's Gemini builds skills by chat",
+        "zh": "谷歌推出 Gemini Transcribe 语音转写模型，可处理长录音和实时通话；Chrome 里的 Gemini 可聊天创建技能"
+      },
+      "paras": [
+        {
+          "en": "<b>Gemini Transcribe 1</b> handles recordings up to <b>eight hours</b> with word-level timestamps and up to eight speakers (on recordings under 15 minutes); <b>Gemini Transcribe Live 1</b> streams in <b>88 languages</b> and copes better with noisy phone calls. Both take up to 1,000 custom terms (handy for names and specialist words). They're in the Gemini API and AI Studio now, in the Gemini app, and powering <b>YouTube automatic captions</b>.",
+          "zh": "<b>Gemini Transcribe 1</b> 能处理长达<b>八小时</b>的录音，提供逐词时间戳，15 分钟以内的录音可区分最多八位说话人；<b>Gemini Transcribe Live 1</b> 支持 <b>88 种语言</b>实时转写，嘈杂电话也更听得清。两者都能添加最多 1,000 个自定义词汇（适合人名和专业术语）。现已在 Gemini API 和 AI Studio、Gemini 应用中提供，并用于 <b>YouTube 自动字幕</b>。"
+        },
+        {
+          "en": "Gemini in Chrome's <b>skills</b> can now include reference files (a style guide, say), can be built by chatting with Gemini, and can apply automatically when relevant; skills are scanned by VirusTotal before saving. Google also added more connected apps and three <b>Gemini app plugins</b> (productivity, travel, business), open to users <b>18 and over</b>.",
+          "zh": "Chrome 里 Gemini 的<b>技能</b>现在可以附带参考文件（比如写作风格指南），可以通过和 Gemini 聊天来创建，并会在合适时自动启用；保存前会经过 VirusTotal 安全扫描。谷歌还新增了一批可连接的应用，以及三个 <b>Gemini 应用插件</b>（效率、旅行、商务），仅面向 <b>18 岁及以上</b>用户。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Google: Gemini Transcribe",
+            "zh": "谷歌：Gemini Transcribe"
+          },
+          "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        },
+        {
+          "label": {
+            "en": "Google: Chrome skills",
+            "zh": "谷歌：Chrome 技能"
+          },
+          "href": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+        },
+        {
+          "label": {
+            "en": "Workspace Updates: plugins",
+            "zh": "Workspace 更新：插件"
+          },
+          "href": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+        }
+      ],
+      "t": {
+        "en": 160.23,
+        "zh": 145.45
+      }
+    },
+    {
+      "id": "muse-au",
+      "group": "companies",
+      "kicker": {
+        "en": "Meta · Australia · Small business",
+        "zh": "Meta · 澳大利亚 · 小企业"
+      },
+      "title": {
+        "en": "Meta launches Muse for Small Business in Australia, with Xero, Canva and HubSpot connectors",
+        "zh": "Meta 在澳大利亚推出 Muse 小企业版，可连接 Xero、Canva、HubSpot"
+      },
+      "paras": [
+        {
+          "en": "Australian business owners can now connect <b>Xero, Adobe, Hootsuite, HubSpot, Gusto and Zendesk</b>, alongside Shopify, Canva and Google Workspace, plus their Instagram professional account, Facebook Pages and Meta ad accounts in one step. Muse can surface comments worth answering and draft replies, plan Facebook posts, explain audience insights and flag which ads need attention. Meta says Muse <b>asks for approval before it publishes, sends or spends</b>. It's free to start; features vary by market and account.",
+          "zh": "澳大利亚商家现在可以连接 <b>Xero、Adobe、Hootsuite、HubSpot、Gusto 和 Zendesk</b>，以及原有的 Shopify、Canva 和 Google Workspace，还能一步连上 Instagram 专业账号、Facebook 主页和 Meta 广告账户。Muse 能找出值得回复的评论并起草回复、规划 Facebook 帖子、解读粉丝数据，并指出哪些广告需要调整。Meta 表示，Muse <b>在发布、发送或花钱之前都会先请你批准</b>。可免费开始使用，功能因市场和账户而异。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Meta Newsroom",
+            "zh": "Meta 新闻中心"
+          },
+          "href": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
+        }
+      ],
+      "t": {
+        "en": 188.08,
+        "zh": 170.59
+      }
+    },
+    {
+      "id": "mai-code",
+      "group": "companies",
+      "kicker": {
+        "en": "Microsoft · Coding",
+        "zh": "微软 · 编程"
+      },
+      "title": {
+        "en": "Microsoft's MAI Code 2.1 matches GPT-6.2 Astra on a coding-agent index at about a tenth of the cost",
+        "zh": "微软 MAI Code 2.1 在编程智能体榜单上追平 GPT-6.2 Astra，成本约为十分之一"
+      },
+      "paras": [
+        {
+          "en": "Microsoft AI's in-house <b>MAI Code 2.1</b> scored 53 on Artificial Analysis's Coding Agent Index inside GitHub Copilot CLI (up from 39 for MAI Code 2), level with GPT-6.2 Astra in Codex but behind Gemini 4 Neon, Claude Fable 5.2 and Claude Opus 5.5, at roughly <b>US$0.52 per task</b> on promotional pricing. A wider developer release has no date yet. The GitHub Copilot app can also now open, create and edit <b>Word, Excel and PowerPoint</b> files in public preview (editing on your behalf needs a Microsoft 365 Copilot licence).",
+          "zh": "微软 AI 自研的 <b>MAI Code 2.1</b> 在 GitHub Copilot CLI 中运行，在 Artificial Analysis 编程智能体指数上得 53 分（MAI Code 2 为 39 分），与 Codex 中的 GPT-6.2 Astra 持平，但落后于 Gemini 4 Neon、Claude Fable 5.2 和 Claude Opus 5.5；按促销价每个任务约 <b>0.52 美元</b>。面向开发者的更大范围发布尚无日期。GitHub Copilot 应用还能打开、创建和编辑 <b>Word、Excel 和 PowerPoint</b> 文件（公开预览；让 Copilot 代为编辑需要 Microsoft 365 Copilot 许可）。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Neowin: MAI Code 2.1",
+          "href": "https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-62-astras-performance-at-a-fraction-of-the-cost/"
+        },
+        {
+          "label": "Neowin: Copilot + Office",
+          "href": "https://www.neowin.net/news/github-copilot-app-can-now-create-and-edit-word-excel-and-powerpoint-files/"
+        }
+      ],
+      "t": {
+        "en": 207.29,
+        "zh": 189.27
+      }
+    },
+    {
+      "id": "deepseek-ipo",
+      "group": "china",
+      "kicker": {
+        "en": "DeepSeek · Markets",
+        "zh": "DeepSeek · 资本市场"
+      },
+      "title": {
+        "en": "DeepSeek weighs a Shanghai listing at about US$250 billion, Reuters reports",
+        "zh": "路透社：DeepSeek 考虑以约 2,500 亿美元估值在上海上市"
+      },
+      "paras": [
+        {
+          "en": "According to a Reuters exclusive citing people familiar with the matter (10 Dec), DeepSeek is weighing a valuation of about <b>US$250 billion</b> for a planned listing on Shanghai's <b>STAR Market</b>, aiming to file by early February with a listing possibly in mid-2027. That's well above its October valuation of more than 600 billion yuan (about US$90 billion). The valuation and timetable aren't final, and DeepSeek hasn't announced anything itself.",
+          "zh": "据路透社援引知情人士的独家报道（12 月 10 日），DeepSeek 正考虑以约 <b>2,500 亿美元</b>的估值在上海<b>科创板</b>上市，计划最迟明年 2 月初递交申请，可能在 2027 年年中上市。这远高于其 10 月超过 6,000 亿元人民币（约 900 亿美元）的估值。估值和时间表都未最终确定，DeepSeek 本身也没有发布公告。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Reuters (via Investing.com)",
+            "zh": "路透社（Investing.com 转载）"
+          },
+          "href": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482"
+        },
+        {
+          "label": "SCMP",
+          "href": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo"
+        }
+      ],
+      "t": {
+        "en": 218.31,
+        "zh": 199.81
+      }
+    },
+    {
+      "id": "xiaomi-loop",
+      "group": "china",
+      "kicker": {
+        "en": "Xiaomi · Research",
+        "zh": "小米 · 研究"
+      },
+      "title": {
+        "en": "Xiaomi's MiMo team scales a looped language model, MiMiMo, to 700 billion parameters",
+        "zh": "小米 MiMo 团队把循环语言模型 MiMiMo 扩展到 7,000 亿参数"
+      },
+      "paras": [
+        {
+          "en": "Early on 10 Dec, Xiaomi MiMo lead <b>Luo Fuli</b> shared technical details of <b>MiMiMo</b>, Xiaomi's first in-house <b>looped language model</b>, scaled to 700B parameters on its HySparse2 hybrid sparse architecture. A looped model reuses some layers several times instead of adding more, aiming for better parameter and token efficiency. Luo said more basic research is needed before the open-source MiMo-V3. National Business Daily notes looping is one of this year's busiest frontier directions; Zhipu's GLM-5.4 (late November) also uses a Loop Transformer.",
+          "zh": "12 月 10 日凌晨，小米 MiMo 大模型团队负责人<b>罗福莉</b>公开了小米首个自研<b>循环语言模型 MiMiMo</b> 的技术细节：在 HySparse2 混合稀疏架构上扩展到 7,000 亿参数。循环模型让部分层重复运行几遍，而不是一味加层，以提高参数和 token 的使用效率。罗福莉表示，在 MiMo-V3 开源版发布前还需要更多基础研究。《每日经济新闻》指出，循环深度是今年前沿实验室投入最集中的方向之一；智谱 11 月底上线的 GLM-5.4 也采用了 Loop Transformer 架构。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "National Business Daily",
+            "zh": "每日经济新闻"
+          },
+          "href": "https://www.nbd.com.cn/articles/2026-12-10/4674336.html"
+        },
+        {
+          "label": {
+            "en": "Sina Finance",
+            "zh": "新浪财经"
+          },
+          "href": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfuq9715779.shtml"
+        }
+      ],
+      "t": {
+        "en": 236.84,
+        "zh": 215.38
+      }
+    },
+    {
+      "id": "xing",
+      "group": "china",
+      "kicker": {
+        "en": "China Telecom · Home-grown chips",
+        "zh": "中国电信 · 国产算力"
+      },
+      "title": {
+        "en": "China Telecom releases Xing4.1-Preview, trained end to end on Chinese chips and frameworks",
+        "zh": "中国电信发布星辰大模型 Xing4.1-Preview，芯片、框架、训练全流程国产"
+      },
+      "paras": [
+        {
+          "en": "China Telecom's <b>Xing4.1-Preview</b> is a sparse mixture-of-experts model (285B total, 17B active parameters) trained on <b>domestic chips and a domestic deep-learning framework</b>, aimed at coding and long-running agent tasks, with a <b>1M-token</b> context window. China Telecom cites SuperCLUE's November ranking, where it tied third in agent tasks and came third in coding. Developers can claim 1 billion free tokens on the Tianyi AI platform until 15 Dec.",
+          "zh": "中国电信的 <b>Xing4.1-Preview</b> 是稀疏混合专家（MoE）模型，总参数 2,850 亿、激活参数 170 亿，基于<b>国产芯片和国产深度学习框架</b>完成训练，主打编程和长程智能体任务，支持 <b>100 万 token</b> 上下文。中国电信援引 SuperCLUE 11 月榜单：智能体场景并列第三，代码场景第三。即日起至 12 月 15 日，用户登录天翼 AI 开放平台可领取 10 亿 token 免费体验。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Economic Information Daily (Xinhua)",
+            "zh": "经济参考报（新华社）"
+          },
+          "href": "http://jjckb.xinhuanet.com/20261210/f63be0d89b6b47999b57b9e8155b4a20/c.html"
+        }
+      ],
+      "t": {
+        "en": 256.1,
+        "zh": 233.44
+      }
+    },
+    {
+      "id": "catalonia",
+      "group": "education",
+      "kicker": {
+        "en": "Spain · Catalonia · Policy",
+        "zh": "西班牙 · 加泰罗尼亚 · 政策"
+      },
+      "title": {
+        "en": "Catalonia: parental consent for AI from 14 to 18, and senior research projects must log every prompt",
+        "zh": "加泰罗尼亚：14 至 18 岁学生用 AI 需家长同意，高中研究项目须记录每条提示词"
+      },
+      "paras": [
+        {
+          "en": "Catalonia's education department released two guides (10 Dec). The general one restricts autonomous use of general-purpose AI by <b>under-14s</b>, recommends schools collect <b>parental permission for students aged 14 to 18</b>, bans putting personal data into AI tools, and prohibits \"unacceptable risk\" uses such as <b>inferring students' emotions</b>. AI must never be used to <b>grade</b> students, set criteria or give unsupervised automated feedback.",
+          "zh": "加泰罗尼亚教育厅（12 月 10 日）发布两份指引。通用指引限制 <b>14 岁以下</b>学生自主使用通用 AI，建议学校对 <b>14 至 18 岁学生征得家长授权</b>，禁止把个人数据输入 AI 工具，并禁止“不可接受风险”的用法，例如<b>推断学生情绪</b>。AI 绝不能用于给学生<b>打分</b>、制定评价标准或在无人监督下自动生成反馈。"
+        },
+        {
+          "en": "The second guide covers the <b>Treball de Recerca</b>, the Bachillerato (senior secondary) research project. Students must record <b>every AI tool, each prompt and its purpose</b> in a research notebook or an appendix, form their own ideas before asking AI, verify everything, and keep the final writing, conclusions and oral defence their own.",
+          "zh": "第二份指引针对高中阶段（Bachillerato）的研究项目 <b>Treball de Recerca</b>：学生须在研究笔记或附录中记录<b>用过的每个 AI 工具、每条提示词及用途</b>；先形成自己的想法再问 AI，核实所有信息；最终的写作、结论和口头答辩都必须出自本人。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "El Periódico",
+            "zh": "El Periódico（西班牙）"
+          },
+          "href": "https://www.elperiodico.com/es/sociedad/20261210/catalunya-pide-alumnado-bachillerato-declarar-uso-ia-treball-de-recerca-tr-anexo-137343097"
+        },
+        {
+          "label": {
+            "en": "Europa Press",
+            "zh": "欧洲新闻社"
+          },
+          "href": "https://www.europapress.es/catalunya/noticia-govern-recomienda-pedir-autorizacion-familiar-usar-ia-aula-alumnos-14-18-anos-20261210151340.html"
+        }
+      ],
+      "t": {
+        "en": 268.69,
+        "zh": 246.09
+      }
+    },
+    {
+      "id": "ireland",
+      "group": "education",
+      "kicker": {
+        "en": "Ireland · Guidance",
+        "zh": "爱尔兰 · 指引"
+      },
+      "title": {
+        "en": "Ireland publishes Version 2 of its Guidance on AI in Schools, with a dos-and-don'ts matrix",
+        "zh": "爱尔兰发布第二版《学校 AI 指引》，附“可以做/不要做”对照表"
+      },
+      "paras": [
+        {
+          "en": "Education Minister Hildegarde Naughton released <b>Version 2</b> (10 Dec), building on the October 2025 first edition. It explains the regulatory framework including the <b>EU AI Act</b>, gives school examples separating <b>prohibited</b> from potentially <b>high-risk</b> uses, adds use cases for planning, teaching and school leadership, and introduces a practical <b>Do's and Don'ts matrix</b>. It's a living document to be updated regularly.",
+          "zh": "爱尔兰教育部长 Hildegarde Naughton（12 月 10 日）发布指引<b>第二版</b>，在 2025 年 10 月首版基础上更新。新版介绍了包括<b>欧盟《人工智能法》</b>在内的监管框架，用学校实例区分<b>禁止</b>和可能属于<b>高风险</b>的用法，补充了备课、教学和学校管理的用例，并新增一张实用的<b>“可以做/不要做”对照表</b>。指引将定期更新。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "gov.ie",
+            "zh": "爱尔兰政府网站"
+          },
+          "href": "https://www.gov.ie/en/department-of-education/press-releases/minister-naughton-publishes-updated-guidance-on-ai-in-schools/"
+        }
+      ],
+      "t": {
+        "en": 295.77,
+        "zh": 271.25
+      }
+    },
+    {
+      "id": "au-research",
+      "group": "education",
+      "kicker": {
+        "en": "Australia · Research",
+        "zh": "澳大利亚 · 研究"
+      },
+      "title": {
+        "en": "Australian research: students draw their own AI lines, and children can learn to spot chatbot \"sycophancy\"",
+        "zh": "澳洲研究：学生自有 AI 使用分寸，孩子也能学会识别聊天机器人的“讨好”"
+      },
+      "paras": [
+        {
+          "en": "A <b>CQUniversity</b> study of Creative Media students found they were comfortable using AI to fix technical problems and organise information, but reluctant to let it generate <b>original ideas</b>, judging each use by its purpose, the task and whether they stayed responsible for the work; the authors call this \"conditional legitimacy\" (<i>The Educator</i>, 11 Dec).",
+          "zh": "<b>中央昆士兰大学（CQUniversity）</b>对创意媒体专业学生的研究发现，他们乐于用 AI 解决技术问题、整理信息，但不愿让 AI 生成<b>原创想法</b>；他们会根据用途、任务类型以及自己是否仍对作品负责来判断每一种用法。作者称之为“有条件的正当性”（<i>The Educator</i>，12 月 11 日）。"
+        },
+        {
+          "en": "ACER's <b>Teacher</b> podcast (10 Dec) spoke with QUT's Dr Henry Fraser about a pilot where primary-age children explored <b>AI sycophancy</b>, a chatbot putting agreement ahead of accuracy, using a custom chatbot. The children proved confident at advising peers about chatbots.",
+          "zh": "澳大利亚教育研究委员会（ACER）的 <b>Teacher</b> 播客（12 月 10 日）采访了昆士兰科技大学的 Henry Fraser 博士，介绍一项试点研究：小学阶段的孩子通过一个定制聊天机器人，认识 <b>AI 的“讨好”（sycophancy）</b>，也就是把附和用户放在准确之前。结果显示，孩子们很能自信地给同伴提出使用聊天机器人的建议。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Educator",
+          "href": "https://www.theeducatoronline.com/k12/news/students-favour-ai-that-supports-rather-than-replaces-learning/289451"
+        },
+        {
+          "label": {
+            "en": "Teacher magazine (ACER)",
+            "zh": "Teacher 杂志（ACER）"
+          },
+          "href": "https://www.teachermagazine.com/au_en/articles/the-research-files-episode-116-helping-students-question-ai-what-is-ai-sycophancy-and-why-should-schools-be-aware-of-the-problem"
+        }
+      ],
+      "t": {
+        "en": 308.63,
+        "zh": 281.45
+      }
+    },
+    {
+      "id": "schools",
+      "group": "education",
+      "kicker": {
+        "en": "Schools",
+        "zh": "学校"
+      },
+      "title": {
+        "en": "For schools",
+        "zh": "给学校的建议"
+      },
+      "paras": [],
+      "sources": [
+        {
+          "label": {
+            "en": "Catalonia TR guide coverage",
+            "zh": "加泰罗尼亚研究项目指引报道"
+          },
+          "href": "https://www.elperiodico.com/es/sociedad/20261210/catalunya-pide-alumnado-bachillerato-declarar-uso-ia-treball-de-recerca-tr-anexo-137343097"
+        },
+        {
+          "label": {
+            "en": "Gemini app plugins (18+)",
+            "zh": "Gemini 插件（18 岁以上）"
+          },
+          "href": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+        },
+        {
+          "label": {
+            "en": "OpenAI energy figures",
+            "zh": "OpenAI 能耗数据"
+          },
+          "href": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        }
+      ],
+      "bullets": [
+        {
+          "en": "<b>Try a prompt log.</b> Catalonia's rule (tools, prompts and purpose in an appendix) is an easy model for SACs and VCE research tasks where AI is allowed: it makes use visible and gives teachers something to discuss.",
+          "zh": "<b>试试提示词记录。</b>加泰罗尼亚的做法（在附录里写明工具、提示词和用途）很适合允许使用 AI 的 SAC 和 VCE 研究任务：让 AI 使用一目了然，也给老师留下讨论的抓手。"
+        },
+        {
+          "en": "<b>Check age limits.</b> Google's new Gemini app plugins are for users 18 and over, so they're for staff; check any new AI feature's age rules before suggesting it to students.",
+          "zh": "<b>留意年龄限制。</b>谷歌新的 Gemini 插件仅面向 18 岁以上用户，适合老师；向学生推荐任何新 AI 功能前，先看清年龄规定。"
+        },
+        {
+          "en": "<b>A ready-made maths lesson.</b> OpenAI's median (0.33 Wh) versus average (2.9 Wh) is a real example of skewed data, and a good way to discuss what the numbers leave out.",
+          "zh": "<b>现成的数学课素材。</b>OpenAI 的中位数（0.33 瓦时）和平均值（2.9 瓦时）差距很大，是偏态数据的真实例子，也适合讨论这些数字没算进去什么。"
+        },
+        {
+          "en": "<b>Teach sycophancy.</b> Show students a chatbot agreeing with a wrong claim, then have them check it against a reliable source.",
+          "zh": "<b>讲讲“讨好”现象。</b>给学生看一个附和错误说法的聊天机器人，再让他们对照可靠来源核实。"
+        },
+        {
+          "en": "<b>Agents and school data.</b> Proactive agents like Claude Duet read email and calendars; keep them on personal or approved accounts, not school systems with student data, unless your school has approved them.",
+          "zh": "<b>智能体与学校数据。</b>Claude Duet 这类主动型智能体会读取邮件和日历；除非学校批准，请只在个人或获批账号上使用，不要接入含学生数据的学校系统。"
+        }
+      ],
+      "t": {
+        "en": 329.86,
+        "zh": 303.41
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "Claude · ChatGPT / OpenAI · Notion · Grok",
+        "zh": "Claude · ChatGPT / OpenAI · Notion · Grok"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "sources": [],
+      "items": [
+        {
+          "paras": [
+            {
+              "en": "@claudeai: \"<b>Claude Duet is out of research preview.</b> It's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked\" (about 8.8k likes). 11 Dec, 5:17 am Melbourne time. Earlier: \"Claude now has a <b>changelog</b>\" (about 4.5k likes).",
+              "zh": "@claudeai：“<b>Claude Duet 结束研究预览。</b>它是一个主动型工作智能体，会查看你连接的邮箱、日历等工具，不等你开口就接手任务”（约 8,800 点赞）。墨尔本时间 12 月 11 日上午 5:17 发布。稍早还发了：“Claude 现在有了<b>更新日志</b>”（约 4,500 点赞）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@claudeai",
+              "href": "https://x.com/claudeai/status/2131090969177334183"
+            },
+            {
+              "label": "@claudeai",
+              "href": "https://x.com/claudeai/status/2131062331207569431"
+            }
+          ],
+          "head": {
+            "en": "Claude",
+            "zh": "Claude"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "Claude Code's Boris Cherny: \"I talk through my to-do list with Duet on walks, and by the time I'm back Claude either has a working PR or the code is already landed\" (about 120 likes). He also wrote a <i>New York Times</i> essay about a 2024 ham-sandwich drawing and where AI is headed.",
+              "zh": "Claude Code 的 Boris Cherny：“我散步时跟 Duet 过一遍待办清单，等我回来，Claude 要么已经提好可用的 PR，要么代码已经合并好了”（约 120 点赞）。他还在《纽约时报》发文，从 2024 年让 AI 画的一个火腿三明治谈到 AI 的未来。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@bcherny",
+              "href": "https://x.com/bcherny/status/2131105499487887415"
+            },
+            {
+              "label": "@bcherny",
+              "href": "https://x.com/bcherny/status/2130776914809979363"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "@AnthropicAI: \"This fall, nearly <b>half a million people in 180 countries</b> told us how AI is changing their lives and what they want from the companies building it\" (about 2k likes). Also from Anthropic: an Alignment Science post arguing <b>pretraining data can contribute to misalignment</b> and recommending filtering high-risk data (about 4k likes).",
+              "zh": "@AnthropicAI：“今年秋天，<b>180 个国家近 50 万人</b>告诉我们 AI 如何改变他们的生活，以及他们希望 AI 公司做什么”（约 2,000 点赞）。Anthropic 还发布一篇对齐科学文章，认为<b>预训练数据可能导致模型“失准”</b>，建议过滤高风险数据（约 4,000 点赞）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@AnthropicAI",
+              "href": "https://x.com/AnthropicAI/status/2131077830750732795"
+            },
+            {
+              "label": "@AnthropicAI",
+              "href": "https://x.com/AnthropicAI/status/2130790798488994004"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "@OpenAI: \"We've gotten a lot of questions about how much <b>power and water</b> ChatGPT uses to answer your questions. So we studied it\" (about 25k likes). 10 Dec, 8:01 am Melbourne time.",
+              "zh": "@OpenAI：“很多人问 ChatGPT 回答问题要用多少<b>电和水</b>，所以我们做了研究”（约 2.5 万点赞）。墨尔本时间 12 月 10 日上午 8:01 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2130769873542205743"
+            }
+          ],
+          "head": {
+            "en": "ChatGPT / OpenAI",
+            "zh": "ChatGPT / OpenAI"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@ChatGPT: you can now connect <b>lab results from Labcorp and Quest Diagnostics</b> (alongside Function) to Health in ChatGPT, to see changes over time or prepare questions for your doctor (about 2k likes). And @OpenAI: \"Meet your dot in ChatGPT\" (about 1.3k likes).",
+              "zh": "@ChatGPT：现在可以把 <b>Labcorp 和 Quest Diagnostics 的化验结果</b>（以及 Function）接入 ChatGPT 健康功能，查看指标变化或准备问医生的问题（约 2,000 点赞）。@OpenAI 还发布了：“认识你在 ChatGPT 里的 dot”（约 1,300 点赞）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@ChatGPT",
+              "href": "https://x.com/ChatGPT/status/2130773889240440918"
+            },
+            {
+              "label": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2131102053875544569"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "@NotionHQ: \"Every great duet needs a partner. <b>Bring your Notion into Claude</b>\", timed with the Duet launch. 11 Dec, 5:26 am Melbourne time. Also: \"Every agent, finally on the same page\", sharing a user's \"global brain\" for ChatGPT, Claude, Grok and other agents in Notion (about 470 likes).",
+              "zh": "@NotionHQ：“每段二重唱都需要搭档。<b>把你的 Notion 带进 Claude</b>”，正好配合 Duet 发布。墨尔本时间 12 月 11 日上午 5:26 发布。另一条：“所有智能体，终于在同一页上了”，转发一位用户在 Notion 里为 ChatGPT、Claude、Grok 等智能体搭的“全局大脑”（约 470 点赞）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@NotionHQ",
+              "href": "https://x.com/NotionHQ/status/2131093129654849941"
+            },
+            {
+              "label": "@NotionHQ",
+              "href": "https://x.com/NotionHQ/status/2130886393593487542"
+            }
+          ],
+          "head": {
+            "en": "Notion",
+            "zh": "Notion"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@NotionHQ: \"We made <b>Notion even easier to use with ChatGPT</b>! Create a page, edit and keep your Notion context system running without leaving Chat\", with workspace credit for first-time Notion plugin users on ChatGPT Business (about 430 likes).",
+              "zh": "@NotionHQ：“<b>Notion 和 ChatGPT 一起用更方便了</b>！不用离开聊天，就能新建页面、编辑，并让你的 Notion 上下文系统持续运转”；ChatGPT Business 首次使用 Notion 插件的用户可获工作区额度（约 430 点赞）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@NotionHQ",
+              "href": "https://x.com/NotionHQ/status/2130770264330014750"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "@build (Grok Build): \"Our Fall 2026 <b>Developer Habits Report</b> is out. Developers are shifting from single-threaded prompting to directing multiple agents at once. 35% of developers are running 2+ conversations and cloud agent volume is up 70x+ since Nov 2025\" (about 1.1k likes). 10 Dec, 7:16 am Melbourne time.",
+              "zh": "@build（Grok Build）：“2026 秋季<b>开发者习惯报告</b>出炉。开发者正从一次只跑一个对话，转向同时指挥多个智能体。35% 的开发者同时运行两个以上对话，云端智能体用量比 2025 年 11 月增长了 70 多倍”（约 1,100 点赞）。墨尔本时间 12 月 10 日上午 7:16 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@build",
+              "href": "https://x.com/build/status/2130758567326261450"
+            }
+          ],
+          "head": {
+            "en": "Grok",
+            "zh": "Grok"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "Grok's release notes list <b>Grok Bot 1.10.0</b> (9 Dec): drag a Bot onto Hidden Bots to hide it, animated pictures and app connecting, among 35 changes. @grok and @xai posted no product news in the window.",
+              "zh": "Grok 发布说明列出 <b>Grok Bot 1.10.0</b>（12 月 9 日）：把 Bot 拖到“隐藏的 Bot”即可隐藏，新增动态图片、连接应用等共 35 项改动。时间窗口内 @grok 和 @xai 没有发布产品消息。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "Grok release notes",
+                "zh": "Grok 发布说明"
+              },
+              "href": "https://grok.com/product/changelog"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 358.3,
+        "zh": 330.31
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Inference",
+        "zh": "推理（Inference）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> inference is the moment a trained AI model is actually used, taking your question and working out an answer from the patterns it learned.",
+          "zh": "<b>一句话：</b>推理（inference），就是训练好的 AI 模型真正被拿来用的那一刻：接过你的问题，根据学到的规律算出答案。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> think of a student. Months of study are the <i>training</i>; sitting the exam and answering new questions is the <i>inference</i>. The studying happens once, the answering happens every time a question comes up.",
+          "zh": "<b>生活类比：</b>想想学生。几个月的复习是“训练”；走进考场、回答没见过的新题，就是“推理”。复习只做一次，答题却是每来一道题就要做一次。"
+        },
+        {
+          "en": "<b>Tiny example:</b> ask ChatGPT \"What can I cook with eggs and spinach?\" That single answer is one inference, and it's exactly what OpenAI measured today: about 0.33 watt-hours for a typical question, not counting training.",
+          "zh": "<b>小例子：</b>你问 ChatGPT“鸡蛋和菠菜能做什么菜？”，它给出的这一个回答就是一次推理。今天 OpenAI 测的正是这个：一个典型问题大约 0.33 瓦时，还不包括训练。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> training happens once, but inference happens billions of times a day, so it's where most of AI's everyday cost, speed and energy use comes from, and why \"cheaper per task\" models matter for schools on tight budgets.",
+          "zh": "<b>跟你有什么关系：</b>训练只做一次，推理却每天发生几十亿次，所以日常 AI 的成本、速度和能耗大多来自推理。这也是为什么“每个任务更便宜”的模型，对预算紧张的学校很重要。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IBM: What is AI inference?",
+            "zh": "IBM：什么是 AI 推理？"
+          },
+          "href": "https://www.ibm.com/think/topics/ai-inference"
+        }
+      ],
+      "t": {
+        "en": 409.39,
+        "zh": 377.36
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "缺口"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到的内容"
+      },
+      "paras": [
+        {
+          "en": "No new frontier model launches from OpenAI, Anthropic, Google or xAI in the window; we left out leaker claims about an imminent GPT-6.3 and an unconfirmed report that OpenAI disbanded its maths team. No new model news from Qwen/Alibaba, Kimi, ByteDance, Baidu, Tencent or MiniMax (Baidu's ERNIE 5.5 Flash Preview and ByteDance's Seed TTS 3.0 are from earlier). We also left out an investor-meeting report on Zhipu's GLM-5.5 and a rumoured Kimi Flash model. The DeepSeek listing is a Reuters report from unnamed sources, not a company announcement. No new Victorian Department of Education or VCAA guidance on AI. @grok and @xai had no notable product posts, so the Grok items come from Grok Build and the Grok release notes. Catalonia's guidance is reported from Spanish media; we couldn't open the original documents. Audio note: today's narration uses Microsoft neural voices (edge-tts) because the Gemini voice files couldn't be retrieved in time.",
+          "zh": "时间窗口内，OpenAI、Anthropic、谷歌和 xAI 都没有发布新的前沿模型；关于 GPT-6.3 即将发布的爆料，以及 OpenAI 解散数学团队的未证实报道，本期未收录。千问/阿里、Kimi、字节跳动、百度、腾讯和 MiniMax 没有新模型消息（百度文心 5.5 Flash 预览版和字节 Seed TTS 3.0 是更早发布的）。智谱 GLM-5.5 的投资人交流会消息和传闻中的 Kimi Flash 模型也未收录。DeepSeek 上市消息来自路透社援引匿名知情人士，并非公司公告。维州教育部和 VCAA 没有新的 AI 指引。@grok 和 @xai 没有值得一提的产品帖，因此 Grok 条目来自 Grok Build 和 Grok 发布说明。加泰罗尼亚指引来自西班牙媒体报道，我们未能打开原始文件。 音频说明：由于今天未能及时取回 Gemini 语音文件，本期播报改用微软神经网络语音（edge-tts）。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "AITNT daily (rumours we left out)",
+            "zh": "AITNT 日报（未收录的传闻）"
+          },
+          "href": "https://m.aitntnews.com/ainews/en"
+        }
+      ],
+      "t": {
+        "en": 449.03,
+        "zh": 413.22
+      }
+    }
+  ],
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 485.198
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 446.798
+    }
+  }
+}

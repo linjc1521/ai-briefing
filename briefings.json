@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-11",
+   "href": "2026-12-11/briefing.html",
+   "summary": {
+    "en": "Time names Anthropic's Dario Amodei its 2026 Person of the Year, as Anthropic shares what nearly half a million people want from AI. Also: Claude Duet opens in 150+ countries, OpenAI measures the power and water behind a ChatGPT question, Google's Gemini Transcribe, Meta's Muse for Australian small businesses, Microsoft's MAI Code 2.1, a reported DeepSeek listing, Xiaomi's looped model, China Telecom's home-grown Xing4.1, Catalonia's AI prompt logs for senior students, Ireland's new school AI guidance and Australian research on how students draw AI lines.",
+    "zh": "《时代》周刊评 Anthropic CEO 阿莫代伊为 2026 年度人物，Anthropic 同日公布近 50 万人对 AI 的期望。 另外：Claude Duet 向 150 多个国家开放，OpenAI 测算 ChatGPT 每次问答的用电用水，谷歌推出 Gemini Transcribe，Meta 的 Muse 小企业版登陆澳洲，微软 MAI Code 2.1，DeepSeek 据报考虑上市，小米循环模型，中国电信全国产 Xing4.1，加泰罗尼亚要求高中生记录 AI 提示词，爱尔兰新版学校 AI 指引，以及澳洲关于学生如何把握 AI 分寸的研究。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-10",
    "href": "2026-12-10/briefing.html",
    "summary": {
