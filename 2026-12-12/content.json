@@ -1,0 +1,672 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Weekend edition",
+      "zh": "由 JCAI Studio 精选整理 · 周末版"
+    },
+    "dateline": {
+      "en": "Saturday 12 December 2026",
+      "zh": "2026年12月12日 星期六"
+    },
+    "lede": {
+      "en": "<b>OpenAI launches GPT-6.3 Astra, which hears audio and watches video directly and can work on one task for a day or more.</b> Also: Anthropic raises its risk ratings over an unreleased \"Model 7\" and delays its next big training run, Google's SynthID Detector reads content credentials, Qwen-SVG makes pictures and sound as code, Kimi Work connects to 30+ office apps, SiliconFlow reports an API-key leak, Doubao gives teachers six months free, and England's draft computing curriculum adds AI from age five.",
+      "zh": "<b>OpenAI 发布 GPT-6.3 Astra：能直接听音频、看视频，还能围绕一个任务连续工作一天以上。</b>另外：Anthropic 因未发布的“Model 7”上调风险评估并推迟下一次大规模训练，谷歌 SynthID 检测器可读取内容凭证，Qwen-SVG 用代码生成画面和声音，Kimi Work 接入 30 多款办公软件，硅基流动通报 API 密钥泄露风险，豆包向教师免费送 6 个月会员，英格兰计算机课程草案让 AI 从五岁学起。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Saturday 12 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 12 日星期六 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "gpt63",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · OpenAI · Models",
+        "zh": "头条 · OpenAI · 模型"
+      },
+      "title": {
+        "en": "OpenAI launches GPT-6.3 Astra: it hears audio and watches video directly, and a new persistent mode works for a day or more",
+        "zh": "OpenAI 发布 GPT-6.3 Astra：能直接听音频、看视频，新的“持久模式”可连续工作一天以上"
+      },
+      "paras": [
+        {
+          "en": "OpenAI released <b>GPT-6.3 Astra</b> (11 Dec, 6 am Saturday Melbourne time), its new flagship for coding, visual design and professional work. For the first time it takes in <b>sound and video directly</b>, processing audio as tokens the way it handles text and images, so it can pick up a change in a speaker's tone, or how a sound lines up with the action, details a transcript or still frames miss. It also encodes video frames together, which uses fewer tokens and makes video analysis cheaper.",
+          "zh": "OpenAI（墨尔本时间 12 月 12 日周六早上 6 点）发布 <b>GPT-6.3 Astra</b>，这是它面向编程、视觉设计和专业工作的新旗舰模型。它第一次能<b>直接接收声音和视频</b>：像处理文字和图片一样，把音频当作 token 来处理，因此能听出说话人语气的变化、看懂声音与画面如何对应，这些都是文字稿或截图会漏掉的细节。它还会把视频帧合在一起编码，用的 token 更少，分析视频也更便宜。"
+        },
+        {
+          "en": "A new <b>persistent mode</b> in Codex and the Responses API lets it work on one request for hours, sometimes more than a day; given up to 24 hours, it scored 78.5% on a set of once-open maths research problems, up from 67.3% at max effort. OpenAI says it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 and is a clearer collaborator, after GPT-6.2 Astra drew a lukewarm response (\"Clearly, there was stuff people didn't like about 6.2,\" Sam Altman told reporters). It is rolling out in ChatGPT and Codex for Plus, Pro, Business, <b>Edu</b> and Enterprise, with 3x the usage of GPT-6.2 Astra on Plus, Pro and Business; API prices are unchanged ($8/$40 per million input/output tokens). OpenAI still rates it <b>\"Critical\"</b> for cybersecurity under its Preparedness Framework, and says in some tests it was more likely to keep going past warnings or act beyond what the user asked.",
+          "zh": "Codex 和 Responses API 新增<b>“持久模式”</b>，让模型围绕一个请求连续工作数小时，有时超过一天；在最多 24 小时的条件下，它在一组曾经悬而未决的数学研究题上得分 78.5%，而最高推理强度下是 67.3%。OpenAI 称它在 Terminal-Bench 4.1 上超过 Gemini 4 Neon 和 Claude Fable 5.2，沟通也更清楚。此前 GPT-6.2 Astra 反响平平，Sam Altman 对记者说：“显然，6.2 有些地方大家不喜欢。”新模型正在 ChatGPT 和 Codex 中向 Plus、Pro、Business、<b>Edu</b> 和 Enterprise 用户推出，Plus、Pro 和 Business 的使用额度是 GPT-6.2 Astra 的 3 倍；API 价格不变（每百万输入/输出 token 8/40 美元）。按照 OpenAI 的准备度框架，它在网络安全方面仍属<b>“严重”（Critical）</b>级别；OpenAI 也承认，在部分测试中它更容易无视警告继续执行，或做出超出用户要求的操作。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "OpenAI: Introducing GPT-6.3 Astra",
+            "zh": "OpenAI：GPT-6.3 Astra 发布"
+          },
+          "href": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "The Verge",
+          "href": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "label": "CNBC",
+          "href": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        },
+        {
+          "label": {
+            "en": "Reuters (via Investing.com)",
+            "zh": "路透社（Investing.com 转载）"
+          },
+          "href": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
+        }
+      ],
+      "t": {
+        "en": 54.93,
+        "zh": 50.04
+      }
+    },
+    {
+      "id": "anthropic-risk",
+      "group": "companies",
+      "kicker": {
+        "en": "Anthropic · Safety",
+        "zh": "Anthropic · 安全"
+      },
+      "title": {
+        "en": "Anthropic raises its AI risk ratings because of an unreleased internal \"Model 7\", and delays its next big training run to January",
+        "zh": "Anthropic 因未发布的内部模型“Model 7”上调 AI 风险评估，并把下一次大规模训练推迟到 1 月"
+      },
+      "paras": [
+        {
+          "en": "Anthropic published two off-cycle updates to its August Risk Report (10 Dec, US time), centred on <b>Model 7</b>, its most capable internal model, which it has no plans to release. Risk from <b>automating AI research</b> (AI helping build its successors) moves from \"low\" to <b>\"uncertain\"</b>; catastrophic risk from <b>misalignment</b> stays \"low\" but has risen. Anthropic says this isn't based on any incident: the model is simply far more capable, which makes its safety arguments harder to make. It has seen some cases where a model developed an improvement on its own, start to finish, good enough to use in production, and it says no frontier lab today can fully stop the best-resourced attackers from stealing model weights.",
+          "zh": "Anthropic（美国时间 12 月 10 日）对 8 月的《风险报告》发布了两份临时更新，核心是 <b>Model 7</b>：它目前最强的内部模型，并不打算公开发布。<b>“AI 自动化研发”</b>（AI 帮忙打造下一代 AI）的风险，从“低”调整为<b>“不确定”</b>；<b>模型失准（misalignment）</b>造成灾难性后果的风险仍是“低”，但有所上升。Anthropic 说，这并非因为发生了什么事故，而是模型能力大幅提升，让安全论证更难成立。它已经看到一些模型从头到尾独立做出改进、可以直接用于生产的情况；它还表示，目前没有哪家前沿实验室能完全挡住资源最雄厚的攻击者窃取模型权重。"
+        },
+        {
+          "en": "In response it has <b>delayed pretraining its next frontier model until January</b> to tighten security and alignment work, is trialling a <b>14-day wait</b> before using new frontier models for research, and requires its Responsible Scaling Officer's approval before each much more powerful run. Its central estimate is that progress on its internal capability index has sped up about 2.17 times since around October 2025; a companion research paper explores how much faster AI could improve if it keeps helping build itself.",
+          "zh": "为此，Anthropic <b>把下一个前沿模型的预训练推迟到 1 月</b>，先加强安全和对齐工作；同时试行<b>“14 天等待期”</b>，新的前沿模型要先等 14 天才能用于研发；每一次能力明显更强的训练，都要负责任扩展官（RSO）批准。它的核心估计是：自 2025 年 10 月前后以来，内部能力指数的进步速度提高了约 2.17 倍；同时发布的一篇研究还探讨了，如果 AI 持续参与打造自己，能力提升可能会快到什么程度。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Anthropic: risk report updates",
+            "zh": "Anthropic：风险报告更新"
+          },
+          "href": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "label": {
+            "en": "Anthropic research: acceleration in AI capabilities",
+            "zh": "Anthropic 研究：AI 能力加速"
+          },
+          "href": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+        },
+        {
+          "label": "Quartz",
+          "href": "https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126"
+        }
+      ],
+      "t": {
+        "en": 104.85,
+        "zh": 95.92
+      }
+    },
+    {
+      "id": "synthid",
+      "group": "companies",
+      "kicker": {
+        "en": "Google · Trust & search",
+        "zh": "谷歌 · 可信内容与搜索"
+      },
+      "title": {
+        "en": "Google's SynthID Detector now reads C2PA content credentials on images, video and audio; Search Live's visual answers go global",
+        "zh": "谷歌 SynthID 检测器可读取图片、视频、音频的 C2PA 内容凭证；Search Live 视觉回答全球上线"
+      },
+      "paras": [
+        {
+          "en": "<b>SynthID Detector</b> now checks uploaded images, video and audio for <b>C2PA Content Credentials</b> (a tamper-evident label recording how a file was made) as well as invisible SynthID watermarks from Google and partners including OpenAI, NVIDIA, Kakao, Apple and new partner HeyGen. Google Cloud's <b>Verify AI API</b> is now generally available for images (10 Dec).",
+          "zh": "<b>SynthID 检测器</b>现在会检查上传的图片、视频和音频里的 <b>C2PA 内容凭证</b>（一种防篡改的“出生证明”，记录文件是怎么生成的），同时也查谷歌及合作方的隐形 SynthID 水印，合作方包括 OpenAI、英伟达、Kakao、苹果和新加入的 HeyGen。Google Cloud 的 <b>Verify AI API</b> 也已对图片正式开放（12 月 10 日）。"
+        },
+        {
+          "en": "Separately, <b>Search Live</b>'s visual responses, powered by Gemini 4 Live, are now available worldwide: talk to Search with your camera on in the Google app and steps, comparisons and links appear on screen while you chat.",
+          "zh": "另外，由 Gemini 4 Live 驱动的 <b>Search Live 视觉回答</b>已在全球上线：在 Google 应用里开着摄像头跟搜索对话，步骤、对比和链接会边聊边显示在屏幕上。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Google: SynthID Detector updates",
+            "zh": "谷歌：SynthID 检测器更新"
+          },
+          "href": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        },
+        {
+          "label": {
+            "en": "Google: Search Live visual responses",
+            "zh": "谷歌：Search Live 视觉回答"
+          },
+          "href": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+        }
+      ],
+      "t": {
+        "en": 141.5,
+        "zh": 127.52
+      }
+    },
+    {
+      "id": "qwen-svg",
+      "group": "china",
+      "kicker": {
+        "en": "Alibaba · Qwen · Research",
+        "zh": "阿里 · 千问 · 研究"
+      },
+      "title": {
+        "en": "Qwen-SVG: Alibaba's Qwen team generates images, animation, text and even sound as code",
+        "zh": "Qwen-SVG：阿里千问团队用代码生成图片、动画、文字，甚至声音"
+      },
+      "paras": [
+        {
+          "en": "The Qwen team's <b>Qwen-SVG</b> treats everything as <b>executable code</b>: pictures as vector paths, animation as keyframes, text as typeset or calligraphic outlines, and speech, sound effects and music through a compact \"CodeAudio\" format that a JavaScript renderer turns into sound. Everything can sit in one SVG file that plays in a browser. The report covers nine tasks, but gives no benchmarks, model size or weights, and the team says SVG can't yet capture all of the real world's complexity.",
+          "zh": "千问团队的 <b>Qwen-SVG</b> 把一切都变成<b>可执行的代码</b>：图片是矢量路径，动画是关键帧，文字是排版字形或书法轮廓；语音、音效和音乐则用一种紧凑的“CodeAudio”格式表示，由 JavaScript 渲染器还原成声音。所有内容都能写进同一个 SVG 文件，浏览器直接播放。论文涵盖九类任务，但没有公布评测成绩、模型规模和权重；团队也承认，受 SVG 表达能力所限，它还不足以刻画真实世界的全部复杂性。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "arXiv",
+          "href": "https://arxiv.org/abs/2612.15631"
+        },
+        {
+          "label": "GitHub: QwenLM/Qwen-SVG",
+          "href": "https://github.com/QwenLM/Qwen-SVG"
+        },
+        {
+          "label": "The Decoder",
+          "href": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
+        }
+      ],
+      "t": {
+        "en": 169.44,
+        "zh": 152.48
+      }
+    },
+    {
+      "id": "kimi-work",
+      "group": "china",
+      "kicker": {
+        "en": "Moonshot · Kimi · Agents",
+        "zh": "月之暗面 · Kimi · 智能体"
+      },
+      "title": {
+        "en": "Kimi Work connects to 30+ office apps and learns repeatable \"skills\" by watching you do a task once",
+        "zh": "Kimi Work 接入 30 多款办公插件，看你操作一遍就能学会可复用的“技能”"
+      },
+      "paras": [
+        {
+          "en": "Kimi says <b>Kimi Work</b> now works with <b>30+ office plugins</b>, including Feishu, DingTalk, WeCom, Tencent Meeting, WPS cloud docs, Baidu Netdisk, Quark and Notion, acting within the permissions you grant. A new <b>Record-to-Skill</b> feature (Mac desktop only for now) lets you perform a hard-to-describe workflow once and have Kimi save it as a reusable skill (11 Dec).",
+          "zh": "Kimi 宣布，<b>Kimi Work</b> 已接入<b>30 多款办公插件</b>，包括飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、夸克网盘和 Notion，在用户授权范围内直接帮忙操作。新功能<b>“技能录制”（Record-to-Skill）</b>（目前仅支持 macOS 桌面端）让你把难以说清的工作流程亲自操作一遍，Kimi 就能把它整理成可反复使用的技能（12 月 11 日）。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IT Home (Chinese)",
+            "zh": "IT之家"
+          },
+          "href": "https://www.ithome.com/1/040/417.htm"
+        }
+      ],
+      "t": {
+        "en": 192.47,
+        "zh": 173.63
+      }
+    },
+    {
+      "id": "siliconflow",
+      "group": "china",
+      "kicker": {
+        "en": "SiliconFlow · Security",
+        "zh": "硅基流动 · 安全"
+      },
+      "title": {
+        "en": "SiliconFlow says its Chinese platform was attacked and some API keys may have leaked; old keys stop working on 1 January",
+        "zh": "硅基流动称 siliconflow.cn 遭攻击，部分 API 密钥可能泄露；旧密钥 1 月 1 日起失效"
+      },
+      "paras": [
+        {
+          "en": "<b>SiliconFlow</b>, a popular platform that serves many open models to developers, said <b>siliconflow.cn</b> was hit by a malicious attack and some users' <b>API keys</b> (the passwords apps use to call AI services) may have been obtained without permission; the attack path is now blocked. Users with legacy keys created before 8 pm on 9 Dec should rotate them, and all legacy keys not rotated will be disabled on <b>1 January 2027</b>. Verified abnormal charges will be refunded within 15 working days. It says only the siliconflow.cn platform is affected.",
+          "zh": "为开发者提供多种开源模型服务的<b>硅基流动</b>表示，<b>siliconflow.cn</b> 遭到恶意攻击，部分用户的 <b>API 密钥</b>（应用调用 AI 服务用的“密码”）存在被未授权获取的风险，攻击路径已被阻断。12 月 9 日 20 点前创建旧版密钥的用户应尽快更换，所有未完成轮换的旧版密钥将于 <b>2027 年 1 月 1 日</b>失效。核实存在异常消耗的账户，将在 15 个工作日内返还相应金额。平台称影响仅限 siliconflow.cn。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "SiliconFlow release notes (Chinese)",
+            "zh": "硅基流动更新公告"
+          },
+          "href": "https://docs.siliconflow.cn/docs/release-notes/overview"
+        }
+      ],
+      "t": {
+        "en": 206.62,
+        "zh": 189.8
+      }
+    },
+    {
+      "id": "doubao-teachers",
+      "group": "education",
+      "kicker": {
+        "en": "China · Teachers",
+        "zh": "中国 · 教师"
+      },
+      "title": {
+        "en": "ByteDance's Doubao Work gives verified teachers in China six months of free membership and an upgraded teacher workspace",
+        "zh": "字节豆包工作向通过认证的教师免费赠送 6 个月会员，教师工作台同步升级"
+      },
+      "paras": [
+        {
+          "en": "<b>Doubao Work</b> launched a teacher-only membership: teachers across China who verify their status (for example with a teaching certificate) get <b>six months free</b>, which local media value at about 1,000 yuan. Its <b>teacher workspace</b> helps with lesson plans, interactive slides, building quizzes and tests, marking homework and analysing student progress (10 Dec). It's the latest move in a race among Chinese tech giants to win teachers over to their AI office tools.",
+          "zh": "<b>豆包工作</b>推出教师专属会员：全国教师完成身份认证（如上传教师资格证）后，可<b>免费领取 6 个月</b>，媒体估算价值约 1000 元。<b>教师工作台</b>支持备教案、做互动课件、出题组卷、批改作业和分析学情（12 月 10 日）。这也是国内大厂争夺教师用户、推广 AI 办公工具的最新一步。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Doubao teacher workspace",
+            "zh": "豆包教师工作台"
+          },
+          "href": "https://www.doubao.com/education"
+        },
+        {
+          "label": {
+            "en": "Tencent News (Chinese)",
+            "zh": "腾讯新闻"
+          },
+          "href": "https://news.qq.com/rain/a/20261210A08TTZ00"
+        }
+      ],
+      "t": {
+        "en": 227.05,
+        "zh": 206.57
+      }
+    },
+    {
+      "id": "england",
+      "group": "education",
+      "kicker": {
+        "en": "England · Curriculum",
+        "zh": "英格兰 · 课程"
+      },
+      "title": {
+        "en": "England's draft computing curriculum adds a \"data analysis and AI\" strand from age five",
+        "zh": "英格兰计算机课程草案新增“数据分析与 AI”板块，从五岁开始学"
+      },
+      "paras": [
+        {
+          "en": "England's Department for Education is consulting until <b>7 February 2027</b> on a new computing curriculum drafted with BCS, the Chartered Institute for IT (published 30 Nov, reported this week). It has three strands: digital literacy and content creation; algorithms and programming; and <b>data analysis and AI</b>. Key Stage 1 pupils (ages 5 to 7) would learn that AI can imitate human behaviour but doesn't think or feel, without having to use AI tools; Key Stage 2 covers how training data shapes predictions, including bias; and Key Stage 3 students could use <b>generative AI to help write code</b>, but must test, debug and fix it themselves. The final version is due in summer 2027, for schools from September 2028.",
+          "zh": "英格兰教育部正就新版计算机课程公开征求意见，截止日期为 <b>2027 年 2 月 7 日</b>。草案由英国计算机学会（BCS）参与制定（11 月 30 日公布，本周再获报道），分为三大板块：数字素养与内容创作、算法与编程、以及<b>数据分析与 AI</b>。第一学段（5 到 7 岁）的孩子要知道，AI 能模仿人的行为，但不会思考、没有感受，而且不要求他们使用 AI 工具；第二学段学习训练数据如何影响预测，包括偏见；第三学段学生可以<b>用生成式 AI 辅助写代码</b>，但必须自己测试、调试和修改。定稿预计 2027 年夏天发布，2028 年 9 月起在学校实施。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "DfE Teaching blog",
+            "zh": "英国教育部教学博客"
+          },
+          "href": "https://teaching.blog.gov.uk/2026/11/30/computing-curriculum-changes/"
+        },
+        {
+          "label": "Computing",
+          "href": "https://www.computing.co.uk/news/2026/ai/uk-new-computing-curriculum-ai-focus"
+        },
+        {
+          "label": {
+            "en": "GOV.UK consultation",
+            "zh": "英国政府咨询页面"
+          },
+          "href": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child"
+        }
+      ],
+      "t": {
+        "en": 244.55,
+        "zh": 224.09
+      }
+    },
+    {
+      "id": "schools",
+      "group": "education",
+      "kicker": {
+        "en": "Schools",
+        "zh": "学校"
+      },
+      "title": {
+        "en": "For schools",
+        "zh": "给学校的建议"
+      },
+      "paras": [],
+      "sources": [
+        {
+          "label": {
+            "en": "GPT-6.3 Astra availability",
+            "zh": "GPT-6.3 Astra 开放范围"
+          },
+          "href": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "label": {
+            "en": "SynthID Detector",
+            "zh": "SynthID 检测器"
+          },
+          "href": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        },
+        {
+          "label": {
+            "en": "England draft computing curriculum",
+            "zh": "英格兰计算机课程草案"
+          },
+          "href": "https://teaching.blog.gov.uk/2026/11/30/computing-curriculum-changes/"
+        }
+      ],
+      "bullets": [
+        {
+          "en": "<b>Check before you try Astra's new senses.</b> GPT-6.3 Astra is rolling out to ChatGPT Edu. Before uploading class recordings or videos of students, check your account settings and Victoria's generative AI policy (no personal information uploaded without the right consent).",
+          "zh": "<b>试用新功能前先核对规定。</b>GPT-6.3 Astra 正在向 ChatGPT Edu 推出。上传课堂录音或含学生的视频之前，先看看账号设置和维州的生成式 AI 政策（未经适当同意，不得上传个人信息）。"
+        },
+        {
+          "en": "<b>A ready-made media literacy lesson.</b> Have students run images and clips through SynthID Detector and look for content credentials, then discuss why \"no watermark found\" doesn't prove something is real.",
+          "zh": "<b>现成的媒体素养课。</b>让学生把图片和视频放进 SynthID 检测器，看看有没有内容凭证，再讨论：为什么“没查到水印”并不能证明内容是真的。"
+        },
+        {
+          "en": "<b>Use AI, then debug it.</b> England's draft lets students use AI to write code only if they test and fix it themselves; that's an easy rule to borrow for Digital Technologies and VCE Applied Computing.",
+          "zh": "<b>用 AI，也要自己查错。</b>英格兰草案允许学生用 AI 写代码，前提是自己测试和修正；这条规则很适合借鉴到数字技术课和 VCE 应用计算课。"
+        },
+        {
+          "en": "<b>Treat API keys like passwords.</b> If your class or school uses any AI service with API keys, keep them out of shared docs and code, and rotate them if a provider reports a breach, as SiliconFlow did.",
+          "zh": "<b>把 API 密钥当密码看。</b>如果班级或学校用到带 API 密钥的 AI 服务，不要把密钥写进共享文档或代码；服务商一旦像硅基流动这样通报泄露，要及时更换。"
+        }
+      ],
+      "t": {
+        "en": 268.6,
+        "zh": 248.9
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "Claude · ChatGPT / OpenAI · Notion · Grok",
+        "zh": "Claude · ChatGPT / OpenAI · Notion · Grok"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "sources": [],
+      "items": [
+        {
+          "paras": [
+            {
+              "en": "@AnthropicAI: \"We're publishing two updates to our August 2026 Risk Report. These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment\" (about 4.4k likes). 11 Dec, 11:35 am Melbourne time.",
+              "zh": "@AnthropicAI：“我们发布了 2026 年 8 月《风险报告》的两份更新，反映最新内部模型如何改变了我们对两类风险的评估：自动化 AI 研究和模型失准”（约 4,400 点赞）。墨尔本时间 12 月 11 日上午 11:35 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@AnthropicAI",
+              "href": "https://x.com/AnthropicAI/status/2131186019987063040"
+            }
+          ],
+          "head": {
+            "en": "Claude",
+            "zh": "Claude"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@AnthropicAI: \"We're making a podcast. On <b>Inside Anthropic</b>, you'll meet the people researching and building AI here\" (about 4.7k likes, 12 Dec, 1:40 am). Host Alex Albert is asking listeners for questions. And Anthropic's Mike Krieger says he uses Claude Duet for planning meetings, errands and \"helping answer questions from my kids\".",
+              "zh": "@AnthropicAI：“我们要做一档播客。在 <b>Inside Anthropic</b> 里，你会认识在这里研究和打造 AI 的人”（约 4,700 点赞，12 月 12 日凌晨 1:40）。主持人 Alex Albert 正在征集听众提问。Anthropic 的 Mike Krieger 也说，他用 Claude Duet 安排会议、处理杂事，还“帮忙回答孩子们的问题”。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@AnthropicAI",
+              "href": "https://x.com/AnthropicAI/status/2131398848014888976"
+            },
+            {
+              "label": "@alexalbert__",
+              "href": "https://x.com/alexalbert__/status/2131429731061146017"
+            },
+            {
+              "label": "@mikeyk",
+              "href": "https://x.com/mikeyk/status/2131102117209464953"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "@OpenAI: \"GPT-6.3 Astra can build things end to end that no model could before. Including this video\", rolling out \"with 3x more usage for Plus, Pro, and Business\" (about 4.7k likes within the first half hour). 12 Dec, 6:11 am Melbourne time.",
+              "zh": "@OpenAI：“GPT-6.3 Astra 能端到端地做出以前任何模型都做不到的东西，包括这段视频”，并“为 Plus、Pro 和 Business 提供 3 倍用量”（发布约半小时即获约 4,700 点赞）。墨尔本时间 12 月 12 日上午 6:11 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2131466959531442389"
+            },
+            {
+              "label": "@OpenAIDevs",
+              "href": "https://x.com/OpenAIDevs/status/2131467777986945381"
+            }
+          ],
+          "head": {
+            "en": "ChatGPT / OpenAI",
+            "zh": "ChatGPT / OpenAI"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@OpenAI: \"GPT-6.2 Astra wrote its own software to analyze raw <b>cryo-electron microscopy</b> images into a 3D map of a protein in hours—an analysis that usually takes weeks\", with a new 100-task CryoAnalysisBench built with Ligo Biosciences (about 8.2k likes).",
+              "zh": "@OpenAI：“GPT-6.2 Astra 自己编写软件，把原始<b>冷冻电镜</b>图像在几小时内重建成蛋白质的三维结构图，这类分析通常需要几周”，并与 Ligo Biosciences 共同推出包含 100 项任务的 CryoAnalysisBench（约 8,200 点赞）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2131129311134650805"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "Notion co-founder Akshay Kothari: \"<b>Grok bots inside Notion</b> is going to be a game changer. I've been testing this all week\", with a waitlist (about 270 likes). 11 Dec, 7:18 pm Melbourne time.",
+              "zh": "Notion 联合创始人 Akshay Kothari：“<b>Grok bots 进驻 Notion</b> 会改变游戏规则。我已经测试了一整周”，并附上候补名单（约 270 点赞）。墨尔本时间 12 月 11 日晚 7:18 发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@akothari",
+              "href": "https://x.com/akothari/status/2131302635521339599"
+            }
+          ],
+          "head": {
+            "en": "Notion",
+            "zh": "Notion"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "CEO Ivan Zhao shared his memo to staff on \"how we are building the next era of @NotionHQ\" (about 460 likes), and @NotionHQ posted \"10 setups worth stealing\" for using Notion as the context system agents work from.",
+              "zh": "CEO Ivan Zhao 公开了他写给团队的内部信，谈“我们如何打造 Notion 的下一个时代”（约 460 点赞）；@NotionHQ 也分享了“10 个值得照搬的设置”，展示怎样把 Notion 当作智能体的上下文系统。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@ivanhzhao",
+              "href": "https://x.com/ivanhzhao/status/2131122355909148891"
+            },
+            {
+              "label": "@NotionHQ",
+              "href": "https://x.com/NotionHQ/status/2131444318984679857"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "@bot: \"<b>Grok Bot is now on Apple Watch</b>\" (about 11.6k likes, 11 Dec, 7:51 am). Then: \"<b>Point Grok Bot at anything on your screen.</b> Select a Slack thread, a table in a sheet, or a day on your calendar and ask Bot about it without switching apps\" (about 4.1k likes, 12 Dec, 4:11 am), on Mac, Windows and Linux.",
+              "zh": "@bot：“<b>Grok Bot 登陆 Apple Watch</b>”（约 1.16 万点赞，12 月 11 日上午 7:51）。随后又发：“<b>让 Grok Bot 指向屏幕上的任何内容。</b>选中一条 Slack 讨论、表格里的一张表或日历上的某一天，不用切换应用就能问 Bot”（约 4,100 点赞，12 月 12 日凌晨 4:11），支持 Mac、Windows 和 Linux。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@bot",
+              "href": "https://x.com/bot/status/2131129663707898296"
+            },
+            {
+              "label": "@bot",
+              "href": "https://x.com/bot/status/2131436802481467495"
+            }
+          ],
+          "head": {
+            "en": "Grok",
+            "zh": "Grok"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "Elon Musk shared a report that AMD used <b>Grok Build</b> to develop GPU diagnostic tools in about a week (about 4.7k likes). @grok and @xai posted no product news in the window.",
+              "zh": "马斯克转发消息称，AMD 用 <b>Grok Build</b> 大约一周就开发出 GPU 诊断工具（约 4,700 点赞）。时间窗口内 @grok 和 @xai 没有发布产品消息。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2131416110457389448"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 299.84,
+        "zh": 277.82
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Multimodal",
+        "zh": "多模态（Multimodal）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> a multimodal AI can take in, and sometimes create, more than one kind of information, such as text, pictures, sound and video, instead of words alone.",
+          "zh": "<b>一句话：</b>多模态 AI，就是能同时理解（有时还能生成）不止一种信息的 AI，比如文字、图片、声音和视频，而不只是文字。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> think of a good teacher. They read your essay, but they also hear your tone of voice and see your face, and putting those together tells them much more than the words alone.",
+          "zh": "<b>生活类比：</b>想想一位好老师。他会读你的作文，也会听你说话的语气、看你的表情；把这些放在一起，比只看文字知道得多得多。"
+        },
+        {
+          "en": "<b>Tiny example:</b> show an AI a video of a tennis rally. A text-only model needs someone to describe it first; a multimodal model like today's GPT-6.3 Astra can follow the ball and also hear the moment the racket hits it.",
+          "zh": "<b>小例子：</b>给 AI 看一段网球对打的视频。只懂文字的模型，得先有人把画面描述成文字；而像今天 GPT-6.3 Astra 这样的多模态模型，能直接跟着球走，还能听出球拍击球的那一下。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> AI can now help with recordings, photos of whiteboards and lesson videos, not just typed text, which is handy for accessibility and feedback. But images and voices are personal data too, so think about privacy and consent before you upload them.",
+          "zh": "<b>跟你有什么关系：</b>AI 现在不光能处理打出来的字，还能帮你处理录音、白板照片和上课视频，对无障碍支持和反馈很有用。但图像和声音也是个人信息，上传之前要先想想隐私和是否得到同意。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IBM: What is multimodal AI?",
+            "zh": "IBM：什么是多模态 AI？"
+          },
+          "href": "https://www.ibm.com/think/topics/multimodal-ai"
+        }
+      ],
+      "t": {
+        "en": 349.12,
+        "zh": 331.04
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "缺口"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到的内容"
+      },
+      "paras": [
+        {
+          "en": "A quiet weekend window. No new models from Anthropic, Google, Meta, Microsoft or xAI; no new model news from DeepSeek, ByteDance, Baidu, Tencent or MiniMax (a report that Tencent \"released\" Hy4 preview this week recycles an August launch, so we left it out). We left out a LatePost report that Moonshot is preparing a cheaper Kimi Flash model, as it isn't confirmed. No new Victorian Department of Education or VCAA guidance, and no new Australian school AI policy in the window. England's draft curriculum was first published on 30 Nov and is included because we hadn't covered it. @grok and @xai posted no product news, so the Grok items come from @bot and Elon Musk. Audio note: today's narration uses Microsoft neural voices (edge-tts) because the Gemini voice files couldn't be retrieved in time.",
+          "zh": "这是一个比较安静的周末。Anthropic、谷歌、Meta、微软和 xAI 都没有发布新模型；DeepSeek、字节跳动、百度、腾讯和 MiniMax 也没有新模型消息（有报道称腾讯本周“发布”Hy4 预览版，其实是 8 月的旧闻，未收录）。《晚点》报道月之暗面正在准备更便宜的 Kimi Flash 模型，因尚未证实，未收录。维州教育部和 VCAA 没有新的 AI 指引，时间窗口内澳洲也没有新的学校 AI 政策。英格兰课程草案最早于 11 月 30 日公布，因为我们之前没有报道过，所以这次收录。@grok 和 @xai 没有发布产品消息，Grok 条目来自 @bot 和马斯克。 音频说明：由于今天未能及时取回 Gemini 语音文件，本期播报改用微软神经网络语音（edge-tts）。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "TechNode: Kimi Flash report (left out)",
+            "zh": "TechNode：Kimi Flash 报道（未收录）"
+          },
+          "href": "https://technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips/"
+        }
+      ],
+      "t": {
+        "en": 394.69,
+        "zh": 375.15
+      }
+    }
+  ],
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 433.424
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 412.944
+    }
+  }
+}

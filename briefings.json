@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-12",
+   "href": "2026-12-12/briefing.html",
+   "summary": {
+    "en": "OpenAI launches GPT-6.3 Astra, which hears audio and watches video directly and can work on one task for a day or more. Also: Anthropic raises its risk ratings over an unreleased \"Model 7\" and delays its next big training run, Google's SynthID Detector reads content credentials, Qwen-SVG makes pictures and sound as code, Kimi Work connects to 30+ office apps, SiliconFlow reports an API-key leak, Doubao gives teachers six months free, and England's draft computing curriculum adds AI from age five.",
+    "zh": "OpenAI 发布 GPT-6.3 Astra：能直接听音频、看视频，还能围绕一个任务连续工作一天以上。 另外：Anthropic 因未发布的“Model 7”上调风险评估并推迟下一次大规模训练，谷歌 SynthID 检测器可读取内容凭证，Qwen-SVG 用代码生成画面和声音，Kimi Work 接入 30 多款办公软件，硅基流动通报 API 密钥泄露风险，豆包向教师免费送 6 个月会员，英格兰计算机课程草案让 AI 从五岁学起。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-11",
    "href": "2026-12-11/briefing.html",
    "summary": {
