@@ -1,0 +1,576 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Weekend edition",
+      "zh": "由 JCAI Studio 精选整理 · 周末版"
+    },
+    "dateline": {
+      "en": "Sunday 13 December 2026",
+      "zh": "2026年12月13日 星期日"
+    },
+    "lede": {
+      "en": "<b>MiniMax limits its public M4 model and opens a stronger internal model only to vetted testers.</b> Also: Meta's PSIVal shows AI agents still struggle with months-long real-life tasks, Microsoft will keep Copilot away from unlabelled sensitive files, Grok 1.6T's training-data summary lists Cursor data, Claude Duet reaches CarPlay, Australia registers a children's privacy code covering AI chatbots, and a US study finds teacher AI tools lift learning for about $4 a student.",
+      "zh": "<b>MiniMax 限制公开版 M4 的部分能力，把更强的内部模型只开放给经过审核的测试者。</b>另外：Meta 的 PSIVal 显示 AI 智能体仍难以完成长达数月的真实生活任务，微软将让 Copilot 避开未贴标签的敏感文件，Grok 1.6T 的训练数据摘要列出 Cursor 数据，Claude Duet 登陆 CarPlay，澳洲注册涵盖 AI 聊天机器人的儿童隐私守则，美国研究发现教师用 AI 工具以每生约 4 美元的成本提升了学习效果。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Sunday 13 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 13 日星期日 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "psival",
+      "group": "companies",
+      "kicker": {
+        "en": "Meta · Research",
+        "zh": "Meta · 研究"
+      },
+      "title": {
+        "en": "Meta's new PSIVal test asks whether AI agents can help with real life over months, and even its best model passes only about one run in four",
+        "zh": "Meta 推出 PSIVal 测试：AI 智能体能否在几个月里真正帮人办成生活大事？它最强的模型也只有约四分之一的成功率"
+      },
+      "paras": [
+        {
+          "en": "Meta Superintelligence Labs introduced <b>PSIVal</b> (11 Dec, US time), a benchmark for \"personal agents\" such as its Muse assistant. Instead of grading one task at a time, it drops an agent into a simulated life, like buying a home, caring for a parent or changing careers, and checks whether it achieves the person's goals as things change over weeks or months.",
+          "zh": "Meta 超级智能实验室（美国时间 12 月 11 日）发布 <b>PSIVal</b>，专门评测 Muse 这类“个人智能体”。它不再一题一题地打分，而是把智能体放进模拟的生活场景，比如买房、照顾父母、转行，看它在几周甚至几个月的变化中能不能帮人达成目标。"
+        },
+        {
+          "en": "Meta calls version 0 \"a humble first step\": across 37 scenarios, even its strongest model \"barely passes one run in four\", and some runs fill the agent's context window up to 38 times. In other words, models that ace exam-style tests still struggle with long, messy, real-life jobs.",
+          "zh": "Meta 自己称这个 0 版是“谦虚的第一步”：在 37 个场景中，连它最强的模型也“勉强只能通过四分之一的运行”，有的运行甚至要把智能体的上下文窗口塞满多达 38 次。换句话说，考试型测试成绩很好的模型，面对漫长又杂乱的真实生活任务，依然很吃力。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Meta AI: PSIVal",
+            "zh": "Meta AI：PSIVal"
+          },
+          "href": "https://research.meta.ai/blog/psival"
+        }
+      ],
+      "t": {
+        "en": 29.44,
+        "zh": 29.7
+      }
+    },
+    {
+      "id": "copilot-purview",
+      "group": "companies",
+      "kicker": {
+        "en": "Microsoft · Privacy",
+        "zh": "微软 · 隐私"
+      },
+      "title": {
+        "en": "Microsoft will let IT teams keep Copilot away from sensitive files, even ones nobody has labelled",
+        "zh": "微软将允许 IT 团队让 Copilot 避开敏感文件，即使文件没有贴标签"
+      },
+      "paras": [
+        {
+          "en": "Microsoft is updating its <b>Purview</b> data-protection tools so administrators can stop Copilot and the Copilot Cowork agent from using files that contain certain kinds of sensitive data, such as ID or card numbers, <b>whether or not the file has a confidentiality label</b>. Until now, admins could mainly block files already labelled confidential. A public preview starts in <b>January 2027</b>, according to Digital Trends (reported 12 Dec), citing Microsoft's Ignite 2026 security update.",
+          "zh": "微软正在更新 <b>Purview</b> 数据保护工具：管理员可以阻止 Copilot 和 Copilot Cowork 智能体使用含有特定敏感信息（比如证件号、卡号）的文件，<b>不管这个文件有没有贴“机密”标签</b>。以前管理员主要只能拦截已经标为机密的文件。据 Digital Trends（12 月 12 日报道）引用微软 Ignite 2026 安全更新，公开预览将于 <b>2027 年 1 月</b>开始。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Digital Trends via Yahoo Tech",
+            "zh": "Digital Trends（Yahoo Tech 转载）"
+          },
+          "href": "https://tech.yahoo.com/ai/copilot/articles/microsoft-teaching-copilot-keep-hands-121339981.html"
+        }
+      ],
+      "t": {
+        "en": 71.39,
+        "zh": 66.28
+      }
+    },
+    {
+      "id": "grok-data",
+      "group": "companies",
+      "kicker": {
+        "en": "SpaceXSI (xAI) · Transparency",
+        "zh": "SpaceXSI（xAI）· 透明度"
+      },
+      "title": {
+        "en": "Grok 1.6T's EU training-data summary lists anonymised Cursor workflow data and Grok chats",
+        "zh": "Grok 1.6T 的欧盟训练数据摘要：包含匿名化的 Cursor 工作流数据和 Grok 对话"
+      },
+      "paras": [
+        {
+          "en": "SpaceX Super Intelligence, the company formerly called xAI, published a training-data summary for <b>Grok 1.6T</b> under the EU AI Act (11 Dec). It lists anonymised <b>workflow data from Cursor</b>, the coding app it bought in August, alongside interactions with Grok, public web data, licensed datasets and synthetic data. Reports note the summary doesn't say what a \"workflow record\" contains or how much data came from Cursor.",
+          "zh": "原名 xAI 的 SpaceX Super Intelligence 依照欧盟《人工智能法案》发布了 <b>Grok 1.6T</b> 的训练数据摘要（12 月 11 日）。其中列出了来自 <b>Cursor 的匿名化工作流数据</b>（Cursor 是它 8 月收购的编程软件），以及 Grok 用户对话、公开网页数据、授权数据集和合成数据。媒体指出，摘要没有说明“工作流记录”具体包含什么，也没说有多少数据来自 Cursor。"
+        },
+        {
+          "en": "Cursor's policy says it doesn't train on customer data when <b>Privacy Mode</b> is on, which is the default on Teams and Enterprise; individual users should check their own setting.",
+          "zh": "按照 Cursor 的政策，开启<b>隐私模式（Privacy Mode）</b>时不会用客户数据训练模型；团队版和企业版默认开启，个人用户最好自己去设置里确认一下。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "SpaceXSI legal disclosures",
+            "zh": "SpaceXSI 法律披露页"
+          },
+          "href": "https://spacexsi.com/legal"
+        },
+        {
+          "label": {
+            "en": "TeslaNorth report",
+            "zh": "TeslaNorth 报道"
+          },
+          "href": "https://teslanorth.com/2026/12/12/spacex-grok-1-6t-cursor-training-data/"
+        }
+      ],
+      "t": {
+        "en": 94.08,
+        "zh": 85.77
+      }
+    },
+    {
+      "id": "duet-carplay",
+      "group": "companies",
+      "kicker": {
+        "en": "Anthropic · Apps",
+        "zh": "Anthropic · 应用"
+      },
+      "title": {
+        "en": "Claude Duet now works in Apple CarPlay and on the Mac",
+        "zh": "Claude Duet 支持 Apple CarPlay，也上了 Mac"
+      },
+      "paras": [
+        {
+          "en": "Anthropic's <b>Claude Duet</b>, the work agent that checks your email and calendar and keeps working in the cloud after you close the app, now supports <b>Apple CarPlay</b>, joining the main Claude app there, and has launched on the Mac, 9to5Mac reported (12 Dec, US time). Duet left research preview this week for Pro, Max, Ultra and Team plans.",
+          "zh": "据 9to5Mac（美国时间 12 月 12 日）报道，Anthropic 的工作智能体 <b>Claude Duet</b> 现已支持 <b>Apple CarPlay</b>，和 Claude 主应用一起出现在车机上，同时也推出了 Mac 版。Duet 会查看你的邮件和日历，关掉应用后还能在云端继续干活；它本周刚结束研究预览，向 Pro、Max、Ultra 和 Team 用户开放。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "9to5Mac",
+            "zh": "9to5Mac"
+          },
+          "href": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/"
+        },
+        {
+          "label": {
+            "en": "Claude changelog: Duet",
+            "zh": "Claude 更新日志：Duet"
+          },
+          "href": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+        }
+      ],
+      "t": {
+        "en": 125.52,
+        "zh": 113.11
+      }
+    },
+    {
+      "id": "minimax-mim",
+      "group": "china",
+      "kicker": {
+        "en": "Lead story · MiniMax · Models",
+        "zh": "头条 · MiniMax · 模型"
+      },
+      "title": {
+        "en": "MiniMax holds back its strongest abilities: the public M4 is limited, and a stronger internal model, MIM, opens only to vetted testers",
+        "zh": "MiniMax 把最强能力“收着用”：公开版 M4 有所限制，更强的内部模型 MIM 只向经过审核的测试者开放"
+      },
+      "paras": [
+        {
+          "en": "Shanghai's MiniMax says that while building <b>M4</b>, the model showed abilities in frontier research that exceeded its own expectations, including the cryptography results it disclosed earlier. So it is using <b>tiered release</b>: the public M4 has some frontier abilities limited \"to prevent misuse at the source\", while an internal model, <b>MIM</b> (MiniMax Internal Model), keeps them. From 11 Dec, MIM opened a small closed beta for trusted institutions, companies and researchers, with application routes for organisations and individuals in mainland China.",
+          "zh": "MiniMax 表示，在研发 <b>M4</b> 时，模型在一些前沿研究中出现了超出内部预期的能力，比如此前披露的密码学相关研究。因此它采取<b>分级发布</b>：公开的 M4 正式版限制了部分前沿能力，“从源头防止技术被滥用”；内部模型 <b>MIM</b>（MiniMax Internal Model）则保留这些能力。从 12 月 11 日起，MIM 向受信任的机构、企业和研究人员开放小范围内测，申请渠道面向国内企业和个人。"
+        },
+        {
+          "en": "It fits a wider shift: The Defiant notes that of five new Chinese flagship models, only Moonshot's Kimi K3.1 Pro had released its weights by 11 Dec, with MiniMax and Z.ai saying theirs would follow after safety work. Earlier this month DeepSeek also said it may keep its most powerful models closed for safety reasons.",
+          "zh": "这也是一个更大的趋势：据 The Defiant 统计，五款新的中国旗舰模型里，截至 12 月 11 日只有月之暗面的 Kimi K3.1 Pro 公开了权重，MiniMax 和智谱 Z.ai 表示会在完成安全工作后再发布。本月早些时候，DeepSeek 也表示出于安全考虑，可能不开源它最强的模型。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "MiniMax: MIM closed beta",
+            "zh": "MiniMax：MIM 小范围内测"
+          },
+          "href": "https://www.minimax.cn/news/mim"
+        },
+        {
+          "label": {
+            "en": "Yicai",
+            "zh": "第一财经"
+          },
+          "href": "https://www.yicai.com/news/103478189.html"
+        },
+        {
+          "label": {
+            "en": "The Defiant: flagships without open weights",
+            "zh": "The Defiant：旗舰模型未开放权重"
+          },
+          "href": "https://thedefiant.io/frontier/ai/five-chinese-ai-flagships-debut-without-open-weights"
+        },
+        {
+          "label": {
+            "en": "SCMP: DeepSeek safety tiers",
+            "zh": "南华早报：DeepSeek 安全分级"
+          },
+          "href": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety"
+        }
+      ],
+      "t": {
+        "en": 136.65,
+        "zh": 122.64
+      }
+    },
+    {
+      "id": "au-privacy",
+      "group": "education",
+      "kicker": {
+        "en": "Australia · Policy",
+        "zh": "澳洲 · 政策"
+      },
+      "title": {
+        "en": "Australia registers a Children's Online Privacy Code that covers AI chatbots, and new powers against \"nudify\" apps take effect",
+        "zh": "澳洲注册《儿童网络隐私守则》，AI 聊天机器人也在其中；打击“一键脱衣”应用的新权力生效"
+      },
+      "paras": [
+        {
+          "en": "The federal government registered the <b>Children's Online Privacy Code</b> (announced 10 Dec). Online services likely to be used by children, explicitly including <b>AI chatbots</b>, must not collect children's data beyond the bare minimum by default, can't share it without consent and the child's best interests, must let families ask for permanent deletion, and can't use manipulative design to trick kids into sharing. Services have 12 months to prepare; it starts in <b>December 2027</b>.",
+          "zh": "联邦政府正式注册《<b>儿童网络隐私守则</b>》（12 月 10 日公布）。可能被儿童使用的网络服务，明确包括 <b>AI 聊天机器人</b>，默认只能收集最少量的儿童数据；没有同意、且不符合孩子最大利益时不得分享；必须允许家庭申请永久删除；也不能用诱导性设计骗孩子交出信息。平台有 12 个月准备，守则将于 <b>2027 年 12 月</b>生效。"
+        },
+        {
+          "en": "Separately, parts of the Digital Duty of Care Act are now in force: eSafety can order apps and websites built to make <b>fake nude images</b> to be removed or blocked, platforms get 24 hours on cyberbullying complaints, and penalties rise to $10.9 million per breach.",
+          "zh": "另外，《数字注意义务法案》的部分条款已经生效：eSafety 专员可以要求下架或屏蔽专门生成<b>虚假裸照</b>的应用和网站；平台处理网络欺凌投诉只有 24 小时；违规罚款提高到每次 1,090 万澳元。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Attorney-General: Children's Online Privacy Code",
+            "zh": "联邦总检察长：儿童网络隐私守则"
+          },
+          "href": "https://ministers.ag.gov.au/media-centre/albanese-government-raises-bar-childrens-online-privacy-10-12-2026"
+        },
+        {
+          "label": {
+            "en": "Minister Wells: new online safety powers",
+            "zh": "Wells 部长：网络安全新权力"
+          },
+          "href": "https://minister.infrastructure.gov.au/wells/media-release/new-powers-and-penalties-tackle-online-abuse"
+        }
+      ],
+      "t": {
+        "en": 192.23,
+        "zh": 169.74
+      }
+    },
+    {
+      "id": "booth-study",
+      "group": "education",
+      "kicker": {
+        "en": "Research · Teachers",
+        "zh": "研究 · 教师"
+      },
+      "title": {
+        "en": "US study: districts that bought AI tools for teachers saw better student learning, at about $4 per student",
+        "zh": "美国研究：为教师采购 AI 工具的学区，学生学习有所提升，成本约每人 4 美元"
+      },
+      "paras": [
+        {
+          "en": "Chicago Booth economist Christopher Campos and co-authors (11 Dec) matched US school districts' purchase records for <b>teacher-facing AI tools</b> with Years 3 to 8 achievement data, comparing them with nearby districts that didn't buy. They found the tools \"substantially\" improved learning, at around <b>$4 per student</b>, far below the $40 to $70 of cheap online tutoring. Teacher turnover also fell about 1.6%.",
+          "zh": "芝加哥大学布斯商学院经济学家 Christopher Campos 等人（12 月 11 日）把美国学区采购<b>教师用 AI 工具</b>的记录，和 3 到 8 年级的学业数据对照，并与附近没有采购的学区比较。结果发现，这些工具让学生学习“明显”进步，成本约为<b>每名学生 4 美元</b>，远低于便宜的网上辅导（40 到 70 美元）。教师流失率也下降了约 1.6%。"
+        },
+        {
+          "en": "The key seems to be <b>differentiation</b>: in 337,826 teacher chats, about 72% asked AI to adapt materials for student needs. Campos says to think of it as \"a bundle\": the gains came with professional development and school guidance, not just logins. Randomised trials are planned.",
+          "zh": "关键似乎在于<b>分层教学</b>：在 337,826 段教师对话中，约 72% 请 AI 根据学生需要调整材料。Campos 说要把它看成“一揽子”：效果来自工具加上教师培训和学校指导，而不只是开个账号。后续还会做随机对照试验。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Chicago Booth: What $4 per student can do",
+            "zh": "芝加哥布斯：每生 4 美元能做什么"
+          },
+          "href": "https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/stories/2026/what-$4-per-student-can-do"
+        }
+      ],
+      "t": {
+        "en": 238.73,
+        "zh": 210.65
+      }
+    },
+    {
+      "id": "schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools",
+        "zh": "给学校的建议"
+      },
+      "title": {
+        "en": "For schools: what today's news means in the classroom",
+        "zh": "给学校：今天的新闻对课堂意味着什么"
+      },
+      "paras": [],
+      "sources": [
+        {
+          "label": {
+            "en": "Victoria: Generative AI policy",
+            "zh": "维州：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        },
+        {
+          "label": {
+            "en": "eSafety: report image-based abuse",
+            "zh": "eSafety：举报基于图像的虐待"
+          },
+          "href": "https://www.esafety.gov.au/report"
+        }
+      ],
+      "bullets": [
+        {
+          "en": "<b>Audit the chatbots students use.</b> The new privacy code doesn't bite until December 2027, but it's a good checklist now: does the tool collect only what it needs, and can data be deleted? That lines up with Victoria's rule of no personal information without the right consent.",
+          "zh": "<b>盘点学生在用的聊天机器人。</b>新隐私守则 2027 年 12 月才生效，但现在就可以当清单用：这个工具是不是只收集必要的数据？数据能不能删除？这和维州“未经适当同意不得上传个人信息”的规定一致。"
+        },
+        {
+          "en": "<b>Brief your wellbeing team on nudify apps.</b> eSafety can now block these services. Make sure staff know how students can report image-based abuse at esafety.gov.au.",
+          "zh": "<b>和学生健康团队通个气。</b>eSafety 现在可以屏蔽“一键脱衣”类应用。确保老师们知道学生可以通过 esafety.gov.au 举报基于图像的虐待。"
+        },
+        {
+          "en": "<b>Buy the bundle, not just the login.</b> The Booth study suggests AI for teachers works best with PD and clear leadership guidance, especially for differentiation.",
+          "zh": "<b>买的是“一揽子”，不只是账号。</b>布斯的研究提示，教师用 AI 配上培训和清晰的学校指导效果最好，尤其是在分层教学上。"
+        },
+        {
+          "en": "<b>Using Microsoft 365 Copilot?</b> Ask IT whether the January Purview preview could keep files with student IDs or other sensitive data out of Copilot's answers.",
+          "zh": "<b>学校在用 Microsoft 365 Copilot？</b>问问 IT：1 月的 Purview 预览功能，能不能让含学生编号等敏感信息的文件不进入 Copilot 的回答。"
+        }
+      ],
+      "t": {
+        "en": 277.07,
+        "zh": 247.95
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "ChatGPT / OpenAI · Notion · Grok",
+        "zh": "ChatGPT / OpenAI · Notion · Grok"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "sources": [],
+      "items": [
+        {
+          "paras": [
+            {
+              "en": "Codex lead Tibo (@thsottiaux): \"GPT-6.3 Astra answers well to time-based constraints. Try telling it 'Quick, I need this in 2 mins' or 'You can take 20 mins on this…'\" (about 18k likes, 12 Dec, 5:17 pm Melbourne time).",
+              "zh": "Codex 负责人 Tibo（@thsottiaux）：“GPT-6.3 Astra 很听时间要求。试试跟它说‘快，我 2 分钟内要’，或者‘这个你可以花 20 分钟，不急，我更想要精致一点’”（约 1.8 万点赞，墨尔本时间 12 月 12 日下午 5:17）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@thsottiaux",
+              "href": "https://x.com/thsottiaux/status/2131634402371518654"
+            }
+          ],
+          "head": {
+            "en": "ChatGPT / OpenAI",
+            "zh": "ChatGPT / OpenAI"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "He later added: \"We have legit never seen adoption of a model grow this fast\", saying GPT-6.3 Astra speeds were slightly degraded while OpenAI shifts compute (about 6.2k likes, 13 Dec, 5:12 am). Sam Altman reposted it.",
+              "zh": "他随后又说：“我们真的从没见过一个模型的使用量涨得这么快”，并表示 GPT-6.3 Astra 的速度略有下降，OpenAI 正在紧急调配算力（约 6,200 点赞，12 月 13 日早上 5:12）。Sam Altman 也转发了。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@thsottiaux",
+              "href": "https://x.com/thsottiaux/status/2131814510151516209"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "OpenAI president Greg Brockman: \"software is becoming disposable, and taste is becoming the moat\" (about 13.5k likes, 12 Dec, 8:42 pm).",
+              "zh": "OpenAI 总裁 Greg Brockman：“软件正在变得用完即弃，品味正在成为护城河”（约 1.35 万点赞，12 月 12 日晚 8:42）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@gdb",
+              "href": "https://x.com/gdb/status/2131686169880809662"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "Notion co-founder Akshay Kothari: \"It's been just 100 hours since the launch of interoperable-context.org\", the effort to let AI context move between apps, saying several new supporters joined and \"The real work has just begun!\" (12 Dec, 11:20 am).",
+              "zh": "Notion 联合创始人 Akshay Kothari：“interoperable-context.org 上线才 100 个小时”，这个项目希望让 AI 的上下文能在不同应用之间流动；他说又有几家新支持者加入，“真正的工作才刚开始！”（12 月 12 日上午 11:20）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@akothari",
+              "href": "https://x.com/akothari/status/2131544637689209331"
+            }
+          ],
+          "head": {
+            "en": "Notion",
+            "zh": "Notion"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@build: \"GPT-6.3 Astra is now available in <b>Grok Build</b>. Priced at $8/M input, $40/M output tokens\" (about 5.2k likes, 12 Dec, 12:24 pm).",
+              "zh": "@build：“GPT-6.3 Astra 现已登陆 <b>Grok Build</b>，价格为每百万输入 token 8 美元、输出 40 美元”（约 5,200 点赞，12 月 12 日中午 12:24）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@build",
+              "href": "https://x.com/build/status/2131560737151811803"
+            }
+          ],
+          "head": {
+            "en": "Grok",
+            "zh": "Grok"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "Elon Musk: \"Before buying things for your business or home, ask Grok @Bot to research the best products and prices\" (about 24k likes, 13 Dec, 4:33 am). As always, double-check prices yourself.",
+              "zh": "马斯克：“给公司或家里买东西之前，先让 Grok @Bot 帮你调研最好的产品和价格”（约 2.4 万点赞，12 月 13 日凌晨 4:33）。当然，价格最好还是自己再核对一下。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2131804590106431526"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 316.17,
+        "zh": 284.18
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Open-weight model",
+        "zh": "开放权重模型（Open-weight model）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> an open-weight model is an AI model whose trained \"weights\", the billions of numbers that hold everything it learned, are published so anyone can download and run it themselves.",
+          "zh": "<b>一句话：</b>开放权重模型，就是把训练好的“权重”公开的 AI 模型。权重是模型里几十亿个数字，装着它学到的全部本事；公开以后，谁都可以下载到自己电脑或服务器上运行。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> a closed model is like a restaurant dish: you can order it, but the kitchen stays secret. An open-weight model is like getting the finished recipe card, so you can cook it at home. (You still don't get the shopping receipts, meaning the training data.)",
+          "zh": "<b>生活类比：</b>封闭模型像餐厅里的招牌菜，你能点，但厨房不让进；开放权重模型像把做好的菜谱卡交给你，在家也能做。（不过你拿不到“买菜清单”，也就是训练数据。）"
+        },
+        {
+          "en": "<b>Tiny example:</b> today's story: MiniMax and Z.ai are holding back their newest flagship weights until safety work is done, while Moonshot has already released Kimi K3.1 Pro's.",
+          "zh": "<b>小例子：</b>就像今天的新闻：MiniMax 和智谱 Z.ai 要等安全工作做完才公开新旗舰的权重，而月之暗面已经公开了 Kimi K3.1 Pro 的权重。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> open weights let schools and small businesses run AI on their own machines, keeping data in-house and costs low. But once released, they can't be taken back, which is why labs now debate what's safe to share.",
+          "zh": "<b>跟你有什么关系：</b>开放权重让学校和小企业能在自己的设备上跑 AI，数据不出门，成本也低。但权重一旦公开就收不回来，所以各家实验室现在都在讨论，什么能放心公开。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IBM: What are open weights?",
+            "zh": "IBM：什么是开放权重？"
+          },
+          "href": "https://www.ibm.com/think/topics/open-weights"
+        }
+      ],
+      "t": {
+        "en": 374.11,
+        "zh": 340.92
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "缺口"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到的内容"
+      },
+      "paras": [
+        {
+          "en": "A quiet weekend. No new models from OpenAI, Anthropic, Google, Meta, Microsoft or xAI after Friday's GPT-6.3 Astra launch, and no new model releases from DeepSeek, Qwen, Kimi, ByteDance, Baidu or Tencent in the window. We left out a report that Moonshot is preparing a cheaper Kimi Flash model as it isn't confirmed, and older items that resurfaced (Cursor renamed Grok Build on 30 Nov; Qwen4-35B-A3B from 4 Dec; DeepSeek's DeepInfer from early Dec). No new Victorian Department of Education or VCAA AI guidance. The Australian privacy code was announced on 10 Dec, slightly before this window, and included because we hadn't covered it. @AnthropicAI and @claudeai posted nothing in the window, so there's no Claude item on X, and @grok and @xai posted no product news. Audio note: today's narration uses Microsoft neural voices (edge-tts) because files from the Gemini voice worker currently can't be downloaded.",
+          "zh": "这是一个安静的周末。继周五 GPT-6.3 Astra 发布后，OpenAI、Anthropic、谷歌、Meta、微软和 xAI 都没有新模型；时间窗口内 DeepSeek、千问、Kimi、字节跳动、百度和腾讯也没有新模型发布。月之暗面准备更便宜的 Kimi Flash 模型的报道尚未证实，未收录；一些重新被翻出来的旧闻也未收录（Cursor 于 11 月 30 日更名 Grok Build；Qwen4-35B-A3B 发布于 12 月 4 日；DeepSeek 的 DeepInfer 发布于 12 月初）。维州教育部和 VCAA 没有新的 AI 指引。澳洲儿童隐私守则于 12 月 10 日公布，略早于本期时间窗口，因为之前没报道过，所以这次收录。@AnthropicAI 和 @claudeai 在时间窗口内没有发帖，所以 X 动态里没有 Claude 条目；@grok 和 @xai 也没有产品消息。 音频说明：由于目前无法下载 Gemini 语音工作流生成的文件，本期播报改用微软神经网络语音（edge-tts）。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "TechNode: Kimi Flash report (left out)",
+            "zh": "TechNode：Kimi Flash 报道（未收录）"
+          },
+          "href": "https://technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips/"
+        }
+      ],
+      "t": {
+        "en": 427.61,
+        "zh": 391.61
+      }
+    }
+  ],
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 463.151
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 426.24
+    }
+  }
+}

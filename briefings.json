@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-13",
+   "href": "2026-12-13/briefing.html",
+   "summary": {
+    "en": "MiniMax limits its public M4 model and opens a stronger internal model only to vetted testers. Also: Meta's PSIVal shows AI agents still struggle with months-long real-life tasks, Microsoft will keep Copilot away from unlabelled sensitive files, Grok 1.6T's training-data summary lists Cursor data, Claude Duet reaches CarPlay, Australia registers a children's privacy code covering AI chatbots, and a US study finds teacher AI tools lift learning for about $4 a student.",
+    "zh": "MiniMax 限制公开版 M4 的部分能力，把更强的内部模型只开放给经过审核的测试者。 另外：Meta 的 PSIVal 显示 AI 智能体仍难以完成长达数月的真实生活任务，微软将让 Copilot 避开未贴标签的敏感文件，Grok 1.6T 的训练数据摘要列出 Cursor 数据，Claude Duet 登陆 CarPlay，澳洲注册涵盖 AI 聊天机器人的儿童隐私守则，美国研究发现教师用 AI 工具以每生约 4 美元的成本提升了学习效果。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-12",
    "href": "2026-12-12/briefing.html",
    "summary": {
