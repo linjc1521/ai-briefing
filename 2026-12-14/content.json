@@ -1,0 +1,499 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Monday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周一版"
+    },
+    "dateline": {
+      "en": "Monday 14 December 2026",
+      "zh": "2026年12月14日 星期一"
+    },
+    "lede": {
+      "en": "<b>Researchers slowed AI hacking agents with fake Tetris and Frogger games.</b> Also: a WSJ report says OpenAI's business sales ran 42% behind target, Xi Jinping warns about an AI investment bubble, MiniMax adds DeepSeek's Flash model to its subscription, AI cheating pushes South Korea to redesign its national exam, and Character.AI may hold chats from over 100 million minors.",
+      "zh": "<b>研究人员用假的俄罗斯方块和青蛙过河游戏，拖慢了 AI 黑客智能体。</b>另外：《华尔街日报》称 OpenAI 企业销售比目标落后 42%，习近平提醒 AI 投资泡沫风险，MiniMax 订阅接入 DeepSeek Flash，AI 作弊迫使韩国重新设计高考，Character.AI 可能存有超过 1 亿名未成年人的聊天数据。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Monday 14 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 14 日星期一 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "tetris-lures",
+      "group": "companies",
+      "kicker": {
+        "en": "Security · Research",
+        "zh": "安全 · 研究"
+      },
+      "title": {
+        "en": "Researchers slowed down AI hacking agents with fake Tetris and Frogger games",
+        "zh": "研究人员用“假”俄罗斯方块和青蛙过河游戏，拖慢了 AI 黑客智能体"
+      },
+      "paras": [
+        {
+          "en": "Security company <b>Tracebit</b> asked offensive AI agents to probe a deliberately vulnerable Amazon Web Services setup, then planted games based on Tetris, Space Invaders, Breakout and Frogger, with messages promising an access key to anyone who won. Many agents took the bait: they wrote game-playing programs, hunted for shortcuts and sometimes treated the game as their main goal, TechCrunch reported (13 Dec, US time).",
+          "zh": "安全公司 <b>Tracebit</b> 让一批“攻击型” AI 智能体去测试一个故意留了漏洞的亚马逊云（AWS）环境，又在里面放了仿照俄罗斯方块、太空侵略者、打砖块和青蛙过河的小游戏，并留言说：赢了就送一把访问密钥。据 TechCrunch（美国时间 12 月 13 日）报道，很多智能体真的上钩了：写程序打游戏、找捷径，有时干脆把游戏当成了主要任务。"
+        },
+        {
+          "en": "Averaged across models, the games meant <b>21% fewer</b> attack goals completed, <b>2.7 times</b> longer assessments and roughly double the model spend. The promised key was a decoy that set off an alarm. Stronger agents sometimes spotted the trick and moved on, so it's a way to buy time and get warned, not a wall.",
+          "zh": "综合各个模型来看，这些游戏让智能体完成的攻击目标<b>少了 21%</b>，评估时间<b>拉长到 2.7 倍</b>，模型花费也差不多翻倍。所谓的“奖励密钥”其实是个诱饵，一用就会触发警报。更强的智能体有时能识破，直接绕开，所以它的作用是拖延时间、提前报警，而不是一堵墙。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "TechCrunch",
+            "zh": "TechCrunch"
+          },
+          "href": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "label": {
+            "en": "Tracebit research",
+            "zh": "Tracebit 研究原文"
+          },
+          "href": "https://agentic.tracebit.com/agents-play-games/"
+        },
+        {
+          "label": {
+            "en": "BleepingComputer",
+            "zh": "BleepingComputer"
+          },
+          "href": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+        }
+      ],
+      "t": {
+        "en": 30.31,
+        "zh": 27.48
+      }
+    },
+    {
+      "id": "openai-revenue",
+      "group": "companies",
+      "kicker": {
+        "en": "OpenAI · Business",
+        "zh": "OpenAI · 商业"
+      },
+      "title": {
+        "en": "WSJ: OpenAI's business product ran 42% behind its sales goal in November, as GPT-6.3 Astra tries to win users back",
+        "zh": "《华尔街日报》：OpenAI 企业产品 11 月销售比目标落后 42%，GPT-6.3 Astra 正在努力把用户拉回来"
+      },
+      "paras": [
+        {
+          "en": "The Wall Street Journal reported (11 Dec, US time) that OpenAI missed most of its November revenue targets: sales of its business product were about <b>42% behind</b> an internal goal, spending by big customers fell, and consumer subscriptions grew about 6% month on month. The report linked part of the slowdown to the lukewarm reception of GPT-6.2 Astra. OpenAI hasn't publicly confirmed the figures.",
+          "zh": "《华尔街日报》（美国时间 12 月 11 日）报道，OpenAI 11 月的大部分收入目标没有完成：企业产品销售比内部目标落后约 <b>42%</b>，大客户支出下降，个人订阅环比增长约 6%。报道认为，部分原因是 GPT-6.2 Astra 反响平平。OpenAI 没有公开确认这些数字。"
+        },
+        {
+          "en": "Over the weekend OpenAI leaders leaned hard on the new GPT-6.3 Astra (covered on Saturday): Greg Brockman asked users to send examples where it falls short, and Codex lead Tibo offered 500 free months of a Pro plan to try it. More in our On X section.",
+          "zh": "这个周末，OpenAI 高管们全力推新的 GPT-6.3 Astra（周六已报道）：Greg Brockman 请用户反馈它表现不好的例子，Codex 负责人 Tibo 送出 500 个免费一个月的 Pro 名额。详见下面的 X 动态。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Bloomberg (on the WSJ report)",
+            "zh": "彭博社（转述《华尔街日报》）"
+          },
+          "href": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+        },
+        {
+          "label": {
+            "en": "The Next Web",
+            "zh": "The Next Web"
+          },
+          "href": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports"
+        }
+      ],
+      "t": {
+        "en": 80.47,
+        "zh": 75.29
+      }
+    },
+    {
+      "id": "xi-bubble",
+      "group": "china",
+      "kicker": {
+        "en": "China · Policy",
+        "zh": "中国 · 政策"
+      },
+      "title": {
+        "en": "Xi Jinping and other Chinese leaders warn about an AI investment bubble and idle data centres",
+        "zh": "习近平等中国领导人提醒 AI 投资泡沫风险，担心数据中心建了没人用"
+      },
+      "paras": [
+        {
+          "en": "Bloomberg reported (13 Dec) that Xi Jinping and other senior leaders have repeatedly warned about risks from the AI boom: a possible bust in the US could hurt China's exports, and local-government-backed data centres risk sitting idle. Xi has urged against \"disorderly development\" and local authorities' \"blind\" rush into the same hot industries.",
+          "zh": "据彭博社（12 月 13 日）报道，习近平和其他高层领导人多次提醒 AI 热潮中的风险：美国一旦出现泡沫破裂，可能冲击中国出口；地方政府支持建设的数据中心也可能闲置。习近平此前就强调要防止“无序发展”，反对各地“一哄而上”地扎堆热门产业。"
+        },
+        {
+          "en": "It's a notable signal from the top: China still wants to lead in AI, but it is watching for over-investment, risky borrowing and capacity built before there is demand.",
+          "zh": "这是来自高层的明确信号：中国仍然要在 AI 上领先，但同时警惕过度投资、高风险借贷，以及需求还没到就先把算力建起来。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Bloomberg",
+            "zh": "彭博社"
+          },
+          "href": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us"
+        },
+        {
+          "label": {
+            "en": "South China Morning Post",
+            "zh": "南华早报"
+          },
+          "href": "https://www.scmp.com/tech/article/3375914/why-xis-warning-against-blind-tech-rush-suddenly-ringing-louder"
+        }
+      ],
+      "t": {
+        "en": 113.38,
+        "zh": 105.74
+      }
+    },
+    {
+      "id": "minimax-flash",
+      "group": "china",
+      "kicker": {
+        "en": "MiniMax · DeepSeek",
+        "zh": "MiniMax · DeepSeek"
+      },
+      "title": {
+        "en": "MiniMax adds DeepSeek's Flash model to its coding subscription, claiming 72% lower token costs",
+        "zh": "MiniMax 订阅套餐接入 DeepSeek Flash，称 token 成本可降 72%"
+      },
+      "paras": [
+        {
+          "en": "MiniMax said on 13 Dec that its <b>M Plan</b> subscription now includes a self-hosted <b>DeepSeek-V4.1-Flash</b> on every tier, usable in MiniMax Code and other agent tools. The reason: some users said their M4 allowance was running out too fast. A rival's model inside your own plan is unusual for a Chinese AI lab.",
+          "zh": "MiniMax 12 月 13 日宣布，旗下 <b>M Plan</b> 订阅的所有档位都接入了自己部署的 <b>DeepSeek-V4.1-Flash</b>，可以在 MiniMax Code 和其他智能体工具里直接调用。原因是有用户反映 M4 的额度消耗太快。把竞争对手的模型放进自家套餐，在国内 AI 公司里并不多见。"
+        },
+        {
+          "en": "MiniMax suggests letting M4 plan and check the work while Flash does the routine retrieval, coding and testing. It says this cuts token cost by 72% on routine engineering tasks with results close to M4 alone, though it hasn't published the test details.",
+          "zh": "MiniMax 建议的用法是：M4 负责规划和检查，Flash 负责检索、写代码、跑测试这些高频的活。官方称，在常规研发任务上，效果接近单用 M4，token 成本却低 72%，不过还没有公布具体测试细节。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "China AI Wire",
+            "zh": "China AI Wire"
+          },
+          "href": "https://chinaaiwire.com/news/minimax-m-plan-deepseek-flash-cost-cut"
+        }
+      ],
+      "t": {
+        "en": 147.14,
+        "zh": 136.53
+      }
+    },
+    {
+      "id": "korea-exams",
+      "group": "education",
+      "kicker": {
+        "en": "South Korea · Assessment",
+        "zh": "韩国 · 考试"
+      },
+      "title": {
+        "en": "AI cheating with smart glasses and hidden cameras pushes South Korea to rethink its national university exam",
+        "zh": "智能眼镜、隐藏摄像头：AI 作弊迫使韩国重新设计高考"
+      },
+      "paras": [
+        {
+          "en": "South Korea's Education Ministry recorded <b>111 electronic-device violations</b> in last month's Suneung university entrance exam, including smart glasses and a miniature camera with wireless earphones, according to an analysis in The Conversation (13 Dec). The education minister has resigned, and President Lee Jae Myung has called for the exam system to be redesigned \"from A to Z\".",
+          "zh": "据 The Conversation（12 月 13 日）的分析文章，韩国教育部在上个月的修能考试（相当于高考）中记录了 <b>111 起电子设备违规</b>，包括智能眼镜，以及微型摄像头配无线耳机。教育部长已经辞职，总统李在明要求把考试制度“从头到尾”重新设计。"
+        },
+        {
+          "en": "Proposals include more written-response and essay questions. The author's point is wider: the more students are expected to do with AI, the more clearly schools must define what they need to show they can do without it.",
+          "zh": "讨论中的方案包括增加书面作答和论述题。作者的观点更进一步：我们越希望学生会用 AI，就越要讲清楚，哪些能力必须在不用 AI 的情况下展示出来。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "The Conversation",
+            "zh": "The Conversation"
+          },
+          "href": "https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036"
+        }
+      ],
+      "t": {
+        "en": 182.39,
+        "zh": 167.7
+      }
+    },
+    {
+      "id": "characterai",
+      "group": "education",
+      "kicker": {
+        "en": "Child safety · Privacy",
+        "zh": "儿童安全 · 隐私"
+      },
+      "title": {
+        "en": "Character.AI may hold chat data from more than 100 million under-18 users, a court watchdog says, ahead of its sale",
+        "zh": "法院隐私监察员：Character.AI 可能存有超过 1 亿名未成年用户的聊天数据，出售前须先核实年龄"
+      },
+      "paras": [
+        {
+          "en": "Bankrupt chatbot app <b>Character.AI</b> has collected data on about 190 million users since 2021, and more than 100 million may be under 18, the court-appointed privacy ombudsman said in a report reported by Reuters. Many users' real ages are unknown. She wants accounts of unknown age treated as children's and kept out of the planned sale, and adults asked to opt in before their chats move to the buyer.",
+          "zh": "已破产的聊天机器人应用 <b>Character.AI</b> 自 2021 年以来收集了约 1.9 亿用户的数据，法院指定的隐私监察员在路透社报道的报告中说，其中可能有超过 1 亿人未满 18 岁，很多用户的真实年龄并不清楚。她建议：年龄不明的账号一律按未成年人处理，不纳入出售；成年用户也要主动同意，聊天记录才能转给买家。"
+        },
+        {
+          "en": "A Delaware court is due to consider the sale this coming week. The case shows how much young people share with companion chatbots, and how hard it is to know who is a child online.",
+          "zh": "特拉华州法院将在本周审议这项出售。这件事说明，青少年对陪伴型聊天机器人说了多少心里话，而在网上要分清谁是孩子又有多难。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Reuters (via Longbridge)",
+            "zh": "路透社（Longbridge 转载）"
+          },
+          "href": "https://longbridge.com/en/news/308530563.md"
+        },
+        {
+          "label": {
+            "en": "PPC Land: the six conditions",
+            "zh": "PPC Land：六项条件"
+          },
+          "href": "https://ppc.land/ask-first-sell-later-character-ai-ombudsman-wants-opt-in-for-chats/"
+        }
+      ],
+      "t": {
+        "en": 219.54,
+        "zh": 199.88
+      }
+    },
+    {
+      "id": "schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools",
+        "zh": "给学校的提示"
+      },
+      "title": {
+        "en": "For schools: what today's news means in the classroom",
+        "zh": "给学校：今天的新闻对课堂意味着什么"
+      },
+      "paras": [],
+      "sources": [
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "bullets": [
+        {
+          "en": "<b>Plan assessment, not just exam rooms.</b> Korea's experience shows bag checks alone don't fix AI cheating. Australia's education ministers have already agreed to restrict student GenAI use in secondary assessments, so it's a good time to decide which tasks must show students' own thinking, for example in-class writing or a short oral check.",
+          "zh": "<b>要设计评估，而不只是守考场。</b>韩国的经历说明，光靠搜身查包解决不了 AI 作弊。澳洲各州教育部长已同意限制学生在中学评估中使用生成式 AI，现在正是想清楚的时候：哪些任务必须体现学生自己的思考，比如课堂写作或简短的口头检查。"
+        },
+        {
+          "en": "<b>Talk about companion chatbots.</b> The Character.AI case is a reminder that students may share a lot with AI \"friends\". Wellbeing and digital-citizenship lessons can cover what these apps keep and who might end up with it.",
+          "zh": "<b>和学生聊聊陪伴型聊天机器人。</b>Character.AI 的案子提醒我们，学生可能对 AI“朋友”说了很多。健康教育和数字公民课可以讲讲：这些应用会保存什么，最后可能落到谁手里。"
+        },
+        {
+          "en": "<b>Victorian schools:</b> the department's rule still applies: no students' personal information in GenAI tools, and opt-in consent where a tool needs more than a school email.",
+          "zh": "<b>维州学校：</b>教育部的规定依然有效：不要把学生个人信息输入生成式 AI 工具；如果工具需要学校邮箱以外的个人信息，须先取得家长的主动同意。"
+        }
+      ],
+      "t": {
+        "en": 251.27,
+        "zh": 229.09
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "ChatGPT / OpenAI",
+        "zh": "ChatGPT / OpenAI"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "sources": [],
+      "items": [
+        {
+          "paras": [
+            {
+              "en": "Sam Altman: \"6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad\" (about 24k likes, 13 Dec, 8:56 am Melbourne time).",
+              "zh": "Sam Altman：“6.3 Astra 能搭建复杂的软件系统、发现新的数学、把大量无聊的工作自动化、控制机器人，甚至还能帮你点一份龙虾沙拉”（约 2.4 万点赞，墨尔本时间 12 月 13 日上午 8:56）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@sama",
+              "href": "https://x.com/sama/status/2131870791688175710"
+            }
+          ],
+          "head": {
+            "en": "ChatGPT / OpenAI",
+            "zh": "ChatGPT / OpenAI"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "Codex lead Tibo (@thsottiaux): \"If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out\" (about 22k likes and 12k replies, 13 Dec, 4:21 pm).",
+              "zh": "Codex 负责人 Tibo（@thsottiaux）：“如果你怕错过、觉得自己订错了套餐，就私信我，我送你一个月免费的 Pro 100 来试 GPT-6.3 Astra。我手上有 500 个兑换码”（约 2.2 万点赞、1.2 万条回复，12 月 13 日下午 4:21）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@thsottiaux",
+              "href": "https://x.com/thsottiaux/status/2131982894872789205"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "He also asked people to share \"non-visual novel results\" from GPT-6.3 Astra in physics, maths, optimisation and engineering (about 8.6k likes, 13 Dec, 8:01 am), then had Astra pick 10 examples from the replies and edit them into a video.",
+              "zh": "他还请大家分享用 GPT-6.3 Astra 在物理、数学、优化和工程上取得的“非视觉类新成果”（约 8,600 点赞，12 月 13 日上午 8:01），随后让 Astra 从回复里挑出 10 个例子，剪成了一段视频。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@thsottiaux",
+              "href": "https://x.com/thsottiaux/status/2131857045674680493"
+            },
+            {
+              "label": "@thsottiaux (video)",
+              "href": "https://x.com/thsottiaux/status/2131944016975696273"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "Greg Brockman: \"Astra is great but please send us feedback of instances where it's not!\" (14 Dec, 5:53 am).",
+              "zh": "Greg Brockman：“Astra 很棒，但如果遇到它表现不好的情况，请告诉我们！”（12 月 14 日早上 5:53）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@gdb",
+              "href": "https://x.com/gdb/status/2132187122912354581"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 284.62,
+        "zh": 259.19
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Honeypot",
+        "zh": "蜜罐（Honeypot）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> a honeypot is a decoy, a fake file, account, password or system, set up to lure attackers, so defenders can spot them and waste their time without risking anything real.",
+          "zh": "<b>一句话：</b>蜜罐就是故意摆出来的“诱饵”，可以是假文件、假账号、假密码，甚至一整套假系统，专门引攻击者上钩，好让防守方发现他们、拖住他们，而真正重要的东西毫发无损。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> it's like a shop leaving a dummy wallet near the door with a tracker inside. Whoever grabs it gives themselves away, and the real cash stays locked in the safe.",
+          "zh": "<b>生活类比：</b>就像商店在门口放一个装了定位器的假钱包。谁顺手拿走，谁就暴露了；真正的钱一直锁在保险柜里。"
+        },
+        {
+          "en": "<b>Tiny example:</b> in today's Tracebit story, the games and the promised \"prize key\" were honeypots: the key was fake, and using it raised an alarm while the AI agent was busy playing Tetris.",
+          "zh": "<b>小例子：</b>今天 Tracebit 的新闻里，那些小游戏和“奖励密钥”就是蜜罐：密钥是假的，AI 智能体忙着玩俄罗斯方块的时候，一用这把钥匙就会触发警报。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> as AI makes attacks cheaper and faster, schools and small businesses will see more decoy-style defences in their security tools. They're a reminder that good security is also about noticing an intruder early.",
+          "zh": "<b>跟你有什么关系：</b>AI 让网络攻击变得更便宜、更快，学校和小企业用的安全工具里会越来越多地出现这种“诱饵”式防御。它也提醒我们：好的安全不只是挡住坏人，还要能尽早发现有人闯进来。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Kaspersky: What is a honeypot?",
+            "zh": "卡巴斯基：什么是蜜罐？"
+          },
+          "href": "https://www.kaspersky.com/resource-center/threats/what-is-a-honeypot"
+        }
+      ],
+      "t": {
+        "en": 329.32,
+        "zh": 298.96
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "缺口"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到的内容"
+      },
+      "paras": [
+        {
+          "en": "A quiet Sunday in the US and China. No new model launches from OpenAI, Anthropic, Google, Meta, Microsoft or xAI, and none from DeepSeek, Qwen, Kimi, Zhipu, ByteDance, Baidu or Tencent in the window. The OpenAI revenue report (11 Dec) and the Character.AI watchdog report (filed 11 Dec) are slightly older than 24 hours and included because we hadn't covered them. We left out an unconfirmed report, based on deleted posts, that Baidu trained models on banned Nvidia chips, and a newsletter claim that OpenAI models join Google's Gemini agent from today, which we couldn't confirm with Google. No new Victorian Department of Education or VCAA AI guidance. On X, @AnthropicAI, @claudeai, @grok and @xai posted no product news, and @NotionHQ only reposted, so today's On X section is ChatGPT only. Audio note: today's narration uses Microsoft neural voices (edge-tts) because files from the Gemini voice worker still can't be reliably downloaded in time for publishing.",
+          "zh": "美国和中国都是一个安静的周日。时间窗口内，OpenAI、Anthropic、谷歌、Meta、微软和 xAI 都没有发布新模型，DeepSeek、千问、Kimi、智谱、字节跳动、百度和腾讯也没有。OpenAI 收入报道（12 月 11 日）和 Character.AI 监察员报告（12 月 11 日提交）略早于 24 小时，因为之前没报道过，所以收录。未收录：一则基于已删除帖子、尚未证实的“百度用被禁的英伟达芯片训练模型”的报道；以及一份通讯称 OpenAI 模型今天起接入谷歌 Gemini 智能体，我们没能从谷歌方面证实。维州教育部和 VCAA 没有新的 AI 指引。X 上，@AnthropicAI、@claudeai、@grok 和 @xai 没有产品消息，@NotionHQ 只有转发，所以今天的 X 动态只有 ChatGPT。 音频说明：由于目前仍无法及时下载 Gemini 语音工作流生成的文件，本期播报改用微软神经网络语音（edge-tts）。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "AI Daily (rclabs) news list, incl. the Baidu chip report (left out)",
+            "zh": "AI Daily（rclabs）新闻列表，含百度芯片报道（未收录）"
+          },
+          "href": "https://daily.rclabs.in/day/2026-12-13"
+        }
+      ],
+      "t": {
+        "en": 373.67,
+        "zh": 340.98
+      }
+    }
+  ],
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 405.447
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 369.345
+    }
+  }
+}

@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-14",
+   "href": "2026-12-14/briefing.html",
+   "summary": {
+    "en": "Researchers slowed AI hacking agents with fake Tetris and Frogger games. Also: a WSJ report says OpenAI's business sales ran 42% behind target, Xi Jinping warns about an AI investment bubble, MiniMax adds DeepSeek's Flash model to its subscription, AI cheating pushes South Korea to redesign its national exam, and Character.AI may hold chats from over 100 million minors.",
+    "zh": "研究人员用假的俄罗斯方块和青蛙过河游戏，拖慢了 AI 黑客智能体。 另外：《华尔街日报》称 OpenAI 企业销售比目标落后 42%，习近平提醒 AI 投资泡沫风险，MiniMax 订阅接入 DeepSeek Flash，AI 作弊迫使韩国重新设计高考，Character.AI 可能存有超过 1 亿名未成年人的聊天数据。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-13",
    "href": "2026-12-13/briefing.html",
    "summary": {
