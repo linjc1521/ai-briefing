@@ -1,0 +1,698 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Tuesday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周二版"
+    },
+    "dateline": {
+      "en": "Tuesday 15 December 2026",
+      "zh": "2026年12月15日 星期二"
+    },
+    "lede": {
+      "en": "<b>OpenAI's Skydive lets ChatGPT click and type through your Mac while you talk.</b> Also: Google's free Gemini agent arrives in Australia, Claude picks its own model and builds phone widgets, DeepSeek trains on Nvidia and Huawei chips, Apple Intelligence reaches China with Qwen, ByteDance's Seed3D 3.0, and schools in Kentucky, Korea and Ireland grapple with AI.",
+      "zh": "<b>OpenAI 推出 Skydive，你说话，ChatGPT 就在 Mac 上替你点击、打字。</b>另外：谷歌免费的 Gemini 智能体来到澳洲，Claude 能自动选模型、做手机小组件，DeepSeek 用英伟达和华为芯片训练新模型，Apple 智能带着千问登陆中国，字节跳动发布 Seed3D 3.0，美国肯塔基、韩国和爱尔兰的学校各自应对 AI。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Tuesday 15 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 15 日星期二 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "skydive",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · OpenAI · Computer use",
+        "zh": "头条 · OpenAI · 电脑操作"
+      },
+      "title": {
+        "en": "OpenAI launches Skydive: ChatGPT on the Mac now clicks and types through your apps while you talk to it",
+        "zh": "OpenAI 推出 Skydive：Mac 版 ChatGPT 边听你说话，边替你在各个应用里点击、打字"
+      },
+      "paras": [
+        {
+          "en": "<b>Skydive</b> is a new way to use the ChatGPT desktop app for macOS: you say or type what you want, and it looks at your screen, clicks, types and moves between apps in real time, while you watch and can jump in at any moment. OpenAI says it reacts about <b>17 times faster</b> than ChatGPT's existing computer-use feature, and in a desktop-software test it finished tasks in about <b>2 minutes instead of 11</b>, with similar accuracy. It launched in a livestream on 14 Dec (US time, early this morning in Melbourne).",
+          "zh": "<b>Skydive</b> 是 macOS 版 ChatGPT 桌面应用里的新用法：你说出或打出想做的事，它就看着屏幕，实时点击、打字、在不同应用之间切换，你在旁边看着，随时可以插手。OpenAI 说，它的反应速度比 ChatGPT 现有的“电脑操作”功能快约 <b>17 倍</b>；在一项桌面软件测试中，完成一个任务从约 <b>11 分钟缩短到 2 分钟</b>，准确率差不多。产品在美国时间 12 月 14 日的直播中发布，也就是墨尔本今天凌晨。"
+        },
+        {
+          "en": "It's rolling out to <b>Pro</b> users outside the EEA, UK and Switzerland and to Business Premium users worldwide, using existing ChatGPT and Codex limits; Windows is promised \"soon\". OpenAI says it doesn't save screen images, video or microphone audio, but may keep a transcript, a text summary of the screen and a record of actions if its safety checks flag a concern.",
+          "zh": "目前先向欧洲经济区、英国和瑞士以外的 <b>Pro</b> 用户，以及全球的 Business Premium 用户推出，用量从现有的 ChatGPT 和 Codex 额度里扣；Windows 版“很快”推出。OpenAI 表示不会保存屏幕截图、视频或麦克风录音，但如果安全检查发现问题，可能会保留文字记录、屏幕内容的文字摘要和操作记录。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "OpenAI: Meet Skydive",
+            "zh": "OpenAI：认识 Skydive"
+          },
+          "href": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "label": {
+            "en": "The Verge",
+            "zh": "The Verge"
+          },
+          "href": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ],
+      "t": {
+        "en": 34.8,
+        "zh": 33.98
+      }
+    },
+    {
+      "id": "gemini-agent",
+      "group": "companies",
+      "kicker": {
+        "en": "Google · Australia",
+        "zh": "谷歌 · 澳洲"
+      },
+      "title": {
+        "en": "Google's free Gemini agent starts rolling out in Australia, the US, Canada and South Korea",
+        "zh": "谷歌免费的 Gemini 智能体开始在澳洲、美国、加拿大和韩国推出"
+      },
+      "paras": [
+        {
+          "en": "Google has launched a new <b>Agent</b> tab in the Gemini app: one ongoing conversation where quick questions, plans and background errands live together. Once you connect Gmail and Calendar, it sends a morning rundown and nudges you about things like an unpaid bill or a double booking. It's free for people <b>18 and over</b> with personal Google accounts, starting in the US, Canada, <b>Australia</b> and South Korea, and may take a few days to appear.",
+          "zh": "谷歌在 Gemini 应用里推出了新的 <b>Agent（智能体）</b>标签页：快速提问、长期计划和后台跑腿，都放在同一个持续的对话里。连接 Gmail 和日历后，它每天早上发一份简报，还会提醒你没付的账单、撞车的日程等。它对 <b>18 岁以上</b>、使用个人谷歌账号的用户免费，先在美国、加拿大、<b>澳洲</b>和韩国推出，可能要过几天才会出现在你的应用里。"
+        },
+        {
+          "en": "Google says Gemini always asks before sending messages, editing your calendar, booking or paying, and you can watch its progress live. Some extras, such as paying with Google Pay, are US-only for now. Gemini Live, the voice mode, also gets new agent abilities worldwide in more than 70 languages.",
+          "zh": "谷歌说，Gemini 在发消息、改日程、预订或付款之前一定会先问你，你也能实时查看它做到哪一步了。用 Google Pay 付款等部分功能目前只在美国提供。语音模式 Gemini Live 也在全球推出新的智能体能力，支持 70 多种语言。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Google blog",
+            "zh": "谷歌官方博客"
+          },
+          "href": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "label": {
+            "en": "Gemini agent FAQ",
+            "zh": "Gemini 智能体常见问题"
+          },
+          "href": "https://gemini.google/overview/agent/"
+        },
+        {
+          "label": {
+            "en": "Ars Technica",
+            "zh": "Ars Technica"
+          },
+          "href": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        }
+      ],
+      "t": {
+        "en": 84.17,
+        "zh": 79.35
+      }
+    },
+    {
+      "id": "claude-auto",
+      "group": "companies",
+      "kicker": {
+        "en": "Anthropic · Product",
+        "zh": "Anthropic · 产品"
+      },
+      "title": {
+        "en": "Claude Enterprise gets \"Auto\", which picks the model for each chat, and Claude can now build phone widgets",
+        "zh": "Claude 企业版推出“Auto”自动选模型，Claude 还能帮你做手机桌面小组件"
+      },
+      "paras": [
+        {
+          "en": "Anthropic released <b>Auto</b>, a model router in beta for Claude Enterprise. When an admin turns it on, Claude reads the first message of each chat and picks Haiku 5.5 for quick jobs like fixing grammar, Sonnet 5.5 for everyday drafting, or Opus 5.5 for complex, high-stakes work. There's no extra charge, and Anthropic says it was roughly cost-neutral in testing.",
+          "zh": "Anthropic 为 Claude 企业版推出了测试版<b>“Auto”</b>模型路由。管理员开启后，Claude 会读每个对话的第一条消息，再决定用哪个模型：改语法这类小事用 Haiku 5.5，日常起草用 Sonnet 5.5，复杂、要紧的工作用 Opus 5.5。路由本身不额外收费，Anthropic 说测试中总成本大致持平。"
+        },
+        {
+          "en": "Separately, Pro, Max and Ultra users can now ask Claude to make a <b>Home Screen widget</b> for iPhone, iPad or Android, such as meeting notes or a water tracker. Widgets can pull from one connected app, refresh about every 15 to 60 minutes, and count toward usage limits.",
+          "zh": "另外，Pro、Max 和 Ultra 用户现在可以让 Claude 为 iPhone、iPad 或安卓手机做一个<b>桌面小组件</b>，比如会议笔记、喝水打卡。每个小组件可以读取一个已连接的应用，大约每 15 到 60 分钟刷新一次，也会占用你的用量额度。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Claude: model router",
+            "zh": "Claude：模型路由"
+          },
+          "href": "https://claude.com/resources/articles/auto-model-router"
+        },
+        {
+          "label": {
+            "en": "Claude: widgets",
+            "zh": "Claude：桌面小组件"
+          },
+          "href": "https://claude.com/resources/articles/make-widgets"
+        }
+      ],
+      "t": {
+        "en": 124.23,
+        "zh": 115.69
+      }
+    },
+    {
+      "id": "deepseek-flash",
+      "group": "china",
+      "kicker": {
+        "en": "DeepSeek · Open weights",
+        "zh": "DeepSeek · 开放权重"
+      },
+      "title": {
+        "en": "DeepSeek updates its Flash model: faster agents, computer use, and training on both Nvidia and Huawei chips",
+        "zh": "DeepSeek 更新 Flash 模型：智能体更快、能操作电脑，训练同时用了英伟达和华为芯片"
+      },
+      "paras": [
+        {
+          "en": "DeepSeek released <b>V4.1-Flash-1214</b> on 14 Dec, live on its website, app and API at the same price. Its change log says the model was <b>jointly trained on Nvidia GPUs and Huawei Ascend 950DT chips</b>. It can now call several tools at once instead of waiting for each one, which shortens agent tasks, and it is better at operating a computer in the background.",
+          "zh": "DeepSeek 在 12 月 14 日发布 <b>V4.1-Flash-1214</b>，网页版、App 和 API 同步上线，价格不变。官方更新日志写明，这个模型<b>由英伟达 GPU 和华为昇腾 950DT 芯片联合训练</b>。它现在可以同时调用多个工具，不用一个个排队等结果，所以智能体任务更快完成；在后台操作电脑的能力也更强了。"
+        },
+        {
+          "en": "DeepSeek reports big jumps on its chosen tests, for example Terminal Bench 4.1 from 39.2 to 61.1. The weights are free under the MIT licence, but VentureBeat notes the full model is about 763 billion parameters, so it needs data-centre hardware, and some developers are sceptical of such a fast benchmark jump.",
+          "zh": "DeepSeek 公布的测试成绩大幅提升，比如 Terminal Bench 4.1 从 39.2 涨到 61.1。模型权重按 MIT 许可免费开放，但 VentureBeat 指出，完整模型约有 7630 亿参数，要用数据中心级别的硬件才能跑；也有开发者质疑，两个月内分数涨这么多是否“刷榜”。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "DeepSeek change log",
+            "zh": "DeepSeek 更新日志"
+          },
+          "href": "https://api-docs.deepseek.com/updates"
+        },
+        {
+          "label": {
+            "en": "VentureBeat",
+            "zh": "VentureBeat"
+          },
+          "href": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+        }
+      ],
+      "t": {
+        "en": 154.54,
+        "zh": 140.15
+      }
+    },
+    {
+      "id": "apple-china",
+      "group": "china",
+      "kicker": {
+        "en": "Apple · Alibaba Qwen",
+        "zh": "苹果 · 阿里千问"
+      },
+      "title": {
+        "en": "Apple Intelligence reaches iPhones in mainland China with iOS 27.3, with Alibaba's Qwen built in",
+        "zh": "iOS 27.3 发布，Apple 智能正式登陆中国大陆 iPhone，内置阿里千问"
+      },
+      "paras": [
+        {
+          "en": "Apple released iOS 27.3 on 14 Dec (US time), and with it Apple Intelligence has expanded to mainland China. Apple said in October that the first features for China include live translation, writing tools, visual intelligence and photo clean-up, and that Siri and the writing tools can tap <b>Alibaba's Qwen</b> for some requests and for writing from scratch.",
+          "zh": "苹果在美国时间 12 月 14 日发布 iOS 27.3，Apple 智能随之扩展到中国大陆。苹果 10 月宣布，中国首批功能包括实时翻译、写作工具、视觉智能和照片消除工具；Siri 和写作工具在处理部分请求、从零创作内容时，可以接入<b>阿里巴巴的千问</b>。"
+        },
+        {
+          "en": "Apple's newer \"Siri AI\" and the redesigned Health app are not available in mainland China. The same update also adds daily usage limits for some Apple Intelligence features worldwide, with more access tied to iCloud+ plans.",
+          "zh": "苹果更新的“Siri AI”和全新设计的健康 App 不在中国大陆提供。这次更新还在全球范围内给部分 Apple 智能功能加上了每日用量上限，想用更多要靠 iCloud+ 套餐。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Apple newsroom (China, Oct)",
+            "zh": "Apple 新闻稿（中国，10 月）"
+          },
+          "href": "https://www.apple.com.cn/newsroom/2026/10/apple-intelligence-features-are-coming-to-users-in-china/"
+        },
+        {
+          "label": {
+            "en": "MacRumors: iOS 27.3 released",
+            "zh": "MacRumors：iOS 27.3 发布"
+          },
+          "href": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/"
+        }
+      ],
+      "t": {
+        "en": 190.01,
+        "zh": 175.05
+      }
+    },
+    {
+      "id": "seed3d",
+      "group": "china",
+      "kicker": {
+        "en": "ByteDance · 3D",
+        "zh": "字节跳动 · 3D"
+      },
+      "title": {
+        "en": "ByteDance's Seed3D 3.0 turns pictures into detailed 3D models with parts that can move in a robot simulation",
+        "zh": "字节跳动发布 Seed3D 3.0：照片生成精细 3D 模型，零件还能在机器人仿真里活动"
+      },
+      "paras": [
+        {
+          "en": "ByteDance's Seed team released <b>Seed3D 3.0</b> on 14 Dec. From one to six reference pictures, it builds 3D models at five detail levels, from a quick rough shape in seconds to very fine detail for 3D printing in a few minutes, with up to 8K textures. It can also split an object into separate parts, so a generated microwave has a door that opens and a bottle has a cap that twists.",
+          "zh": "字节跳动 Seed 团队在 12 月 14 日发布 <b>Seed3D 3.0</b>。用 1 到 6 张参考图，就能按五档精度生成 3D 模型：最快几秒出一个粗略白模，最精细的几分钟，细到可以拿去 3D 打印，纹理最高 8K。它还能把物体拆成独立部件，比如生成的微波炉门能打开，水瓶盖能拧开。"
+        },
+        {
+          "en": "ByteDance says 120 professional 3D modellers preferred it over five other models in its own tests, and admits faces, fingers and tiny text still need work.",
+          "zh": "字节跳动说，在自家测试中，120 位专业 3D 建模评审更偏好 Seed3D 3.0，而不是另外五款模型；官方也承认，人脸、手指和极小的文字还需要改进。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "ByteDance Seed",
+            "zh": "字节跳动 Seed"
+          },
+          "href": "https://seed.bytedance.com/en/seed3d_3_0"
+        },
+        {
+          "label": {
+            "en": "The Decoder",
+            "zh": "The Decoder"
+          },
+          "href": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/"
+        }
+      ],
+      "t": {
+        "en": 212.57,
+        "zh": 195.34
+      }
+    },
+    {
+      "id": "kentucky",
+      "group": "education",
+      "kicker": {
+        "en": "Schools · Policy",
+        "zh": "学校 · 政策"
+      },
+      "title": {
+        "en": "Kentucky investigation: almost every district uses AI, most have no rules, and Google's AI search can't be switched off",
+        "zh": "美国肯塔基州调查：几乎所有学区都在用 AI，多数没有规则，谷歌的 AI 搜索还关不掉"
+      },
+      "paras": [
+        {
+          "en": "Reporters at the Kentucky Center for Investigative Reporting asked all <b>171</b> Kentucky school districts how they use AI. Nearly all that replied use some generative AI, most often Gemini in Google Classroom, but a large majority have no guidelines for staff. About half of the Google districts that answered keep Gemini off for students, yet Google doesn't let districts turn off AI answers in Search, so students still reach a chatbot.",
+          "zh": "肯塔基州调查报道中心的记者向全州 <b>171</b> 个学区询问 AI 的使用情况。回复的学区几乎都在用某种生成式 AI，最常见的是 Google Classroom 里的 Gemini，但绝大多数没有给教职员工定任何指引。在回复的谷歌学区里，大约一半给学生关掉了 Gemini，可谷歌不允许学区关闭搜索里的 AI 回答，所以学生照样能用上聊天机器人。"
+        },
+        {
+          "en": "Teachers' biggest worry is privacy: whether student details typed into AI can be traced back. Some teachers have gone back to pen and paper, moving reading and writing into class time.",
+          "zh": "老师们最担心的是隐私：输入 AI 的学生信息会不会被追溯回本人。有些老师干脆回到纸笔，把阅读和写作挪到课堂上完成。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Louisville Public Media / KyCIR (14 Dec)",
+            "zh": "路易斯维尔公共媒体 / KyCIR（12 月 14 日）"
+          },
+          "href": "https://www.lpm.org/investigate/2026-12-14/this-week-kycir-examines-ai-use-in-public-schools-statewide"
+        }
+      ],
+      "t": {
+        "en": 232.68,
+        "zh": 213.05
+      }
+    },
+    {
+      "id": "korea-ai",
+      "group": "education",
+      "kicker": {
+        "en": "South Korea · AI literacy",
+        "zh": "韩国 · AI 素养"
+      },
+      "title": {
+        "en": "South Korea opens a free national AI service by phone, text and TV today, with \"AI classrooms\" for older people",
+        "zh": "韩国今天推出免费的全民 AI 服务，打电话、发短信、看电视都能用，还开“AI 国民教室”"
+      },
+      "paras": [
+        {
+          "en": "South Korea's science ministry launches <b>\"AI for All\"</b> at 10 am Korean time today (noon in Melbourne). Built by SKT, KT and Kakao on Korean models, it works by phone call, text message, KakaoTalk and TV as well as apps, and can book trains, issue official certificates and edit documents. The ministry plans \"AI national classrooms\" in community learning centres so older people and people with disability can try it.",
+          "zh": "韩国科学技术信息通信部的<b>“모두의 AI（全民 AI）”</b>今天韩国时间上午 10 点上线（墨尔本时间中午）。服务由 SKT、KT 和 Kakao 基于韩国本土模型打造，除了 App，还能通过打电话、发短信、KakaoTalk 和电视使用，可以订火车票、开证明、编辑文档。政府还计划在社区学习中心开设“AI 国民教室”，让老年人和残障人士也能上手体验。"
+        },
+        {
+          "en": "Separately, a Korean gifted-education academy, edtech company Team Monolith (whose Codle platform is used in more than 1,200 Korean schools) and a Korea University lab agreed to build AI agents for students and teachers and trial them in schools over three years.",
+          "zh": "另外，韩国一家英才教育机构、教育科技公司 Team Monolith（旗下 Codle 平台已进入 1200 多所韩国学校）和高丽大学的一个实验室签约，计划在三年内为学生和老师开发 AI 智能体，并在学校试用。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Korea.kr policy briefing (Korean)",
+            "zh": "韩国政策简报（韩文）"
+          },
+          "href": "https://www.korea.kr/news/policyNewsView.do?newsId=148977912"
+        },
+        {
+          "label": {
+            "en": "KBS World",
+            "zh": "KBS World"
+          },
+          "href": "https://rki.kbs.co.kr/service/news_view.htm?Seq_Code=206190&lang=e"
+        },
+        {
+          "label": {
+            "en": "Maeil Business: AI tutors agreement",
+            "zh": "每日经济：AI 导师合作"
+          },
+          "href": "https://www.mk.co.kr/en/society/12234034"
+        }
+      ],
+      "t": {
+        "en": 264.81,
+        "zh": 242.42
+      }
+    },
+    {
+      "id": "ireland-into",
+      "group": "education",
+      "kicker": {
+        "en": "Ireland · Teachers",
+        "zh": "爱尔兰 · 教师"
+      },
+      "title": {
+        "en": "Ireland's primary teachers' union gives new AI guidance a cautious welcome, but wants approved tools and training in school hours",
+        "zh": "爱尔兰小学教师工会谨慎欢迎新版 AI 指引，但要求统一审批工具、在上班时间培训"
+      },
+      "paras": [
+        {
+          "en": "The Irish National Teachers' Organisation (INTO) said on 14 Dec that the updated Guidance on AI in Schools gives more clarity, but it objects to individual schools having to assess and approve AI tools. Teachers and principals can't be expected to have that technical expertise, it says, so the department should provide <b>safe, centrally approved tools</b>.",
+          "zh": "爱尔兰全国教师组织（INTO）12 月 14 日表示，更新后的《学校人工智能指引》让规则更清楚，但它反对让每所学校自己评估、审批 AI 工具。工会说，不能指望老师和校长具备这种技术能力，教育部应该提供<b>安全、统一审批过的工具</b>。"
+        },
+        {
+          "en": "The union also says optional AI training done in teachers' own time is unacceptable, and calls for training in school hours and more funding.",
+          "zh": "工会还认为，让老师自愿、利用私人时间参加 AI 培训是不可接受的，要求在上班时间培训，并增加经费。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "INTO statement",
+            "zh": "INTO 声明"
+          },
+          "href": "https://www.into.ie/2026/12/14/cautious-welcome-from-into-for-guidance-on-ai-in-schools/"
+        }
+      ],
+      "t": {
+        "en": 290.25,
+        "zh": 265.01
+      }
+    },
+    {
+      "id": "schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools",
+        "zh": "给学校的提示"
+      },
+      "title": {
+        "en": "For schools: what today's news means in the classroom",
+        "zh": "给学校：今天的新闻对课堂意味着什么"
+      },
+      "paras": [],
+      "sources": [
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "bullets": [
+        {
+          "en": "<b>Gemini agent is adults-only.</b> In Australia it needs a personal Google account and age 18+, so it's not a student tool. If staff try it with personal Gmail, keep school and student information out of it.",
+          "zh": "<b>Gemini 智能体只给成年人用。</b>在澳洲它需要个人谷歌账号、年满 18 岁，所以不适合学生。老师如果用私人 Gmail 试用，别把学校和学生的信息放进去。"
+        },
+        {
+          "en": "<b>Computer-use tools see everything on screen.</b> Skydive and DeepSeek's new model can click around a desktop. Before trying them on a school laptop, check with IT, because the AI can see open student records and emails.",
+          "zh": "<b>会操作电脑的 AI 能看到屏幕上的一切。</b>Skydive 和 DeepSeek 的新模型都能在桌面上到处点击。在学校电脑上试用前先问问 IT，因为 AI 能看到你打开的学生档案和邮件。"
+        },
+        {
+          "en": "<b>AI is in search anyway.</b> As Kentucky found, switching off a chatbot doesn't remove AI answers in Google Search. Design some drafting for class time, and teach \"quiz me\" use rather than \"do it for me\".",
+          "zh": "<b>反正搜索里就有 AI。</b>肯塔基州的情况说明，关掉聊天机器人，谷歌搜索里的 AI 回答照样在。可以把部分写作初稿放到课堂上完成，并教学生让 AI“考考我”，而不是“替我做”。"
+        },
+        {
+          "en": "<b>Victorian schools:</b> start with department-provided tools, keep students' personal information out of GenAI, and get opt-in consent where a tool needs more than a school email.",
+          "zh": "<b>维州学校：</b>优先用教育部提供的工具；不要把学生个人信息输入生成式 AI；如果工具需要学校邮箱以外的个人信息，要先取得家长的主动同意。"
+        }
+      ],
+      "t": {
+        "en": 307.08,
+        "zh": 281.47
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "Claude · ChatGPT · Notion · Grok",
+        "zh": "Claude · ChatGPT · Notion · Grok"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "sources": [],
+      "items": [
+        {
+          "paras": [
+            {
+              "en": "@claudeai: \"Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it\" (about 19.7k likes, 15 Dec, 4:52 am Melbourne time).",
+              "zh": "@claudeai：“用 Claude 做你自己的手机桌面小组件。描述你想看到什么，比如下次开会的笔记，或者匹克球记分牌，Claude 就帮你做出来”（约 1.97 万点赞，墨尔本时间 12 月 15 日凌晨 4:52）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@claudeai",
+              "href": "https://x.com/claudeai/status/2132534213522149429"
+            }
+          ],
+          "head": {
+            "en": "Claude",
+            "zh": "Claude"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@OpenAI teased Skydive with a video captioned \"Dive in.\" (about 9.5k likes, 1.8M views, 15 Dec, 3:30 am), then posted \"Use your computer at the speed of thought\" when it launched; Sam Altman: \"got some magic for you today!\"",
+              "zh": "@OpenAI 先发了一段只写着“Dive in.”的预告视频（约 9,500 点赞、180 万次浏览，12 月 15 日凌晨 3:30），发布时又写道“以思考的速度使用你的电脑”；Sam Altman 说：“今天给大家带来一点魔法！”"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2132513502808182876"
+            },
+            {
+              "label": "@OpenAI (launch)",
+              "href": "https://x.com/OpenAI/status/2132548735767036077"
+            },
+            {
+              "label": "@sama",
+              "href": "https://x.com/sama/status/2132515465570419164"
+            }
+          ],
+          "head": {
+            "en": "ChatGPT",
+            "zh": "ChatGPT"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "@ChatGPT: \"Chat and Work are now one simplified experience\", so you can go from a quick question to building a site or slides in the same conversation (about 4.5k likes, 5:03 am). Codex lead Tibo added that this means GPT-6.3 Astra is coming to chat.",
+              "zh": "@ChatGPT：“Chat 和 Work 现在合并成一个更简单的体验”，从一个小问题到做网站、做幻灯片，都可以在同一个对话里完成（约 4,500 点赞，凌晨 5:03）。Codex 负责人 Tibo 补充说，这也意味着 GPT-6.3 Astra 要进入聊天了。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@ChatGPT",
+              "href": "https://x.com/ChatGPT/status/2132537083780825269"
+            },
+            {
+              "label": "@thsottiaux",
+              "href": "https://x.com/thsottiaux/status/2132540349994438860"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "Tibo also said people are doing \"a lot more science &amp; math, and a lot more creation of animations and video games\" with GPT-6.3 Astra than with earlier models (about 11k likes, 14 Dec, 6:20 pm).",
+              "zh": "Tibo 还说，和以前的模型相比，大家用 GPT-6.3 Astra 做了“多得多的科学和数学，也做了多得多的动画和电子游戏”（约 1.1 万点赞，12 月 14 日晚 6:20）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@thsottiaux",
+              "href": "https://x.com/thsottiaux/status/2132375249044042232"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "@NotionHQ shared a user's build, \"Every team needs an office. Even the agents.\": a little virtual office for AI agents that share context through Notion (about 640 likes, 14 Dec, 4:20 pm).",
+              "zh": "@NotionHQ 转发了一位用户的作品，配文“每个团队都需要一间办公室，智能体也不例外”：他给通过 Notion 共享上下文的 AI 智能体们搭了一个虚拟小办公室（约 640 点赞，12 月 14 日下午 4:20）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@NotionHQ",
+              "href": "https://x.com/NotionHQ/status/2132344948918018505"
+            }
+          ],
+          "head": {
+            "en": "Notion",
+            "zh": "Notion"
+          }
+        },
+        {
+          "paras": [
+            {
+              "en": "Notion also posted new research from its team, based on a survey of more than 3,000 US workers, on what happens to connection and trust at work when AI becomes people's first stop for help (15 Dec, 4:10 am).",
+              "zh": "Notion 还发布了团队的新研究：基于对 3000 多名美国上班族的调查，探讨当 AI 成了大家求助的第一站，同事之间的联系和信任会怎样变化（12 月 15 日凌晨 4:10）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@NotionHQ",
+              "href": "https://x.com/NotionHQ/status/2132523625303646441"
+            }
+          ]
+        },
+        {
+          "paras": [
+            {
+              "en": "Elon Musk: \"Access your Grok Bots from your Tesla!\", quoting a post that says your Grok bots can now send text messages for you from the car and show their status at a glance (about 8.8k likes, 1.6M views, 14 Dec, 2:06 pm).",
+              "zh": "马斯克：“在特斯拉里就能用你的 Grok 机器人！”他转引的帖子说，Grok 机器人现在可以在车里替你发短信，还能一眼看到它们的状态（约 8,800 点赞、160 万次浏览，12 月 14 日下午 2:06）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2132311336210035130"
+            }
+          ],
+          "head": {
+            "en": "Grok",
+            "zh": "Grok"
+          }
+        }
+      ],
+      "t": {
+        "en": 346.62,
+        "zh": 318.14
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Computer use",
+        "zh": "电脑操作（Computer use）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> \"computer use\" means an AI that operates a computer the way you do: it looks at the screen, then moves the mouse, clicks and types to get a task done.",
+          "zh": "<b>一句话：</b>“电脑操作”（Computer use）就是让 AI 像人一样用电脑：先看屏幕，再移动鼠标、点击、打字，把一件事做完。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> it's like asking a friend to sit at your laptop and do the fiddly bit for you while you watch over their shoulder. A normal chatbot only tells you which buttons to press; this one presses them.",
+          "zh": "<b>生活类比：</b>就像请朋友坐到你电脑前，帮你把繁琐的步骤做完，你在旁边看着。普通聊天机器人只会告诉你该点哪个按钮，它会直接帮你点。"
+        },
+        {
+          "en": "<b>Tiny example:</b> you say \"put these five receipts into my spreadsheet\". The AI opens each file, reads the amount, switches to the spreadsheet and types it in. Today's Skydive and DeepSeek news are both about doing this faster.",
+          "zh": "<b>小例子：</b>你说“把这五张收据录进我的表格”，AI 就逐个打开文件、读出金额、切换到表格里填好。今天 Skydive 和 DeepSeek 的新闻，都是在让这件事做得更快。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> it can save lots of boring clicking, but the AI sees whatever is on your screen, so close private windows and stay in charge of anything that sends, buys or deletes.",
+          "zh": "<b>跟你有什么关系：</b>它能帮你省掉大量无聊的点击，但 AI 能看到屏幕上的所有内容，所以先关掉隐私窗口；凡是发送、购买、删除这类操作，都要自己把关。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "OpenAI: Computer-Using Agent explainer",
+            "zh": "OpenAI：电脑操作智能体介绍"
+          },
+          "href": "https://openai.com/index/computer-using-agent/"
+        }
+      ],
+      "t": {
+        "en": 384.7,
+        "zh": 358.74
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "缺口"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到的内容"
+      },
+      "paras": [
+        {
+          "en": "No new model releases in the window from Qwen, Kimi, Zhipu, MiniMax, Baidu or Tencent, and no launches from Meta, Microsoft or xAI. We left out, for space or because we couldn't read the primary source: the UK competition watchdog's interim order keeping rival AI agents on WhatsApp (its probe was covered on 10 Dec), Perplexity's reported US$35 billion valuation, and a letter from more than 280 cryptographers asking Anthropic and OpenAI to ease new limits on encryption research. No new Victorian Department of Education or VCAA AI guidance, and no fresh Australian school AI story in the last day. On X, @AnthropicAI and @xai posted no product news and @grok only posted automated replies; we found no X post about Claude's Auto router. Audio note: today's narration uses Microsoft neural voices (edge-tts) because files from the Gemini voice worker still can't be downloaded (re-tested this morning: the download link returns an access error).",
+          "zh": "时间窗口内，千问、Kimi、智谱、MiniMax、百度、腾讯都没有发布新模型，Meta、微软和 xAI 也没有新品。因篇幅或无法读到一手来源而未收录：英国竞争监管机构要求 Meta 在 WhatsApp 上继续允许竞争对手 AI 智能体的临时命令（相关调查已于 12 月 10 日报道）、Perplexity 据报 350 亿美元估值，以及 280 多位密码学家联名要求 Anthropic 和 OpenAI 放宽加密研究新限制的公开信。维州教育部和 VCAA 没有新的 AI 指引，过去一天也没有新的澳洲学校 AI 新闻。X 上，@AnthropicAI 和 @xai 没有产品消息，@grok 只有自动回复；没有找到关于 Claude Auto 路由的 X 帖子。 音频说明：Gemini 语音工作流生成的文件目前仍无法下载（今早再次测试，下载链接返回权限错误），因此本期播报改用微软神经网络语音（edge-tts）。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "AI Daily (rclabs) news list for 14 Dec",
+            "zh": "AI Daily（rclabs）12 月 14 日新闻列表"
+          },
+          "href": "https://daily.rclabs.in/day/2026-12-14"
+        }
+      ],
+      "t": {
+        "en": 429.77,
+        "zh": 402.41
+      }
+    }
+  ],
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 456.072
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 427.102
+    }
+  }
+}

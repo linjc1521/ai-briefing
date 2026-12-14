@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-15",
+   "href": "2026-12-15/briefing.html",
+   "summary": {
+    "en": "OpenAI's Skydive lets ChatGPT click and type through your Mac while you talk. Also: Google's free Gemini agent arrives in Australia, Claude picks its own model and builds phone widgets, DeepSeek trains on Nvidia and Huawei chips, Apple Intelligence reaches China with Qwen, ByteDance's Seed3D 3.0, and schools in Kentucky, Korea and Ireland grapple with AI.",
+    "zh": "OpenAI 推出 Skydive，你说话，ChatGPT 就在 Mac 上替你点击、打字。 另外：谷歌免费的 Gemini 智能体来到澳洲，Claude 能自动选模型、做手机小组件，DeepSeek 用英伟达和华为芯片训练新模型，Apple 智能带着千问登陆中国，字节跳动发布 Seed3D 3.0，美国肯塔基、韩国和爱尔兰的学校各自应对 AI。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-14",
    "href": "2026-12-14/briefing.html",
    "summary": {
