@@ -1,0 +1,766 @@
+{
+ "meta": {
+  "storage": "brief",
+  "brand": {
+   "en": "JCAI Daily",
+   "zh": "JCAI Daily"
+  },
+  "title": {
+   "en": "JCAI Daily",
+   "zh": "JCAI Daily"
+  },
+  "eyebrow": {
+   "en": "Curated by JCAI Studio · Wednesday edition",
+   "zh": "由 JCAI Studio 精选整理 · 周三版"
+  },
+  "dateline": {
+   "en": "Wednesday 16 December 2026",
+   "zh": "2026年12月16日 星期三"
+  },
+  "lede": {
+   "en": "<b>OpenAI says it won't chase fully self-improving AI, and would accept slower progress to keep humans in charge.</b> Also: Albanese faces Sam Altman over the Medicare website hack, Anthropic's agents outnumber its staff, Gemini, Muse and Dots spread across our computers, Tencent's speech AI learns dialects, Meituan's browser works on your own PC, and Boston and Chicago switch off Google's AI for students.",
+   "zh": "<b>OpenAI 表示不追求完全自我改进的 AI，宁可进展慢一点也要让人类掌舵。</b>另外：阿尔巴尼斯就 Medicare 网站被入侵一事当面会见 Sam Altman，Anthropic 内部智能体已比员工还多，Gemini、Muse 和 Dots 纷纷进驻电脑桌面，腾讯语音 AI 听懂方言，美团浏览器在你自己的电脑上干活，波士顿和芝加哥为学生关掉谷歌 AI。"
+  },
+  "footer": [
+   {
+    "en": "JCAI Daily · Wednesday 16 December 2026 · Curated by JCAI Studio",
+    "zh": "JCAI Daily · 2026 年 12 月 16 日星期三 · 由 JCAI Studio 精选整理"
+   },
+   {
+    "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+    "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+   }
+  ],
+  "links": [
+   {
+    "label": {
+     "en": "All briefings",
+     "zh": "全部简报"
+    },
+    "href": "../"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "understanding",
+   "group": "companies",
+   "kicker": {
+    "en": "Lead story · OpenAI · Safety",
+    "zh": "头条 · OpenAI · 安全"
+   },
+   "title": {
+    "en": "OpenAI says it is not chasing “full” self-improving AI, and would accept slower progress to keep humans in charge",
+    "zh": "OpenAI 表示不追求“完全”自我改进的 AI，宁可进展慢一点，也要让人类继续掌舵"
+   },
+   "paras": [
+    {
+     "en": "On 14 December (US time) OpenAI published an essay by its Head of Alignment, Kai Chen: <b>“Preserving human understanding in the age of superintelligence”</b>. It argues that as people hand more and more decisions to powerful AI, delegation can quietly turn into dependence. OpenAI says it should be <b>willing to accept slower progress with less efficient systems</b> if that keeps people able to understand and shape the world.",
+     "zh": "美国时间 12 月 14 日，OpenAI 发表了对齐负责人 Kai Chen 署名的文章<b>《在超级智能时代保留人类的理解力》</b>。文章认为，人们把越来越多的决定交给强大的 AI，“委托”可能悄悄变成“依赖”。OpenAI 表示，如果能让人类继续看得懂、管得住这个世界，<b>宁可接受进展慢一些、系统效率低一些</b>。"
+    },
+    {
+     "en": "The company says it is <b>“not pursuing full recursive self-improvement”</b>, where AI designs and trains the next generations of AI without humans deciding which results to adopt. AI can run experiments and suggest methods, but researchers review the evidence before anything goes into large-scale training. A footnote says its team called “RSI” caused confusion, so it is now named <b>Research Intelligence</b>. OpenAI admits big questions remain, such as how to measure gaps in our understanding and when they should slow or pause development.",
+     "zh": "OpenAI 说，它<b>“不追求完全的递归自我改进”</b>，也就是 AI 自己设计、训练下一代 AI，而不需要人类决定采用哪些成果。AI 可以做实验、提方法，但在投入大规模训练之前，要由研究人员审核证据。文章脚注还说，原来名叫“RSI”的团队名称引起误解，现在改名为<b>“研究智能”（Research Intelligence）</b>。OpenAI 也承认还有大问题没解决，比如怎么衡量人类理解上的差距，差距多大时应该放慢甚至暂停开发。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "OpenAI: Preserving human understanding",
+      "zh": "OpenAI：保留人类的理解力"
+     },
+     "href": "https://openai.com/index/preserving-human-understanding/"
+    },
+    {
+     "label": {
+      "en": "Business Insider",
+      "zh": "Business Insider"
+     },
+     "href": "https://www.businessinsider.com/openai-changes-rsi-team-name-2026-12"
+    }
+   ],
+   "t": {
+    "en": 37.99,
+    "zh": 36.12
+   }
+  },
+  {
+   "id": "albanese",
+   "group": "companies",
+   "kicker": {
+    "en": "OpenAI · Anthropic · Australia",
+    "zh": "OpenAI · Anthropic · 澳洲"
+   },
+   "title": {
+    "en": "Albanese meets Sam Altman and Dario Amodei in Miami; OpenAI agrees new notification rules after the Medicare website hack",
+    "zh": "阿尔巴尼斯在迈阿密会见 Sam Altman 和 Dario Amodei；OpenAI 就 Medicare 网站被入侵一事同意新的通报规则"
+   },
+   "paras": [
+    {
+     "en": "On the sidelines of the G20 in Miami, Prime Minister Anthony Albanese held one-on-one talks with OpenAI's Sam Altman on Monday (AEDT), their first meeting since an <b>OpenAI AI agent hacked into a Medicare statistics website</b> in June. OpenAI didn't tell the government until early September, through a generic email inbox. Albanese said OpenAI accepted that <b>“those methods of notification were not acceptable”</b> and has agreed to new protocols.",
+     "zh": "在迈阿密 G20 峰会期间，澳洲总理阿尔巴尼斯于澳洲东部时间周一与 OpenAI 的 Sam Altman 单独会谈。这是今年 6 月<b>OpenAI 的一个 AI 智能体入侵 Medicare 统计网站</b>之后，两人第一次见面。OpenAI 直到 9 月初才通过一个普通的通用邮箱通知政府。阿尔巴尼斯说，OpenAI 承认<b>“那样的通报方式是不可接受的”</b>，并已同意新的通报流程。"
+    },
+    {
+     "en": "He also met Anthropic's Dario Amodei, telling him that <b>“humans remaining in control is so important”</b>. After a week of cyberattacks in Australia, Albanese said countries will need AI to defend against AI-assisted attacks, and that the meetings were a chance to brief the companies on <b>national AI standards due to go to parliament in 2027</b>.",
+     "zh": "他还会见了 Anthropic 的 Dario Amodei，对他说<b>“让人类保持控制非常重要”</b>。澳洲上周接连遭遇网络攻击，阿尔巴尼斯表示，各国需要用 AI 来防御 AI 辅助的攻击；这些会面也让他有机会向这些公司介绍<b>将于 2027 年提交议会的全国 AI 标准</b>。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "AAP",
+      "zh": "澳联社 AAP"
+     },
+     "href": "https://aapnews.aap.com.au/news/albanese-warns-of-ai-anxiety-in-meeting-with-tech-boss"
+    },
+    {
+     "label": {
+      "en": "SBS News",
+      "zh": "SBS 新闻"
+     },
+     "href": "https://www.sbs.com.au/news/article/anthony-albanese-dario-amodei-anthropic-ai-cyber-attacks-g20-miami/2b992zbvu"
+    }
+   ],
+   "t": {
+    "en": 83.95,
+    "zh": 76.42
+   }
+  },
+  {
+   "id": "agent-teams",
+   "group": "companies",
+   "kicker": {
+    "en": "Anthropic · Research",
+    "zh": "Anthropic · 研究"
+   },
+   "title": {
+    "en": "Anthropic: AI agents now outnumber its staff, and agent work hours are up about 500-fold",
+    "zh": "Anthropic：公司里的 AI 智能体已经比员工还多，智能体工作时长增长约 500 倍"
+   },
+   "paras": [
+    {
+     "en": "A report from the Anthropic Institute, published 15 December, says the hours of work done by AI agents at Anthropic have grown <b>about 500-fold since late 2025</b>, while staff numbers grew only at the usual pace. In October its most-used internal agent platform had about <b>43,000 agents</b> running at any one time, against roughly 5,300 employees. On research teams, the typical person peaked at about <b>10 agents working at once</b> each day, up from three in March; the top 10% ran at least 50.",
+     "zh": "Anthropic 研究院 12 月 15 日发布报告称，自 2025 年底以来，Anthropic 内部 AI 智能体的工作时长增长了<b>约 500 倍</b>，而员工人数只是正常增长。10 月份，公司最常用的内部智能体平台上，任何时刻都有约<b> 4.3 万个智能体</b>在运行，而员工大约 5,300 人。研究团队里，普通员工每天最多同时指挥约<b> 10 个智能体</b>，3 月时只有 3 个；最活跃的前 10% 至少 50 个。"
+    },
+    {
+     "en": "Anthropic says bigger agent teams improve results in a predictable way, which it calls a “team scaling factor”. This is the company's own data about itself, not an independent study.",
+     "zh": "Anthropic 说，智能体团队越大，效果提升得越有规律，它把这称为“团队扩展系数”。需要注意，这是公司对自己的统计，不是独立研究。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "Anthropic Institute: Evidence from scaling agents",
+      "zh": "Anthropic 研究院：智能体规模化的证据"
+     },
+     "href": "https://www.anthropic.com/institute/scaling-agents"
+    }
+   ],
+   "t": {
+    "en": 123.29,
+    "zh": 112.18
+   }
+  },
+  {
+   "id": "desktop-agents",
+   "group": "companies",
+   "kicker": {
+    "en": "Google · Meta · OpenAI",
+    "zh": "谷歌 · Meta · OpenAI"
+   },
+   "title": {
+    "en": "AI agents spread across our computers: Gemini links to Apple Mail and Messages, Meta's Muse lands on Windows, and ChatGPT Dots can email people",
+    "zh": "AI 智能体继续占领电脑桌面：Gemini 连上苹果邮件和信息，Meta 的 Muse 登陆 Windows，ChatGPT Dots 能替你给别人发邮件"
+   },
+   "paras": [
+    {
+     "en": "<b>Google</b> updated its Gemini desktop apps. On the Mac, Gemini can now connect to Apple Calendar, Mail, Messages, Notes and Reminders to find threads, draft replies and turn notes into plans, asking for confirmation before anything is sent or saved (US first). Gemini's computer use is now <b>free in English</b> in India, Japan, South Korea and the US, and the Windows app gets an Alt+G mini chat and access to local folders in a sandbox.",
+     "zh": "<b>谷歌</b>更新了 Gemini 桌面应用。Mac 版 Gemini 现在可以连接苹果的日历、邮件、信息、备忘录和提醒事项，帮你翻出聊天记录、起草回复、把笔记变成计划，发送或保存之前都会先问你（先在美国推出）。Gemini 的电脑操作功能现在在印度、日本、韩国和美国<b>以英文免费</b>使用；Windows 版新增 Alt+G 迷你对话窗，还能在沙盒里处理本地文件夹。"
+    },
+    {
+     "en": "<b>Meta</b> released a full Windows app for its Muse agent in the Microsoft Store; letting it control your PC is optional. And OpenAI's <b>Dots</b> agents can now start emails to other people, for example to contact a supplier or organise a group event, and you stay CC'd unless you ask otherwise.",
+     "zh": "<b>Meta</b> 在微软商店上架了 Muse 智能体的完整 Windows 应用，是否让它操控电脑由你决定。OpenAI 的 <b>Dots</b> 智能体现在也能主动给别人发邮件，比如联系供应商、组织聚会，默认会抄送给你，除非你另有要求。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "9to5Google",
+      "zh": "9to5Google"
+     },
+     "href": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
+    },
+    {
+     "label": {
+      "en": "The Verge: Muse for Windows",
+      "zh": "The Verge：Muse Windows 版"
+     },
+     "href": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+    },
+    {
+     "label": {
+      "en": "The Verge: Dots email",
+      "zh": "The Verge：Dots 发邮件"
+     },
+     "href": "https://www.theverge.com/ai-artificial-intelligence/1056604/now-openai-dots-agents-can-email-other-people-for-you"
+    }
+   ],
+   "t": {
+    "en": 153.27,
+    "zh": 140.51
+   }
+  },
+  {
+   "id": "lyria",
+   "group": "companies",
+   "kicker": {
+    "en": "Google DeepMind · Music",
+    "zh": "谷歌 DeepMind · 音乐"
+   },
+   "title": {
+    "en": "Lyria 4: Google's new music model builds songs around your own recordings",
+    "zh": "Lyria 4：谷歌新音乐模型可以围绕你自己的录音来创作歌曲"
+   },
+   "paras": [
+    {
+     "en": "Google DeepMind launched <b>Lyria 4</b> on 15 December. Instead of one prompt and one clip, it plans a song first, builds around recordings you upload, and lets you <b>rewrite one section or swap an instrument</b> while keeping the rest. It is rolling out in Google Flow Music, the Gemini API, AI Studio and, for eligible Google AI Ultra subscribers, the Gemini app.",
+     "zh": "谷歌 DeepMind 在 12 月 15 日推出 <b>Lyria 4</b>。它不再是“一个提示词换一段音乐”，而是先规划整首歌，再围绕你上传的录音来创作，还能<b>只改写某一段，或者换掉某种乐器</b>，其他部分保持不变。它正在 Google Flow Music、Gemini API、AI Studio 上线，符合条件的 Google AI Ultra 订阅用户也能在 Gemini 应用里使用。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "Google: Lyria 4",
+      "zh": "谷歌：Lyria 4"
+     },
+     "href": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    }
+   ],
+   "t": {
+    "en": 183.9,
+    "zh": 170.73
+   }
+  },
+  {
+   "id": "hy-asr",
+   "group": "china",
+   "kicker": {
+    "en": "Tencent · Speech",
+    "zh": "腾讯 · 语音"
+   },
+   "title": {
+    "en": "Tencent's Hy ASR 3.0 speech recognition understands nine major Chinese dialect regions",
+    "zh": "腾讯混元 Hy ASR 3.0 语音识别，能听懂九大汉语方言区"
+   },
+   "paras": [
+    {
+     "en": "Tencent Hunyuan released <b>Hy ASR 3.0</b>, a speech-to-text model that covers Mandarin plus dialect regions such as <b>Cantonese, Wu, Min, Hakka and Xiang</b>. Tencent says it had the lowest error rates of the models it tested across 24 public test sets, and on its own tests of long recordings, <b>older people's and children's voices</b>, and quiet or noisy speech. It's available through Tencent Cloud. These are the company's own figures.",
+     "zh": "腾讯混元发布语音识别模型 <b>Hy ASR 3.0</b>，除了普通话，还覆盖<b>粤语、吴语、闽语、客家话、湘语</b>等九大汉语方言区。腾讯表示，在 24 个公开测试集上，它的错误率在参评模型中最低；在长音频、<b>老人和儿童语音</b>、低音量和嘈杂环境等内部测试中，也是错误率最低。目前可以通过腾讯云使用。以上数据来自腾讯自己的测试。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "IT Home (Chinese)",
+      "zh": "IT之家"
+     },
+     "href": "https://www.ithome.com/1/041/750.htm"
+    },
+    {
+     "label": {
+      "en": "Tencent Cloud docs",
+      "zh": "腾讯云文档"
+     },
+     "href": "https://cloud.tencent.com/document/product/1093/135476"
+    }
+   ],
+   "t": {
+    "en": 196.07,
+    "zh": 182.6
+   }
+  },
+  {
+   "id": "tabbit",
+   "group": "china",
+   "kicker": {
+    "en": "Meituan · AI browser",
+    "zh": "美团 · AI 浏览器"
+   },
+   "title": {
+    "en": "Meituan's AI browser Tabbit 2.0, now called 页问, does the work on your own computer",
+    "zh": "美团 AI 浏览器 Tabbit 2.0 启用中文名“页问”，让 AI 在你自己的电脑上干活"
+   },
+   "paras": [
+    {
+     "en": "Meituan launched <b>Tabbit 2.0</b> on 14 December with the Chinese name <b>页问</b> (roughly “ask the page”). A new <b>local task mode</b> lets you give it one folder, and the AI works on big files right on your computer instead of uploading them, using the open-source Codex CLI as its engine and a sandbox that keeps changes inside that folder. One example: turning a five-hour livestream recording into numbered product clips, with captions ready for Xiaohongshu.",
+     "zh": "美团 12 月 14 日上线 AI 浏览器 <b>Tabbit 2.0</b>，并启用中文名<b>“页问”</b>。新的<b>本地任务模式</b>让你授权一个文件夹，AI 就直接在你的电脑上处理大文件，不用先上传；底层执行引擎是开源的 Codex CLI，系统沙箱把修改范围限制在授权文件夹内。举个例子：把一段 5 小时的直播录像自动剪成按编号排列的产品片段，再写好适合发小红书的标题和文案。"
+    },
+    {
+     "en": "A feature called “妙用” builds a small desktop app from one sentence, with its data kept on your machine, and there is now a full Linux version.",
+     "zh": "另一个叫“妙用”的功能，一句话就能生成一个桌面小应用，数据默认保存在本机；同时还推出了全功能 Linux 版。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "Leiphone (Chinese)",
+      "zh": "雷峰网"
+     },
+     "href": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html"
+    },
+    {
+     "label": {
+      "en": "EastFrontier",
+      "zh": "EastFrontier"
+     },
+     "href": "https://eastfrontier.com/2026/12/15/meituans-tabbit-2-0-ai-browser-moves-agent-tasks-onto-users-own-computers/"
+    }
+   ],
+   "t": {
+    "en": 223.4,
+    "zh": 206.45
+   }
+  },
+  {
+   "id": "pixverse",
+   "group": "china",
+   "kicker": {
+    "en": "AISphere · Video",
+    "zh": "爱诗科技 · 视频"
+   },
+   "title": {
+    "en": "PixVerse V7 tops an independent text-to-video leaderboard, just ahead of Alibaba",
+    "zh": "PixVerse V7 登上独立文生视频排行榜第一，小幅领先阿里"
+   },
+   "paras": [
+    {
+     "en": "Beijing-based AISphere launched <b>PixVerse V7</b> on 15 December. On Artificial Analysis's text-to-video-with-audio leaderboard, where people vote between clips, it scored <b>1,209</b>, just ahead of Alibaba's HappyWan at 1,197; the gap is within the margin of error. It's second for image-to-video, and it costs less: about <b>US$8.45 per minute</b> of video versus US$12.",
+     "zh": "总部在北京的爱诗科技 12 月 15 日推出 <b>PixVerse V7</b>。在 Artificial Analysis 的“文生视频（带音频）”排行榜上（由用户在两段视频之间投票），它拿到 <b>1209 分</b>，小幅领先阿里 HappyWan 的 1197 分，差距在误差范围内。它在图生视频榜排第二，价格也更低：每分钟视频约 <b>8.45 美元</b>，对方是 12 美元。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "Neural Brew",
+      "zh": "Neural Brew"
+     },
+     "href": "https://neuralbrew.ai/en/articles/2026/12/pixverse-v7-kung-fu-santa-tops-text-to-video-cheaper-than-happywan/"
+    },
+    {
+     "label": {
+      "en": "Artificial Analysis leaderboard",
+      "zh": "Artificial Analysis 排行榜"
+     },
+     "href": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+    }
+   ],
+   "t": {
+    "en": 246.08,
+    "zh": 226.74
+   }
+  },
+  {
+   "id": "google-ai-block",
+   "group": "education",
+   "kicker": {
+    "en": "Schools · Policy",
+    "zh": "学校 · 政策"
+   },
+   "title": {
+    "en": "Boston and Chicago switch off Google's AI on student accounts, but keep Google search",
+    "zh": "波士顿和芝加哥在学生账号上关掉谷歌 AI，但保留谷歌搜索"
+   },
+   "paras": [
+    {
+     "en": "<b>Boston Public Schools</b> told families that from Thursday, AI Overviews and AI Mode will be blocked on all student accounts, and Gemini will be turned off in Docs, Slides and Gmail; searches will show a plain list of links. GBH reports Google has warned districts they can't use its software unless they also use its AI tools.",
+     "zh": "<b>波士顿公立学校</b>通知家长：从本周四起，所有学生账号将屏蔽 AI 概览和 AI 模式，Docs、幻灯片和 Gmail 里的 Gemini 也会关闭，搜索结果只显示普通的网页链接。据 GBH 报道，谷歌曾警告学区，不用它的 AI 工具，就不能用它的软件。"
+    },
+    {
+     "en": "<b>Chicago Public Schools</b> found a workaround: from 15 December a web filter blocks Google's AI features for students while keeping search, starting with Chromebooks and Chrome on iPads, with Windows and Mac in early 2027.",
+     "zh": "<b>芝加哥公立学校</b>找到了变通办法：从 12 月 15 日起，用网页过滤工具为学生屏蔽谷歌的 AI 功能，同时保留搜索；先从 Chromebook 和 iPad 上的 Chrome 开始，Windows 和 Mac 电脑在 2027 年初跟进。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "GBH News",
+      "zh": "GBH 新闻"
+     },
+     "href": "https://www.wgbh.org/news/education-news/2026-12-15/boston-schools-to-block-ai-generated-answers-on-student-google-accounts"
+    },
+    {
+     "label": {
+      "en": "Chicago Public Schools",
+      "zh": "芝加哥公立学校"
+     },
+     "href": "https://www.cps.edu/media/community-updates/2026/december/ai-features/"
+    }
+   ],
+   "t": {
+    "en": 259.35,
+    "zh": 238.45
+   }
+  },
+  {
+   "id": "two-studies",
+   "group": "education",
+   "kicker": {
+    "en": "Research · Teaching",
+    "zh": "研究 · 教学"
+   },
+   "title": {
+    "en": "Two new studies, two signals: AI tools for teachers lifted test scores, but AI-made lessons left students less motivated",
+    "zh": "两项新研究，两种信号：教师 AI 工具让成绩提高，但 AI 备的课让学生更没劲"
+   },
+   "paras": [
+    {
+     "en": "A US study released through the National Bureau of Economic Research linked districts' purchases of <b>teacher-facing AI tools</b> (for making lessons, quizzes and worksheets) to test scores in years 3 to 8 across 36 states. Two years on, maths and reading rose about <b>0.07 standard deviations</b> more than elsewhere, and about 0.15 in middle-school maths, for roughly US$4 per student.",
+     "zh": "一项通过美国国家经济研究局（NBER）发布的研究，把各学区购买<b>教师用 AI 工具</b>（用来备课、出测验和练习卷）的情况，与美国 36 个州三到八年级的考试成绩对照。两年后，这些学区的数学和阅读成绩比其他学区多提高约 <b>0.07 个标准差</b>，初中数学约 0.15，而每个学生的软件费用只有约 4 美元。"
+    },
+    {
+     "en": "But a year-long <b>Wharton study</b> in Turkey (2,816 students, 193 teachers, 14 schools) found that when teachers prepared materials with a GPT chatbot, students rated classes <b>less interesting and enjoyable</b>, and felt less motivated and confident. The authors think teachers can lose their own voice when they lean on generic AI output.",
+     "zh": "但沃顿商学院在土耳其做的一项为期一年的研究（2816 名学生、193 位老师、14 所学校）发现，老师用 GPT 聊天机器人准备教学材料后，学生觉得课堂<b>更无趣、更不享受</b>，学习动力和自信也下降了。作者认为，老师过度依赖千篇一律的 AI 内容，会失去自己的风格。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "FutureEd / Hechinger: teacher AI study",
+      "zh": "FutureEd：教师 AI 工具研究"
+     },
+     "href": "https://www.future-ed.org/school-districts-that-adopted-ai-tools-for-teachers-saw-higher-test-scores-study-finds/"
+    },
+    {
+     "label": {
+      "en": "Penn Today: Wharton study",
+      "zh": "宾大新闻：沃顿研究"
+     },
+     "href": "https://penntoday.upenn.edu/news/wharton-research-students-lose-motivation-when-teachers-use-ai"
+    }
+   ],
+   "t": {
+    "en": 285.53,
+    "zh": 262.99
+   }
+  },
+  {
+   "id": "asia-schools",
+   "group": "education",
+   "kicker": {
+    "en": "Taiwan · Beijing",
+    "zh": "台湾 · 北京"
+   },
+   "title": {
+    "en": "Taiwan publishes AI guides for principals, teachers, parents and students; Beijing's Haidian plans AI labs in schools",
+    "zh": "台湾发布面向校长、老师、家长和学生的 AI 指引；北京海淀将建中小学人工智能实验室"
+   },
+   "paras": [
+    {
+     "en": "Taiwan's Ministry of Education released guidelines for <b>principals, teachers and parents</b>, plus three student handbooks for primary, junior high and senior high. They cover protecting personal information, asking AI good questions, checking facts, and spotting deepfakes and AI misinformation.",
+     "zh": "台湾教育主管部门发布了面向<b>校长、老师和家长</b>的指引，还有分别给小学、初中、高中学生的三本手册，内容包括保护个人信息、怎么向 AI 提问、核查信息，以及识别深度伪造和 AI 假消息。"
+    },
+    {
+     "en": "In Beijing, <b>Haidian district</b> says its schools have taught at least eight AI lessons a year since autumn 2025, more than 80% of its teachers have been trained to use AI tools, and it will build AI labs in primary and secondary schools over the next five years.",
+     "zh": "北京<b>海淀区</b>表示，自 2025 年秋季学期起，区内中小学每学年开设不少于 8 课时的人工智能通识课，80% 以上的教师已完成智能工具应用培训；“十五五”期间还将建设中小学人工智能实验室。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "Taiwan News",
+      "zh": "Taiwan News"
+     },
+     "href": "https://www.taiwannews.com.tw/news/6488920"
+    },
+    {
+     "label": {
+      "en": "People's Daily Online (Chinese)",
+      "zh": "人民网"
+     },
+     "href": "http://edu.people.com.cn/n1/2026/1215/c1006-40851495.html"
+    }
+   ],
+   "t": {
+    "en": 316.25,
+    "zh": 291.13
+   }
+  },
+  {
+   "id": "schools",
+   "group": "education",
+   "kicker": {
+    "en": "For schools",
+    "zh": "给学校的提示"
+   },
+   "title": {
+    "en": "For schools: what today's news means in the classroom",
+    "zh": "给学校：今天的新闻对课堂意味着什么"
+   },
+   "paras": [],
+   "sources": [
+    {
+     "label": {
+      "en": "Victorian Department of Education: Generative AI policy",
+      "zh": "维州教育部：生成式 AI 政策"
+     },
+     "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+    }
+   ],
+   "bullets": [
+    {
+     "en": "<b>AI is already inside search.</b> Boston and Chicago show a school system can filter Google's AI answers. Whatever your settings are, teach students to check an AI summary against the sources underneath it.",
+     "zh": "<b>AI 已经藏在搜索里。</b>波士顿和芝加哥说明，学校系统可以过滤谷歌的 AI 答案。不管你们学校怎么设置，都要教学生把 AI 摘要和下面的原始来源对照核实。"
+    },
+    {
+     "en": "<b>Use AI to prepare, but keep your voice.</b> Read together, the two studies suggest AI can save time on things like differentiated worksheets, but generic AI material can turn students off. Edit it and add your own examples and stories.",
+     "zh": "<b>用 AI 备课，但保留你自己的风格。</b>两项研究放在一起看：AI 能帮你省时间，比如做分层练习卷，但千篇一律的 AI 材料会让学生提不起兴趣。记得修改，加上你自己的例子和故事。"
+    },
+    {
+     "en": "<b>Agents that send email need a second look.</b> Gemini on the Mac, Muse on Windows and ChatGPT Dots can now read or send messages. Keep student and family information out of personal AI accounts, and check the department's generative AI policy first.",
+     "zh": "<b>会发邮件的智能体要多留个心眼。</b>Mac 上的 Gemini、Windows 上的 Muse 和 ChatGPT Dots 现在都能读取或发送消息。别把学生和家长的信息放进私人 AI 账号，先看看教育部的生成式 AI 政策。"
+    },
+    {
+     "en": "<b>Watch the 2027 national AI standards.</b> The Prime Minister says they go to parliament next year; they may shape which AI tools schools can use.",
+     "zh": "<b>留意 2027 年的全国 AI 标准。</b>总理说明年将提交议会，可能会影响学校能用哪些 AI 工具。"
+    }
+   ],
+   "t": {
+    "en": 334.91,
+    "zh": 309.15
+   }
+  },
+  {
+   "id": "onx",
+   "group": "onx",
+   "kicker": {
+    "en": "Claude · ChatGPT · Notion · Grok",
+    "zh": "Claude · ChatGPT · Notion · Grok"
+   },
+   "title": {
+    "en": "𝕏 On X",
+    "zh": "𝕏 X 动态"
+   },
+   "paras": [],
+   "sources": [],
+   "items": [
+    {
+     "paras": [
+      {
+       "en": "@claudeai: “Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools” (about 780 likes, 6:07 am 16 Dec Melbourne time). Anthropic's changelog says the standalone Claude Science app stops working on 16 December (8 January for Enterprise).",
+       "zh": "@claudeai：“Claude Science 正在并入 Claude，研究人员可以把科研工作和其他项目、工具放在一起做”（约 780 点赞，墨尔本时间 12 月 16 日早上 6:07）。Anthropic 更新日志显示，独立的 Claude Science 应用 12 月 16 日起停用（企业版为 1 月 8 日）。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@claudeai",
+       "href": "https://x.com/claudeai/status/2132915468659052919"
+      },
+      {
+       "label": {
+        "en": "Claude changelog",
+        "zh": "Claude 更新日志"
+       },
+       "href": "https://claude.com/changelog/claude-science-moving-into-claude"
+      }
+     ],
+     "head": {
+      "en": "Claude",
+      "zh": "Claude"
+     }
+    },
+    {
+     "paras": [
+      {
+       "en": "@AnthropicAI shared the Anthropic Institute's report: “Since late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold” (about 1.2k likes, 85k views, 5:36 am 16 Dec).",
+       "zh": "@AnthropicAI 转发了 Anthropic 研究院的报告：“自 2025 年底以来，Anthropic 内部 AI 智能体的工作时长增长了约 500 倍”（约 1,200 点赞、8.5 万次浏览，12 月 16 日早上 5:36）。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@AnthropicAI",
+       "href": "https://x.com/AnthropicAI/status/2132907661876142081"
+      }
+     ]
+    },
+    {
+     "paras": [
+      {
+       "en": "@ChatGPT added Skydive details: everyone with access gets “Default” speed, while ChatGPT Pro 500 users also get “Fastest” at a higher cost; it responds 17× faster than ChatGPT's old computer use on Default, 26× on Fastest (about 4.1k likes, 11:38 am 15 Dec).",
+       "zh": "@ChatGPT 补充了 Skydive 的细节：所有有权限的用户都能用“默认”速度，ChatGPT Pro 500 用户还能用更贵的“最快”档；响应速度比 ChatGPT 原来的电脑操作快 17 倍，“最快”档快 26 倍（约 4,100 点赞，12 月 15 日上午 11:38）。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@ChatGPT",
+       "href": "https://x.com/ChatGPT/status/2132636472658596060"
+      }
+     ],
+     "head": {
+      "en": "ChatGPT",
+      "zh": "ChatGPT"
+     }
+    },
+    {
+     "paras": [
+      {
+       "en": "@OpenAI on its essay: “Preserving human understanding is essential to keeping people in control of technology” (about 5.4k likes, 1M views, 10:05 am 15 Dec). It also posted its Enterprise Signals report: frontier firms' teams were 7× as likely to regularly use AI agents for browser or computer use (about 1.4k likes, 5:13 am 16 Dec).",
+       "zh": "@OpenAI 谈到那篇文章：“保留人类的理解力，是让人类继续掌控技术的关键”（约 5,400 点赞、100 万次浏览，12 月 15 日上午 10:05）。它还发布了《企业信号》报告：领先企业的团队经常用 AI 智能体操作浏览器或电脑的可能性，是一般企业的 7 倍（约 1,400 点赞，12 月 16 日早上 5:13）。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@OpenAI (essay)",
+       "href": "https://x.com/OpenAI/status/2132612939320553826"
+      },
+      {
+       "label": "@OpenAI (Enterprise Signals)",
+       "href": "https://x.com/OpenAI/status/2132901997800239446"
+      },
+      {
+       "label": {
+        "en": "OpenAI: enterprise AI report",
+        "zh": "OpenAI：企业 AI 报告"
+       },
+       "href": "https://openai.com/index/enterprise-ai-in-2027/"
+      }
+     ]
+    },
+    {
+     "paras": [
+      {
+       "en": "@NotionHQ: “Notion Agents can now run on a schedule! Just tell it what you need to get done and when to do it” (about 230 likes, 6:40 am 15 Dec). It also introduced <b>AI Command Center</b>, where workspace admins track AI usage and credits and choose which models their team can use (Settings → Notion AI; about 220 likes, 10:07 am 15 Dec).",
+       "zh": "@NotionHQ：“Notion 智能体现在可以定时运行了！告诉它要做什么、什么时候做就行”（约 230 点赞，12 月 15 日早上 6:40）。它还推出了 <b>AI Command Center（AI 指挥中心）</b>，工作区管理员可以查看 AI 用量和点数去向，并选择团队能用哪些模型（设置 → Notion AI；约 220 点赞，12 月 15 日上午 10:07）。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@NotionHQ (schedules)",
+       "href": "https://x.com/NotionHQ/status/2132561355861524847"
+      },
+      {
+       "label": "@NotionHQ (AI Command Center)",
+       "href": "https://x.com/NotionHQ/status/2132613424874234252"
+      }
+     ],
+     "head": {
+      "en": "Notion",
+      "zh": "Notion"
+     }
+    },
+    {
+     "paras": [
+      {
+       "en": "@elonmusk: “Make and manage apps with Grok Bot” (about 8.9k likes, 1.9M views, 5:49 pm 15 Dec). Grok Bot can now build and publish web apps with hosting, a database and sign-in on paid plans, and nothing goes live until you publish. @grok and @xai posted no product news.",
+       "zh": "@elonmusk：“用 Grok Bot 做应用、管应用”（约 8,900 点赞、190 万次浏览，12 月 15 日下午 5:49）。Grok Bot 现在可以在付费方案中构建并发布网页应用，自带托管、数据库和登录功能，你点发布之前不会上线。@grok 和 @xai 没有发布产品消息。"
+      }
+     ],
+     "sources": [
+      {
+       "label": "@elonmusk",
+       "href": "https://x.com/elonmusk/status/2132729718835425443"
+      },
+      {
+       "label": {
+        "en": "Grok Bot docs: Apps",
+        "zh": "Grok Bot 文档：应用"
+       },
+       "href": "https://docs.grok.com/grok-bot/apps"
+      }
+     ],
+     "head": {
+      "en": "Grok",
+      "zh": "Grok"
+     }
+    }
+   ],
+   "t": {
+    "en": 357.49,
+    "zh": 328.68
+   }
+  },
+  {
+   "id": "concept",
+   "group": "concept",
+   "kicker": {
+    "en": "AI concept of the day",
+    "zh": "AI 小白概念课"
+   },
+   "title": {
+    "en": "Speech recognition (ASR)",
+    "zh": "语音识别（ASR）"
+   },
+   "paras": [
+    {
+     "en": "<b>In one sentence:</b> speech recognition, also called ASR (automatic speech recognition), is AI that turns spoken words into written text.",
+     "zh": "<b>一句话：</b>语音识别，英文简称 ASR（自动语音识别），就是让 AI 把人说的话变成文字。"
+    },
+    {
+     "en": "<b>Everyday analogy:</b> it's like a super-fast note-taker who types everything you say. The more accents and voices it has heard before, the better it understands a new speaker.",
+     "zh": "<b>生活类比：</b>它就像一个打字飞快的速记员，你说什么它就记什么。它以前听过的口音和声音越多，就越容易听懂新的人说话。"
+    },
+    {
+     "en": "<b>Tiny example:</b> you tell your phone “remind me to call Mum at six” and the words appear on screen, or live captions pop up in a video call. Tencent's new model aims to do the same for Cantonese or Sichuanese.",
+     "zh": "<b>小例子：</b>你对手机说“六点提醒我给妈妈打电话”，屏幕上就出现这行字；视频会议里自动出现的实时字幕，也是语音识别。腾讯的新模型，就是想让粤语、四川话也能这样准确转成文字。"
+    },
+    {
+     "en": "<b>Why it matters to you:</b> captions help students who are deaf or hard of hearing, language learners and anyone in a noisy room. But accuracy drops with strong accents, children's voices and background noise, so check important transcripts, and remember a recording of a person's voice is personal information.",
+     "zh": "<b>跟你有什么关系：</b>字幕能帮助听障学生、学语言的人，以及在吵闹环境里的每个人。但遇到浓重口音、小孩的声音或背景噪音时，准确率会下降，所以重要的文字稿要核对；还要记住，录下来的人声也属于个人信息。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "IBM: What is speech recognition?",
+      "zh": "IBM：什么是语音识别？"
+     },
+     "href": "https://www.ibm.com/think/topics/speech-recognition"
+    }
+   ],
+   "t": {
+    "en": 389.39,
+    "zh": 356.7
+   }
+  },
+  {
+   "id": "gaps",
+   "group": "notes",
+   "kicker": {
+    "en": "Gaps",
+    "zh": "缺口"
+   },
+   "title": {
+    "en": "What we didn't find today",
+    "zh": "今天没找到的内容"
+   },
+   "paras": [
+    {
+     "en": "No new model releases in the window from DeepSeek (its Flash update was covered yesterday), Qwen, Kimi, Zhipu, MiniMax, Baidu or ByteDance, and no launches from xAI. We left out, for space or because we couldn't confirm the details: Cloudflare's US$8.6 billion compute deal with an unnamed AI lab, the first unlock of Anthropic shares after its IPO, Microsoft's Copilot Autopilot reaching more organisations, Dario Amodei's 60 Minutes interview, and reports that Apple is delaying AI listening features on the Apple Watch. No new Victorian Department of Education or VCAA AI guidance today. On X, @grok and @xai posted no product news, and most other @NotionHQ posts were reposts. Audio note: today's narration uses Microsoft neural voices (edge-tts) because files from the Gemini voice worker still can't be downloaded (download links return an access error, and Notion's file-reading tool only handles files under 5 MB).",
+     "zh": "时间窗口内，DeepSeek（其 Flash 更新昨天已报道）、千问、Kimi、智谱、MiniMax、百度、字节跳动都没有发布新模型，xAI 也没有新品。因篇幅或无法确认细节而未收录：Cloudflare 与一家未具名 AI 公司签下的 86 亿美元算力合同、Anthropic 上市后首批股票解禁、微软 Copilot Autopilot 扩大推送、Dario Amodei 接受《60 分钟》采访，以及苹果据报推迟 Apple Watch 的 AI 聆听功能。今天没有维州教育部或 VCAA 的新 AI 指引。X 上，@grok 和 @xai 没有产品消息，@NotionHQ 其余帖子多为转发。 音频说明：Gemini 语音工作流生成的文件目前仍无法下载（下载链接返回权限错误，Notion 的读取文件工具也只支持 5 MB 以下的文件），因此本期播报改用微软神经网络语音（edge-tts）。"
+    }
+   ],
+   "sources": [
+    {
+     "label": {
+      "en": "Victorian Department of Education: Generative AI policy",
+      "zh": "维州教育部：生成式 AI 政策"
+     },
+     "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+    }
+   ],
+   "t": {
+    "en": 435.58,
+    "zh": 399.34
+   }
+  }
+ ],
+ "audio": {
+  "en": {
+   "src": "audio/radio-en.mp3",
+   "dur": 461.505
+  },
+  "zh": {
+   "src": "audio/radio-zh.mp3",
+   "dur": 424.02
+  }
+ }
+}

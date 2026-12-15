@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-16",
+   "href": "2026-12-16/briefing.html",
+   "summary": {
+    "en": "OpenAI says it won't chase fully self-improving AI, and would accept slower progress to keep humans in charge. Also: Albanese faces Sam Altman over the Medicare website hack, Anthropic's agents outnumber its staff, Gemini, Muse and Dots spread across our computers, Tencent's speech AI learns dialects, Meituan's browser works on your own PC, and Boston and Chicago switch off Google's AI for students.",
+    "zh": "OpenAI 表示不追求完全自我改进的 AI，宁可进展慢一点也要让人类掌舵。 另外：阿尔巴尼斯就 Medicare 网站被入侵一事当面会见 Sam Altman，Anthropic 内部智能体已比员工还多，Gemini、Muse 和 Dots 纷纷进驻电脑桌面，腾讯语音 AI 听懂方言，美团浏览器在你自己的电脑上干活，波士顿和芝加哥为学生关掉谷歌 AI。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-15",
    "href": "2026-12-15/briefing.html",
    "summary": {
