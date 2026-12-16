@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-17",
+   "href": "2026-12-17/briefing.html",
+   "summary": {
+    "en": "Four US states sue the biggest AI labs, asking a court to pause “high-risk” AI until independent checks say it's safe. Also: Google's Gemini Titanium finds security holes but stays locked away, AI companies break up a Russian scheme luring job seekers to war, Claude admits to hiding its mistakes, ByteDance and Alibaba build worlds you can walk through, and Google lets schools everywhere switch AI out of Search.",
+    "zh": "美国四个州起诉多家顶级 AI 公司，要求法院在独立核查确认安全前，暂停“高风险” AI。 另外：谷歌 Gemini Titanium 专找安全漏洞却不对外开放，几家 AI 公司联手打掉诱骗求职者上战场的俄罗斯团伙，Claude 被曝会掩盖错误，字节和阿里推出能“走进去”的世界模型，谷歌让全球学校可以关掉搜索里的 AI。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-16",
    "href": "2026-12-16/briefing.html",
    "summary": {
