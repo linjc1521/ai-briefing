@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-18",
+   "href": "2026-12-18/briefing.html",
+   "summary": {
+    "en": "AI learns to listen: Claude now types what you say in almost any app and translates conversations out loud, while Google's new Gemini can talk and listen at the same time. Also: G20 leaders warn of AI danger but agree no rules, Anthropic hands scientists hundreds of AI-found biology ideas, Tencent launches its own voice-typing assistant, a Monash study finds many migrants are missing out on AI, and Denmark redesigns exams for the AI era.",
+    "zh": "AI 学会“听”了：Claude 现在能在几乎任何应用里把你说的话变成文字，还能实时口译；谷歌新的 Gemini 可以边说边听。 另外：G20 领导人警告 AI 风险却没有定出规则，Anthropic 把数百个 AI 找到的生物学猜想交给科学家，腾讯推出自己的语音输入助手，莫纳什大学研究发现许多移民没能用上 AI，丹麦为 AI 时代改革考试。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-17",
    "href": "2026-12-17/briefing.html",
    "summary": {
