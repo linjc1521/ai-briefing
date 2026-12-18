@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-19",
+   "href": "2026-12-19/briefing.html",
+   "summary": {
+    "en": "ChatGPT can now see through your camera while it listens and talks, as OpenAI ships GPT-Live-1.2 with full-duplex video. Also: Google launches Gemini Helium to cut coding costs, xAI puts Grok Bot on Apple CarPlay, Anthropic upgrades provable inference and zero data retention, DeepSeek rolls out voice chat, Alibaba's AI revenue crosses 30 billion yuan early, and Australia's new Children's Online Privacy Code puts schools on notice over AI chatbots.",
+    "zh": "ChatGPT 现在能边看、边听、边聊了：OpenAI 发布支持全双工实时视频的 GPT-Live-1.2。 另外：谷歌推出更省成本的 Gemini Helium，xAI 把 Grok Bot 搬上 Apple CarPlay，Anthropic 升级可验证推理并开放零数据留存，DeepSeek 上线语音聊天，阿里 AI 收入提前三个月突破 300 亿元，澳洲新版《儿童在线隐私准则》也给学校敲响了警钟。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-18",
    "href": "2026-12-18/briefing.html",
    "summary": {

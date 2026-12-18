@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Saturday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周六版"
+    },
+    "dateline": {
+      "en": "Saturday 19 December 2026",
+      "zh": "2026年12月19日 星期六"
+    },
+    "lede": {
+      "en": "<b>ChatGPT can now see through your camera while it listens and talks, as OpenAI ships GPT-Live-1.2 with full-duplex video.</b> Also: Google launches Gemini Helium to cut coding costs, xAI puts Grok Bot on Apple CarPlay, Anthropic upgrades provable inference and zero data retention, DeepSeek rolls out voice chat, Alibaba's AI revenue crosses 30 billion yuan early, and Australia's new Children's Online Privacy Code puts schools on notice over AI chatbots.",
+      "zh": "<b>ChatGPT 现在能边看、边听、边聊了：OpenAI 发布支持全双工实时视频的 GPT-Live-1.2。</b>另外：谷歌推出更省成本的 Gemini Helium，xAI 把 Grok Bot 搬上 Apple CarPlay，Anthropic 升级可验证推理并开放零数据留存，DeepSeek 上线语音聊天，阿里 AI 收入提前三个月突破 300 亿元，澳洲新版《儿童在线隐私准则》也给学校敲响了警钟。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Saturday 19 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 19 日星期六 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "gpt-live",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · OpenAI · Voice & video",
+        "zh": "头条 · OpenAI · 语音与视频"
+      },
+      "title": {
+        "en": "OpenAI launches GPT-Live-1.2, a voice model that listens, speaks and sees through your camera all at once",
+        "zh": "OpenAI 发布 GPT-Live-1.2：能边听、边说、边看实时视频的新一代语音模型"
+      },
+      "paras": [
+        {
+          "en": "OpenAI has released <b>GPT-Live-1.2</b>, extending its full-duplex voice architecture to live video and phone screen sharing. Because it processes speech and video continuously, you can point your camera at flat-pack furniture you are assembling or a street sign overseas and get live, step-by-step guidance without waiting to take turns.",
+          "zh": "OpenAI 正式推出 <b>GPT-Live-1.2</b>，把全双工语音架构扩展到了实时视频和手机屏幕共享。它能持续同步处理你的声音和画面——比如把摄像头对准正在拼装的家具或国外的路牌，它就能边看边给分步提示，不用你一句我一句地干等。"
+        },
+        {
+          "en": "GPT-Live-1.2 is now the default voice model in ChatGPT, Codex and Dots for Plus, Pro, Business and Enterprise users, while Free and Go users get a lighter variant called <b>GPT-Live-1.2 Quip</b>. Live video and screen sharing roll out on iOS and Android for paid plans alongside 15 new voices, and OpenAI says turning on video does not burn through your usage allowance any faster.",
+          "zh": "目前 GPT-Live-1.2 已成为 Plus、Pro、Business 和 Enterprise 用户在 ChatGPT、Codex 和 Dots 里的默认语音模型，免费版和 Go 用户则可使用轻量版 <b>GPT-Live-1.2 Quip</b>。实时视频和屏幕共享已登陆 iOS 和 Android 付费版，同时新增 15 种音色；OpenAI 还说明，开启视频不会加快额度消耗。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "OpenAI: Introducing GPT-Live-1.2",
+            "zh": "OpenAI 官方博客：GPT-Live-1.2"
+          },
+          "href": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "label": {
+            "en": "@OpenAI on X",
+            "zh": "@OpenAI X 动态"
+          },
+          "href": "https://x.com/OpenAI/status/2133960979360985268"
+        }
+      ],
+      "t": {
+        "en": 43.1,
+        "zh": 41.56
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "group": "companies",
+      "kicker": {
+        "en": "Google · Models",
+        "zh": "谷歌 · 模型"
+      },
+      "title": {
+        "en": "Google releases Gemini Helium, a fast workhorse model that uses over 40% fewer output tokens",
+        "zh": "谷歌发布 Gemini Helium：输出词元减少超四成、主打高性价比的主力模型"
+      },
+      "paras": [
+        {
+          "en": "Google DeepMind has introduced <b>Gemini Helium</b>, a new high-volume model replacing Gemini Hydrogen just weeks after its debut. Google says Helium matches top-tier intelligence at lower latency while generating <b>over 40% fewer output tokens</b> than Hydrogen, cutting live coding costs by 20% to 30%.",
+          "zh": "Google DeepMind 推出全新主力模型 <b>Gemini Helium</b>，接替上线不久的 Gemini Hydrogen。谷歌表示，Helium 在保持顶尖智能水平、降低延迟的同时，输出的词元数量比 Hydrogen <b>减少了 40% 以上</b>，能把实际编程任务的成本压低 20% 到 30%。"
+        },
+        {
+          "en": "Pitched as a workhorse for bug-fixing, multi-step office workflows and parallel coding agents, Gemini Helium is available immediately in the Gemini API, Google AI Studio, the Gemini app and Google Search. CNBC notes Google also recently topped daily developer spending on OpenRouter for the first time this year.",
+          "zh": "Helium 定位于高频干活的“劳模”模型，适合修 Bug、多步骤办公流程和并行编程智能体，即日起登陆 Gemini API、Google AI Studio、Gemini 应用和谷歌搜索。CNBC 还提到，谷歌近期在模型聚合平台 OpenRouter 上的单日开发者消费今年首次登顶。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Google Blog: Introducing Gemini Helium",
+            "zh": "谷歌官方博客：Gemini Helium"
+          },
+          "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "label": {
+            "en": "CNBC",
+            "zh": "CNBC"
+          },
+          "href": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        }
+      ],
+      "t": {
+        "en": 88.36,
+        "zh": 79.2
+      }
+    },
+    {
+      "id": "grok-carplay",
+      "group": "companies",
+      "kicker": {
+        "en": "xAI · Agents",
+        "zh": "xAI · 智能体"
+      },
+      "title": {
+        "en": "xAI brings Grok Bot to Apple CarPlay, letting drivers hand tasks to an AI agent from the dash",
+        "zh": "xAI 把 Grok Bot 搬上 Apple CarPlay：开车时直接对着车机屏幕派活给 AI 智能体"
+      },
+      "paras": [
+        {
+          "en": "Just a week after arriving on Apple Watch, xAI's <b>Grok Bot</b> iPhone app now supports <b>Apple CarPlay</b>. Unlike the regular Grok chat app already on CarPlay, Grok Bot lets drivers call their personal AI agent to actually complete tasks—such as asking it to push a 10 a.m. meeting to 10:30 while running late—with both sides of the conversation shown on the car's display.",
+          "zh": "继上周登陆 Apple Watch 之后，xAI 的 <b>Grok Bot</b> iPhone 应用如今正式支持 <b>Apple CarPlay</b>。和此前已上车的普通 Grok 聊天应用不同，Grok Bot 允许车主在路上直接语音呼叫自己的 AI 智能体去办实事——比如堵车时让它把上午 10 点的会改到 10 点半，双方的对话文字也会同步显示在车机屏幕上。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "9to5Mac",
+            "zh": "9to5Mac"
+          },
+          "href": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/"
+        },
+        {
+          "label": {
+            "en": "@bot on X",
+            "zh": "@bot X 动态"
+          },
+          "href": "https://x.com/bot/status/2133975379274551591"
+        }
+      ],
+      "t": {
+        "en": 117.66,
+        "zh": 108.96
+      }
+    },
+    {
+      "id": "anthropic-trust",
+      "group": "companies",
+      "kicker": {
+        "en": "Anthropic · Privacy & verification",
+        "zh": "Anthropic · 隐私与验证"
+      },
+      "title": {
+        "en": "Anthropic speeds up FlashProve by 30x and opens Zero Data Retention to customer-facing apps",
+        "zh": "Anthropic 将可验证推理工具 FlashProve 提速 30 倍，并向面向终端客户的应用开放“零数据留存”"
+      },
+      "paras": [
+        {
+          "en": "Anthropic announced two trust-and-privacy upgrades. First, an update to its open-source <b>FlashProve</b> research prototype lets an AI provider attach a cryptographic proof that an answer really came from the promised model—and that safeguards were applied—without exposing the model's weights or architecture, now up to <b>30 times more efficient</b>.",
+          "zh": "Anthropic 连续推出两项隐私与可信度升级。首先是开源研究原型 <b>FlashProve</b> 的更新：它能让 AI 服务商为每条回复附上密码学证明，验证答案确实由承诺的模型生成且经过安全护栏，同时不泄露模型权重或架构，效率最高提升了 <b>30 倍</b>。"
+        },
+        {
+          "en": "Second, companies building products on the Claude Platform, AWS Bedrock and Google Cloud can now apply for a public beta that extends <b>zero data retention (ZDR)</b> to their own eligible end customers, paired with Anthropic's Enterprise Frontier Safeguards, instead of the default 30-day retention window.",
+          "zh": "其次，在 Claude Platform、AWS Bedrock 和 Google Cloud 上开发产品的企业，现已可以申请公测权限，为符合条件的终端客户提供<b>零数据留存（ZDR）</b>服务（搭配企业级前沿安全护栏），不再受默认 30 天数据留存期的限制。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Anthropic: Progress on FlashProve",
+            "zh": "Anthropic 研究博客：FlashProve 进展"
+          },
+          "href": "https://www.anthropic.com/research/progress-on-flashprove"
+        },
+        {
+          "label": {
+            "en": "Dataconomy",
+            "zh": "Dataconomy"
+          },
+          "href": "https://dataconomy.com/2026/12/18/anthropic-opens-claude-zero-data-retention-to-customer/"
+        }
+      ],
+      "t": {
+        "en": 139.48,
+        "zh": 128.4
+      }
+    },
+    {
+      "id": "deepseek-voice",
+      "group": "china",
+      "kicker": {
+        "en": "DeepSeek · Voice",
+        "zh": "DeepSeek · 语音"
+      },
+      "title": {
+        "en": "DeepSeek rolls out voice chat with four voices, a web-search toggle and Dynamic Island controls",
+        "zh": "DeepSeek 上线语音聊天：提供四种音色、联网搜索开关，并适配灵动岛"
+      },
+      "paras": [
+        {
+          "en": "<b>DeepSeek</b> has launched a spoken voice assistant in its app, letting users hold live voice conversations to ask questions, draft text and analyse problems. Users can pick from <b>four distinct voices</b>—ranging from lively to calm and authoritative—and flip a dedicated toggle to turn web search on or off mid-chat.",
+          "zh": "<b>DeepSeek</b> 正式在应用中推出语音助手功能，支持通过实时语音对话提问、查资料、辅助写作和分析问题。用户可以在<b>四种不同风格的音色</b>（从活泼轻快到沉稳专业）中自由切换，还能在对话中随时开关联网搜索。"
+        },
+        {
+          "en": "On iPhones, the voice assistant integrates with Apple's <b>Dynamic Island</b> and Live Activities so you can mute or end a call straight from the lock screen, with matching live-control support on Honor and Xiaomi handsets.",
+          "zh": "在 iPhone 上，这项功能已接入苹果的<b>灵动岛</b>和实时活动，锁屏界面就能直接静音或挂断；荣耀和小米手机也同步支持类似的快捷浮窗控制。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "TechNode",
+            "zh": "TechNode（动点科技）"
+          },
+          "href": "https://technode.com/2026/12/18/deepseek-rolls-out-voice-chat-with-four-voices-and-web-search/"
+        }
+      ],
+      "t": {
+        "en": 170.06,
+        "zh": 155.79
+      }
+    },
+    {
+      "id": "alibaba-happywan",
+      "group": "china",
+      "kicker": {
+        "en": "Alibaba · Video & revenue",
+        "zh": "阿里巴巴 · 视频与营收"
+      },
+      "title": {
+        "en": "Alibaba's AI revenue passes 30 billion yuan three months early, lifted by its HappyWan video model",
+        "zh": "HappyWan 视频模型带动爆发：阿里 AI 年化收入提前三个月突破 300 亿元"
+      },
+      "paras": [
+        {
+          "en": "The South China Morning Post reports that <b>Alibaba Group</b>'s annualised recurring revenue from AI models and application services has crossed <b>30 billion yuan (about US$4.47 billion)</b>, hitting its financial-year target three months ahead of schedule.",
+          "zh": "据《南华早报》报道，<b>阿里巴巴集团</b>来自 AI 模型与应用服务的年化经常性收入（ARR）已突破 <b>300 亿元人民币（约合 44.7 亿美元）</b>，比原定财年目标提前整整三个月达标。"
+        },
+        {
+          "en": "The surge was propelled by <b>HappyWan</b>, Alibaba's new video model capable of generating 45-second continuous clips; Chinese tech outlet 36Kr reported that daily revenue from Alibaba's video models jumped 250% within a week of its debut, amid a wider year-end wave of Chinese video models including ByteDance's Seedance 2.6.",
+          "zh": "这波增长的最大推手是阿里本月初发布的视频大模型 <b>HappyWan</b>——它主打单次连续生成 45 秒视频。36 氪报道称，HappyWan 上线仅一周，阿里视频模型的单日收入就飙升了 250%，也印证了岁末国产 AI 视频模型（包括字节的 Seedance 2.6）正加速商业化。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "South China Morning Post",
+            "zh": "南华早报"
+          },
+          "href": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"
+        },
+        {
+          "label": {
+            "en": "People's Daily Online",
+            "zh": "人民网英文版"
+          },
+          "href": "https://en.people.cn/n3/2026/1218/c90000-20530770.html"
+        }
+      ],
+      "t": {
+        "en": 198.23,
+        "zh": 177.86
+      }
+    },
+    {
+      "id": "china-anti-fraud",
+      "group": "china",
+      "kicker": {
+        "en": "China · Safety & policy",
+        "zh": "中国 · 安全与治理"
+      },
+      "title": {
+        "en": "China's tech ministry mobilises telecom carriers and internet giants to fight deepfake scams with AI",
+        "zh": "工信部动员电信运营商与互联网巨头：用 AI 反制深度伪造和电信诈骗"
+      },
+      "paras": [
+        {
+          "en": "China's Ministry of Industry and Information Technology (MIIT) has urged mobile carriers and major internet platforms to accelerate deploying AI to choke off fraudulent calls, messages and deepfake scams at the source, the South China Morning Post reports.",
+          "zh": "据《南华早报》报道，中国工业和信息化部（MIIT）发布部署，要求各大电信运营商和互联网平台加快应用人工智能技术，从源头阻断涉诈通信渠道以及利用深度伪造技术实施的新型骗局。"
+        },
+        {
+          "en": "As scammers increasingly use AI voice cloning and face-swapping to impersonate relatives or officials, regulators want automated detection built straight into network and platform pipelines rather than relying on victims to spot fakes after the fact.",
+          "zh": "随着诈骗分子越来越多地借助 AI 声音克隆和换脸冒充亲友或公职人员，监管部门希望把自动化识别拦截直接嵌入通信网络和平台底层，而不是等普通人上当后再事后辨别。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "South China Morning Post",
+            "zh": "南华早报"
+          },
+          "href": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech"
+        }
+      ],
+      "t": {
+        "en": 230.2,
+        "zh": 200.99
+      }
+    },
+    {
+      "id": "au-privacy",
+      "group": "education",
+      "kicker": {
+        "en": "Australia · Schools & privacy",
+        "zh": "澳洲 · 学校与隐私"
+      },
+      "title": {
+        "en": "Australia's new Children's Online Privacy Code puts schools on notice over edtech apps and AI chatbots",
+        "zh": "澳洲新版《儿童在线隐私准则》落地倒计时：学校采购教育应用和 AI 聊天机器人须提前自查"
+      },
+      "paras": [
+        {
+          "en": "Writing in The Educator K/12 on 18 December, analysts warn Australian schools not to wait before reviewing their edtech contracts under Australia's newly registered <b>Children's Online Privacy Code</b>. Signed by Australian Information Commissioner Elizabeth Tydd on 10 December 2026, the Code explicitly covers educational apps, <b>AI chatbots</b> and social media, and becomes enforceable on <b>10 December 2027</b>.",
+          "zh": "澳洲教育媒体《The Educator K/12》12 月 18 日刊文提醒各校，不要等到最后一刻才对照新注册的<b>《儿童在线隐私准则》</b>（Children's Online Privacy Code）审查软件采购。该准则由澳洲信息专员 Elizabeth Tydd 于 2026 年 12 月 10 日正式签署注册，明确涵盖教育类应用、<b>AI 聊天机器人</b>和社交媒体，并将于 <b>2027 年 12 月 10 日</b>起强制生效。"
+        },
+        {
+          "en": "Under the Code, online services may only collect and use children's data when it is genuinely in the child's best interests, with privacy switched on by default rather than buried in opt-in settings, and explicit consent required for targeted advertising.",
+          "zh": "根据新规，在线服务只有在真正符合儿童最佳利益的前提下才能收集和使用未成年人数据；“隐私保护”必须作为默认设置开启，而不是藏在需要家长或学生手动勾选的角落里，定向广告也必须获得明确同意。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "The Educator K/12",
+            "zh": "The Educator K/12"
+          },
+          "href": "https://www.theeducatoronline.com/k12/news/new-childrens-online-privacy-rules-change-how-tech-handles-kids-data/289471"
+        }
+      ],
+      "t": {
+        "en": 249.42,
+        "zh": 216.76
+      }
+    },
+    {
+      "id": "brussels-coach",
+      "group": "education",
+      "kicker": {
+        "en": "Belgium · Schools",
+        "zh": "比利时 · 中小学"
+      },
+      "title": {
+        "en": "Brussels invests €1.5 million to test AI as a personal learning coach in eight schools",
+        "zh": "布鲁塞尔投入 150 万欧元，在八所学校试点用 AI 做学生的“个性化学习教练”"
+      },
+      "paras": [
+        {
+          "en": "Two Belgian universities—VUB and ULB—have launched a two-year, <b>€1.5 million</b> research project backed by the Brussels Region to test how AI can act as a personal learning coach across <b>eight Brussels schools</b>.",
+          "zh": "比利时两所高校——布鲁塞尔自由大学（VUB）和法语布鲁塞尔自由大学（ULB）联合启动了一项为期两年、获布鲁塞尔大区资助 <b>150 万欧元</b>的研究项目，将在<b>八所当地学校</b>实测 AI 如何担任个性化学习教练。"
+        },
+        {
+          "en": "The project focuses on a practical classroom challenge: helping teachers give tailored support to pupils at very different levels in <b>maths and languages</b> while easing teacher workload rather than adding another tool to manage.",
+          "zh": "项目瞄准的是老师们最头疼的日常难题：同一个班里学生在<b>数学和语言</b>上的基础差距很大，如何借助 AI 实现因材施教，同时真正减轻老师的工作量，而不是再多添一个难伺候的新系统。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "VUB Press Release",
+            "zh": "布鲁塞尔自由大学新闻稿"
+          },
+          "href": "https://press.vub.ac.be/ai-as-a-personal-learning-coach-in-brussels-schools"
+        }
+      ],
+      "t": {
+        "en": 286.05,
+        "zh": 244.53
+      }
+    },
+    {
+      "id": "uni-rules",
+      "group": "education",
+      "kicker": {
+        "en": "Higher ed · Policy & assessment",
+        "zh": "高等教育 · 政策与评估"
+      },
+      "title": {
+        "en": "Georgetown sets humanistic AI principles while Radboud University pushes oral exams and supervised writing",
+        "zh": "乔治城大学发布人文导向 AI 原则，荷兰拉德堡德大学推动口试与受监考写作"
+      },
+      "paras": [
+        {
+          "en": "Two universities published contrasting but complementary blueprints for AI in learning. In the US, <b>Georgetown University</b> released six guiding AI principles endorsed by its Faculty Senate and rooted in its 500-year-old Jesuit humanistic tradition, aiming to stop AI from undermining education while preparing students for an AI workplace.",
+          "zh": "欧美两所高校同日亮出了应对 AI 的路线图。在美国，<b>乔治城大学</b>正式发布经教授评议会背书的六项 AI 指导原则，立足其 500 年的人文教育传统，强调既要防止 AI 削弱学习本质，也要让学生做好进入 AI 职场的准备。"
+        },
+        {
+          "en": "In the Netherlands, <b>Radboud University</b> asked course teams to spell out clearly what students must do <b>without AI</b>, pointing lecturers toward oral components, staged assignments and supervised writing ahead of degree-wide assessment reviews starting in January 2027.",
+          "zh": "而在荷兰，<b>拉德堡德大学</b>（Radboud University）要求各课程团队明确写清哪些环节学生必须<b>在没有 AI 的情况下独立完成</b>，并引导教师在 2027 年 1 月启动的全校学位评估审查前，多采用口试、分阶段作业和受监考写作。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Georgetown University",
+            "zh": "乔治城大学官网"
+          },
+          "href": "https://www.georgetown.edu/news/georgetown-releases-new-principles-inspired-by-jesuit-values-to-help-navigate-artificial-intelligence/"
+        },
+        {
+          "label": {
+            "en": "ETIH EdTech News",
+            "zh": "ETIH 教育科技新闻"
+          },
+          "href": "https://www.edtechinnovationhub.com/news/radboud-asks-course-teams-to-spell-out-what-students-must-do-without-ai"
+        }
+      ],
+      "t": {
+        "en": 301.97,
+        "zh": 260.1
+      }
+    },
+    {
+      "id": "schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools",
+        "zh": "给学校的提示"
+      },
+      "title": {
+        "en": "For schools: what today's news means in the classroom",
+        "zh": "给学校：今天的新闻对课堂意味着什么"
+      },
+      "paras": [],
+      "sources": [
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "bullets": [
+        {
+          "en": "<b>Start your edtech privacy audit early.</b> Australia's Children's Online Privacy Code takes effect in December 2027, so multi-year software renewals signed in 2027 will already fall under it. Ask vendors now about default privacy settings and zero-data-retention options like Anthropic's new beta.",
+          "zh": "<b>提前启动教育软件隐私审查。</b>澳洲《儿童在线隐私准则》将于 2027 年 12 月生效，明年续签的多年期软件合同都会受其约束。现在采购时就可以向厂商询问默认隐私设置，以及是否支持类似 Anthropic 公测的“零数据留存”选项。"
+        },
+        {
+          "en": "<b>Live-video AI changes take-home tasks.</b> With GPT-Live-1.2, a student can point a phone camera at a worksheet or maths problem and get live spoken coaching. That makes Radboud's approach—clear “no-AI” milestones using oral check-ins, staged drafts and supervised writing—even more practical.",
+          "zh": "<b>实时视频 AI 正在改变课后作业生态。</b>有了 GPT-Live-1.2，学生把手机摄像头对准练习纸或数学题，就能获得实时语音讲解。这也让拉德堡德大学的做法——用口头抽查、分阶段草稿和受监考写作来界定“无 AI 环节”——显得格外实用。"
+        },
+        {
+          "en": "<b>Watch real-world classroom pilots, not just vendor demos.</b> Projects like Brussels' two-year maths and languages trial are worth tracking because they measure both student differentiation and teacher workload.",
+          "zh": "<b>多看真实课堂试点，别只看厂商演示。</b>像布鲁塞尔这样为期两年、同时衡量因材施教效果与教师减负的实证项目，对学校制定校本策略更有参考价值。"
+        }
+      ],
+      "t": {
+        "en": 323.98,
+        "zh": 280.31
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "Claude · ChatGPT · Grok",
+        "zh": "Claude · ChatGPT · Grok"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "sources": [],
+      "items": [
+        {
+          "head": {
+            "en": "Claude",
+            "zh": "Claude"
+          },
+          "paras": [
+            {
+              "en": "<b>@AnthropicAI</b> shared its FlashProve update for provable inference—up to 30x more efficient, able to prove safeguards were applied while keeping model architecture private (~1.8k likes). <b>@claudeai</b> also announced Zero Data Retention with Enterprise Frontier Safeguards in public beta (~4.1k likes).",
+              "zh": "<b>@AnthropicAI</b> 宣布可验证推理原型 FlashProve 迎来更新：效率最高提升 30 倍，既能证明回复经过安全护栏，又能隐藏模型架构（约 1,800 点赞）。<b>@claudeai</b> 同时宣布面向开发者的零数据留存（ZDR）开启公测（约 4,100 点赞）。"
+            },
+            {
+              "en": "Anthropic's <b>@adocomplete</b> (Ado Kukic) posted Advent of Claude Day 18: <code>claude --cloud</code> starts a full Claude Code session in the cloud straight from your shell, and <code>claude --teleport</code> pulls the conversation and branch back into your local terminal.",
+              "zh": "Anthropic 的 <b>@adocomplete</b> 发布“Advent of Claude”第 18 天技巧：在命令行输入 <code>claude --cloud</code> 就能直接把 Claude Code 会话丢到云端运行，再用 <code>claude --teleport</code> 把对话和代码分支拉回本地终端。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@AnthropicAI (FlashProve)",
+              "href": "https://x.com/AnthropicAI/status/2133985631860846733"
+            },
+            {
+              "label": "@claudeai (ZDR)",
+              "href": "https://x.com/claudeai/status/2133640163351777650"
+            },
+            {
+              "label": "@adocomplete (--cloud)",
+              "href": "https://x.com/adocomplete/status/2134000753387659407"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "ChatGPT",
+            "zh": "ChatGPT"
+          },
+          "paras": [
+            {
+              "en": "<b>@OpenAI</b> unveiled GPT-Live-1.2 in a thread (~13k likes on the lead post), showing live video, phone screen sharing and 15 new voices. Co-founder <b>@gdb</b> (Greg Brockman) called talking with AI over real-time video “really magical”.",
+              "zh": "<b>@OpenAI</b> 发长帖发布 GPT-Live-1.2（首帖点赞超 1.3 万），演示实时视频对话、手机屏幕共享和 15 种新音色。联合创始人 <b>@gdb</b>（Greg Brockman）称，能通过实时视频和 AI 聊天“真的太神奇了”。"
+            },
+            {
+              "en": "Separately, <b>@OpenAI</b> published its first Public Benefit Impact Report (~4.2k likes), detailing progress across four mission objectives including broad distribution and safety.",
+              "zh": "此外，<b>@OpenAI</b> 发布了首份《公共利益影响报告》（约 4,200 点赞），从前沿突破、普惠分发和安全保护四个目标梳理了进展。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@OpenAI (GPT-Live-1.2)",
+              "href": "https://x.com/OpenAI/status/2133960979360985268"
+            },
+            {
+              "label": "@gdb",
+              "href": "https://x.com/gdb/status/2133993424911282209"
+            },
+            {
+              "label": "@OpenAI (Impact Report)",
+              "href": "https://x.com/OpenAI/status/2133672576673026071"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "Grok",
+            "zh": "Grok"
+          },
+          "paras": [
+            {
+              "en": "<b>@bot</b> announced that Grok Bot now works with Apple CarPlay (~5k likes), letting drivers call their AI agent from the dash, a day after posting that it added 150+ new connectors this month plus one-click setup for Google Workspace and Microsoft 365 (~4.3k likes).",
+              "zh": "<b>@bot</b> 官宣 Grok Bot 正式支持 Apple CarPlay（约 5,000 点赞），车主可以直接在车机上呼叫智能体；前一天官方还宣布本月新增了 150 多个连接器，并支持一键接入 Google Workspace 和 Microsoft 365（约 4,300 点赞）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@bot (CarPlay)",
+              "href": "https://x.com/bot/status/2133975379274551591"
+            },
+            {
+              "label": "@bot (Connectors)",
+              "href": "https://x.com/bot/status/2133703414232367600"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 353.39,
+        "zh": 304.88
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Token",
+        "zh": "词元（Token）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> a token is the small chunk of text—often a short word, part of a longer word, or a character—that an AI model reads and writes one piece at a time.",
+          "zh": "<b>一句话：</b>词元（Token）是 AI 读写文字时的基本小积木，通常是一个短词、长词的一部分，或一两个汉字。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> think of paying for Lego bricks rather than finished castles. You see a whole sentence, while the AI counts the individual bricks it takes to build it.",
+          "zh": "<b>生活类比：</b>就像买乐高按颗粒数算，而不是按拼好的城堡数算。人看一整句话，AI 算的是一颗颗小积木。"
+        },
+        {
+          "en": "<b>Tiny example:</b> in English, “apple” is one token, while “unbelievable” splits into smaller pieces. Today, Google said Gemini Helium uses over 40% fewer output tokens than its predecessor—reaching the same answer in fewer bricks, making it faster and cheaper.",
+          "zh": "<b>小例子：</b>英文“apple”算 1 个词元，长词会被拆成几块；中文通常一两字算 1 个。今天谷歌称 Gemini Helium 输出词元减少超 40%，用更少积木干完活，自然更快更省钱。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> tokens explain why AI apps have length limits and why API bills depend on wordiness. For teachers, tighter, clearer prompts use fewer tokens and often give crisper results.",
+          "zh": "<b>跟你有什么关系：</b>词元决定了 AI 的字数上限和计费。对老师来说，提示词写得简洁明确，既省额度，答案也更干脆。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "OpenAI Help: What are tokens?",
+            "zh": "OpenAI 帮助中心：什么是词元（Token）？"
+          },
+          "href": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+        }
+      ],
+      "t": {
+        "en": 399.42,
+        "zh": 348.42
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "缺口"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到的内容"
+      },
+      "paras": [
+        {
+          "en": "No major new model releases in the last 24 hours from Meta, Microsoft, Kimi, Zhipu, MiniMax, ByteDance, Baidu or Tencent (DeepSeek's official voice-chat rollout today confirms the unconfirmed report we held back yesterday). No new AI guidance appeared from the Victorian Department of Education or the VCAA. On X, @NotionHQ and its founders posted no product updates in the window, so we skipped Notion today. Audio note: today's narration uses Microsoft neural voices (edge-tts) because files from the Gemini voice worker still can't be downloaded (download links return an access error, and Notion's file-reading tool only handles files under 5 MB).",
+          "zh": "过去 24 小时内，Meta、微软、Kimi、智谱、MiniMax、字节跳动、百度和腾讯都没有重大新模型发布（昨天我们因未证实而暂缓收录的 DeepSeek 语音聊天，今天已正式上线并得到证实）。维州教育部和 VCAA 今天没有发布新的 AI 指引。X 平台上，@NotionHQ 及创始人团队在时间窗口内没有发布产品动态，因此本期略过 Notion。 音频说明：Gemini 语音工作流生成的文件目前仍无法下载（下载链接返回访问错误，Notion 的读取文件工具也只支持 5 MB 以下的文件），因此本期播报改用微软神经网络语音（edge-tts）。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 448.5,
+        "zh": 397.77
+      }
+    }
+  ],
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 480.914
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 429.453
+    }
+  }
+}
