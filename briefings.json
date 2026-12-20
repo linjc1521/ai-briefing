@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-21",
+   "href": "2026-12-21/briefing.html",
+   "summary": {
+    "en": "OpenAI publishes an AI-generated proof claiming to solve the rank part of the Birch and Swinnerton-Dyer conjecture, a US$1 million Millennium Prize problem. Also: Anthropic joins the Nasdaq-100 above US$2 trillion amid developer backlash over its pretraining block, Meta links Muse AI chats to Facebook and Instagram ads, Baidu open-sources 1M-context ERNIE 5.5 Flash Base, and Western Sydney University allows AI in all marking.",
+    "zh": "OpenAI 公布由内部模型生成的近千页证明，宣称攻克百万美元千禧年难题之一——BSD 猜想的秩部分。 另外：Anthropic 市值破两万亿美元并于今日纳入纳斯达克 100（同时面临开发者反弹），Meta 将 Muse 对话兴趣接入广告投放，百度开源百万上下文模型文心 5.5 Flash Base，澳洲西悉尼大学允许全部作业采用 AI 辅助批改引发热议。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-20",
    "href": "2026-12-20/briefing.html",
    "summary": {

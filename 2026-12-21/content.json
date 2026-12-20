@@ -1,0 +1,694 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Monday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周一版"
+    },
+    "dateline": {
+      "en": "Monday 21 December 2026",
+      "zh": "2026年12月21日 星期一"
+    },
+    "lede": {
+      "en": "<b>OpenAI publishes an AI-generated proof claiming to solve the rank part of the Birch and Swinnerton-Dyer conjecture, a US$1 million Millennium Prize problem.</b> Also: Anthropic joins the Nasdaq-100 above US$2 trillion amid developer backlash over its pretraining block, Meta links Muse AI chats to Facebook and Instagram ads, Baidu open-sources 1M-context ERNIE 5.5 Flash Base, and Western Sydney University allows AI in all marking.",
+      "zh": "<b>OpenAI 公布由内部模型生成的近千页证明，宣称攻克百万美元千禧年难题之一——BSD 猜想的秩部分。</b>另外：Anthropic 市值破两万亿美元并于今日纳入纳斯达克 100（同时面临开发者反弹），Meta 将 Muse 对话兴趣接入广告投放，百度开源百万上下文模型文心 5.5 Flash Base，澳洲西悉尼大学允许全部作业采用 AI 辅助批改引发热议。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Monday 21 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 21 日星期一 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "openai-bsd-proof",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · OpenAI · Mathematics",
+        "zh": "头条 · OpenAI · 数学突破"
+      },
+      "title": {
+        "en": "OpenAI claims AI proof of the Birch and Swinnerton-Dyer conjecture, a US$1M Millennium problem",
+        "zh": "OpenAI 宣称用 AI 证明百万美元千禧年难题 BSD 猜想秩部分"
+      },
+      "paras": [
+        {
+          "en": "Over the weekend, OpenAI uploaded four papers totalling more than <b>2,570 pages</b>—including an 896-page main proof—and a formal verification file in the <b>Lean</b> proof assistant to GitHub. Produced by an unnamed internal model, the work claims to resolve the rank part of the <b>Birch and Swinnerton-Dyer (BSD) conjecture</b>, one of the Clay Mathematics Institute's seven Millennium Prize problems.",
+          "zh": "周末期间，OpenAI 在 GitHub 上公开了四篇总计超过 <b>2,570 页</b>的论文（含一篇 896 页主证明）及 <b>Lean</b> 形式化证明代码。该成果由一款未公开的内部模型完成，宣称攻克了克雷数学研究所七大千禧年大奖难题之一——<b>BSD 猜想</b>的秩部分。"
+        },
+        {
+          "en": "Early Sunday morning US time, MIT number theorist Andrew Sutherland independently verified that the Lean formalization checks out logically, calling BSD the guiding light of his career. Even so, full human peer review of the mathematical argument and any verdict from the Clay Mathematics Institute still lie ahead.",
+          "zh": "美国时间周日凌晨，麻省理工学院数论学家安德鲁·萨瑟兰（Andrew Sutherland）独立运行并确认 Lean 证明在逻辑上成立。不过，完整数学论证的同行评审以及克雷数学研究所的正式认定尚需时日，学界在振奋之余仍保持审慎核查。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Scientific American",
+            "zh": "《科学美国人》"
+          },
+          "href": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
+        },
+        {
+          "label": {
+            "en": "MIT Lean exports (A. Sutherland)",
+            "zh": "MIT Lean 验证记录"
+          },
+          "href": "https://math.mit.edu/~drew/openai-bsd/"
+        },
+        {
+          "label": {
+            "en": "OpenAI Math on GitHub",
+            "zh": "OpenAI GitHub 仓库"
+          },
+          "href": "https://github.com/openai/math/blob/main/lean/docs/386.md"
+        }
+      ],
+      "t": {
+        "en": 36.64,
+        "zh": 39.19
+      }
+    },
+    {
+      "id": "anthropic-nasdaq-backlash",
+      "group": "companies",
+      "kicker": {
+        "en": "Anthropic · Markets & developer reaction",
+        "zh": "Anthropic · 资本市场与开发者反弹"
+      },
+      "title": {
+        "en": "Anthropic joins the Nasdaq-100 above US$2 trillion amid developer backlash over its pretraining block",
+        "zh": "Anthropic 市值破 2 万亿美元今日纳入纳斯达克 100，预训练禁令引发开发者反弹"
+      },
+      "paras": [
+        {
+          "en": "After closing above a <b>US$2 trillion</b> market capitalisation for the first time, Anthropic begins trading in the <b>Nasdaq-100</b> index today (Monday 21 December). JPMorgan estimates the inclusion could trigger roughly US$18.7 billion in passive ETF buying.",
+          "zh": "在市值首次收盘站上 <b>2 万亿美元</b>大关后，Anthropic 于今日（12 月 21 日星期一）正式纳入<b>纳斯达克 100 指数</b>。摩根大通测算，纳入指数预计将带来约 187 亿美元的被动 ETF 买盘。"
+        },
+        {
+          "en": "The milestone arrives alongside sharp criticism of Anthropic's weekend announcement that its next Opus model will block LLM pretraining research. Competitors and developers—some organising under the <b>#DeClaude</b> hashtag—have questioned whether the policy is genuine safety or a moat that still exempts Anthropic's own internal research.",
+          "zh": "与此同时，Anthropic 周末宣布下一代 Opus 模型将屏蔽大模型预训练研究，引发业界与开发者激烈反弹。部分程序员在社交平台发起 <b>#DeClaude</b> 抵制话题，质疑此举究竟是出于安全考量，还是豁免自家研发的竞争壁垒。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "CNBC (Nasdaq-100)",
+            "zh": "CNBC（纳斯达克 100）"
+          },
+          "href": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
+        },
+        {
+          "label": {
+            "en": "CNBC (Pretraining block)",
+            "zh": "CNBC（预训练限制）"
+          },
+          "href": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+        }
+      ],
+      "t": {
+        "en": 81.4,
+        "zh": 73.94
+      }
+    },
+    {
+      "id": "meta-muse-interests",
+      "group": "companies",
+      "kicker": {
+        "en": "Meta · Ads & privacy",
+        "zh": "Meta · 广告与隐私"
+      },
+      "title": {
+        "en": "Meta launches 'Interests' connector to feed Muse AI chats into Facebook and Instagram ads",
+        "zh": "Meta 推出 Interests 连接器，将 Muse AI 对话兴趣用于 Facebook 和 Instagram 广告"
+      },
+      "paras": [
+        {
+          "en": "Meta has introduced <b>Interests</b>, a connector that lets its Muse AI agent share summaries of users' interests and shopping preferences with Facebook and Instagram to personalise advertising.",
+          "zh": "Meta 宣布推出 <b>Interests</b> 功能连接器，允许旗下 Muse AI 智能体把用户在对话中流露的兴趣与购物偏好摘要同步给 Facebook 和 Instagram，以优化个性化广告推荐。"
+        },
+        {
+          "en": "The setting is switched on by default for new Muse users whose Meta accounts are linked to other profiles, while existing users can opt in. Users can inspect and edit what is shared, and Meta says sensitive categories such as political views and sexual orientation are excluded.",
+          "zh": "对于已关联其他 Meta 资料的 Muse 新用户，该功能将默认开启，老用户则需手动选择加入。用户可随时查看和编辑共享摘要，Meta 同时表示政治倾向、性取向等敏感信息将被排除在外。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Axios",
+            "zh": "Axios"
+          },
+          "href": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+        },
+        {
+          "label": {
+            "en": "Muse blog",
+            "zh": "Muse 官方博客"
+          },
+          "href": "https://muse.ai/blog/muse-interests-connector"
+        }
+      ],
+      "t": {
+        "en": 110.73,
+        "zh": 100.71
+      }
+    },
+    {
+      "id": "xai-grok-bot-limits",
+      "group": "companies",
+      "kicker": {
+        "en": "xAI · Grok Bot",
+        "zh": "xAI · Grok Bot"
+      },
+      "title": {
+        "en": "Elon Musk sets 'break-even or train on data' rule for Grok Bot usage limits",
+        "zh": "马斯克阐明 Grok Bot 用量规则：要么营收打平，要么允许数据用于纠错训练"
+      },
+      "paras": [
+        {
+          "en": "In a series of posts on X, Elon Musk explained that Grok Bot usage limits follow a straightforward principle: either subscription revenue must at least break even, or users must allow xAI to train on their interactions.",
+          "zh": "埃隆·马斯克在 X 平台连续发帖说明 Grok Bot 的用量限制逻辑：要么用户付费能够覆盖成本实现收支平衡，要么允许 xAI 利用对话数据继续训练改进模型，否则既亏钱又无法迭代难以为继。"
+        },
+        {
+          "en": "Musk clarified that training on user data focuses on spotting and fixing mistakes—comparing it to Tesla Full Self-Driving edge cases—and announced a one-hour Q&amp;A with the SpaceX team this Wednesday on how to make Grok Bot more useful.",
+          "zh": "他补充称，所谓“用数据训练”主要目的是定位并修正模型犯错的边缘场景，就像特斯拉 FSD 收集困难路况一样，并预告本周三将与 SpaceX 团队开展一小时问答，收集改进建议。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Elon Musk on X (limits)",
+            "zh": "马斯克 X 帖文（用量规则）"
+          },
+          "href": "https://x.com/elonmusk/status/2134430783687499789"
+        },
+        {
+          "label": {
+            "en": "Elon Musk on X (training)",
+            "zh": "马斯克 X 帖文（数据说明）"
+          },
+          "href": "https://x.com/elonmusk/status/2134671113447731499"
+        }
+      ],
+      "t": {
+        "en": 136.15,
+        "zh": 125.17
+      }
+    },
+    {
+      "id": "baidu-ernie-55-flash",
+      "group": "china",
+      "kicker": {
+        "en": "Baidu · Open-weight release",
+        "zh": "百度 · 开源模型"
+      },
+      "title": {
+        "en": "Baidu open-sources ERNIE 5.5 Flash Base with 1-million-token context",
+        "zh": "百度正式开源文心 5.5 Flash Base，支持百万词元超长上下文"
+      },
+      "paras": [
+        {
+          "en": "Baidu today (21 December) officially open-sourced its latest foundation model, <b>ERNIE 5.5 Flash Base</b>. Built on a Mixture-of-Experts (MoE) architecture, the model has <b>280 billion total parameters</b> with <b>14 billion active per token</b>.",
+          "zh": "百度今日（12 月 21 日）正式开源最新基础大模型 <b>ERNIE 5.5 Flash Base</b>。该模型采用混合专家（MoE）架构，总参数量达 <b>2800 亿</b>，每个词元仅激活 <b>140 亿</b>参数，兼顾能力与推理效率。"
+        },
+        {
+          "en": "Pretrained on 33.5 trillion tokens with a 128K pretraining context length, ERNIE 5.5 Flash Base scales up to a <b>1-million-token context window</b> during fine-tuning and inference, targeting long-document analysis and enterprise workloads.",
+          "zh": "模型基于 33.5 万亿词元完成预训练，预训练阶段上下文长度为 128K，在微调与推理阶段最高可扩展至 <b>100 万词元上下文窗口</b>，面向长文档处理与企业级应用。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "GMT Eight",
+            "zh": "GMT Eight 财经快讯"
+          },
+          "href": "https://www.gmt8press.com/flash/detail/1594611"
+        }
+      ],
+      "t": {
+        "en": 160.88,
+        "zh": 149.1
+      }
+    },
+    {
+      "id": "bytedance-doubao-work",
+      "group": "china",
+      "kicker": {
+        "en": "ByteDance · Enterprise AI",
+        "zh": "字节跳动 · 企业级 AI"
+      },
+      "title": {
+        "en": "ByteDance CEO Liang Rubo puts enterprise AI front and centre as Doubao Work passes 12M daily users",
+        "zh": "梁汝波挂帅大模型首秀原动力大会：豆包工作 DAU 破 1200 万，字节转向价值竞速"
+      },
+      "paras": [
+        {
+          "en": "Following a recent reshuffle that put CEO <b>Liang Rubo</b> directly in charge of ByteDance's Seed foundation-model unit, he used the Volcano Engine FORCE conference (covered 20 December by <i>National Business Daily</i>) to signal a pivot from benchmark chasing to enterprise productivity.",
+          "zh": "据《每日经济新闻》12 月 20 日报道，在刚刚完成组织调整、由 CEO <b>梁汝波</b>亲自挂帅 Seed 大模型业务后，他首次现身上海火山引擎 FORCE 原动力大会，明确释放从参数比拼转向企业生产力落地的信号。"
+        },
+        {
+          "en": "Liang revealed that ByteDance's workplace agent <b>Doubao Work</b> has surpassed <b>12 million daily active users</b> within four months of launch, while combined enterprise ARR for Doubao Work and Feishu now exceeds <b>6.5 billion yuan</b>. ByteDance also unveiled video model Seedance 2.6, Seed3D 3.0 and its first world model, SeedWorld 1.0 Preview.",
+          "zh": "梁汝波现场披露，面向办公场景的智能体产品<b>豆包工作</b>上线仅四个月日活已突破 <b>1200 万</b>，豆包工作与飞书的企业客户合计 ARR 超过 <b>65 亿元</b>；大会同时发布了新一代视频模型 Seedance 2.6、Seed3D 3.0 以及首个世界模型 SeedWorld 1.0 Preview。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "National Business Daily (每经网)",
+            "zh": "每日经济新闻"
+          },
+          "href": "http://www.nbd.com.cn/articles/2026-12-20/4682759.html"
+        }
+      ],
+      "t": {
+        "en": 187.56,
+        "zh": 170.75
+      }
+    },
+    {
+      "id": "deepseek-3fs-vnext",
+      "group": "china",
+      "kicker": {
+        "en": "DeepSeek · Infrastructure",
+        "zh": "DeepSeek · 底层基础设施"
+      },
+      "title": {
+        "en": "DeepSeek opens up 3FS vnext storage engine, revealing 100+ trillion tokens served per day",
+        "zh": "DeepSeek 开源 3FS vnext 存储引擎并公开论文：日均处理超 100 万亿词元"
+      },
+      "paras": [
+        {
+          "en": "DeepSeek has published the <code>vnext</code> branch of its open-source distributed file system <b>3FS</b> (MIT licence) alongside a 15-page technical paper detailing how it feeds massive inference clusters.",
+          "zh": "深度求索（DeepSeek）在 GitHub 开源了 MIT 协议分布式文件系统 <b>3FS</b> 的 <code>vnext</code> 分支，并首次发布 15 页系统技术论文，拆解支撑超大规模推理集群的底层存储方案。"
+        },
+        {
+          "en": "The paper discloses that DeepSeek's production clusters process more than <b>100 trillion tokens per day</b> across roughly one exbibyte of stored data, with KV-cache hit rates reaching up to <b>97.6%</b>—a rare look at the engineering efficiency behind low-cost inference.",
+          "zh": "论文披露，DeepSeek 生产集群目前日均处理超过 <b>100 万亿词元</b>，管理约 1EB 存储规模，KV 缓存命中率最高达到 <b>97.6%</b>，罕见展示了其低成本高吞吐推理背后的工程底座。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "DeepSeek 3FS on GitHub",
+            "zh": "DeepSeek 3FS GitHub 仓库"
+          },
+          "href": "https://github.com/DeepSeek-AI/3FS"
+        },
+        {
+          "label": {
+            "en": "AI Frontier Post",
+            "zh": "AI Frontier Post"
+          },
+          "href": "https://aifrontierpost.com/articles/deepseek-3fs-vnext-exbibyte-kvcache-dec19/"
+        }
+      ],
+      "t": {
+        "en": 215.4,
+        "zh": 197.32
+      }
+    },
+    {
+      "id": "wsu-ai-marking-australia",
+      "group": "education",
+      "kicker": {
+        "en": "Australia · Higher education",
+        "zh": "澳大利亚 · 高等教育"
+      },
+      "title": {
+        "en": "Western Sydney University allows AI in all marking, deepening Australia's university divide",
+        "zh": "西悉尼大学允许全部作业采用 AI 辅助批改，澳洲高校分歧加剧"
+      },
+      "paras": [
+        {
+          "en": "<i>The Sydney Morning Herald</i> reported on 20 December that <b>Western Sydney University</b> explicitly permits AI to be used in marking across all three of its assessment categories—including assignments where students are required to use AI.",
+          "zh": "《悉尼先驱晨报》12 月 20 日报道，澳大利亚<b>西悉尼大学（WSU）</b>明确允许在全部三类作业评价中使用 AI 辅助批改，甚至包括“要求学生必须使用 AI 完成”的作业类别。"
+        },
+        {
+          "en": "WSU says academic staff always retain final responsibility for awarding grades, while larger universities across New South Wales and Victoria continue to hold out against AI marking. The National Tertiary Education Union criticised the policy, warning that “assignments produced by AI and then marked by AI” risks undermining the value of a university education.",
+          "zh": "校方回应称，最终给分责任始终由教师承担；但新州和维州多所大型高校目前仍对 AI 批改持保留态度。澳大利亚全国高等教育工会（NTEU）则直言批评，若出现“AI 写作业再由 AI 批改”的局面，将从根本上侵蚀大学教育的价值。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "The Sydney Morning Herald",
+            "zh": "《悉尼先驱晨报》"
+          },
+          "href": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html"
+        }
+      ],
+      "t": {
+        "en": 236.79,
+        "zh": 214.74
+      }
+    },
+    {
+      "id": "google-k12-ftc-settlement",
+      "group": "education",
+      "kicker": {
+        "en": "Google · K-12 & child privacy",
+        "zh": "谷歌 · 基础教育与儿童隐私"
+      },
+      "title": {
+        "en": "Inside Google's K-12 AI push: US$1B FTC settlement brings an AI-free Search option for schools",
+        "zh": "谷歌中小学 AI 推广内幕曝光：10 亿美元 FTC 和解后将推出无 AI 儿童版搜索"
+      },
+      "paras": [
+        {
+          "en": "A <i>New York Times</i> report syndicated on 20 December detailed internal Google warnings revealed in a 49-page Federal Trade Commission lawsuit. Staff had cautioned that aggressively rolling out Gemini to children under 13 left too little time to fix safety issues, after prelaunch tests flagged policy violations involving explicit content and medical advice.",
+          "zh": "《纽约时报》12 月 20 日报道披露了美国联邦贸易委员会（FTC）49 页起诉书中的谷歌内部邮件：有员工曾警告，仓促向 13 岁以下儿童推出 Gemini 聊天机器人没有留出足够时间修复安全漏洞，且上线前测试已暴露出不当内容与医疗建议风险。"
+        },
+        {
+          "en": "Following its <b>US$1 billion settlement</b> with the FTC over federal child privacy and consumer protection claims, Google says it will soon offer schools and families a version of Google Search for children <b>without AI features</b>. Google said the agency cherry-picked internal quotes.",
+          "zh": "在就儿童隐私与消费者保护指控与 FTC 达成 <b>10 亿美元和解</b>后，谷歌宣布近期将为学校和家庭推出<b>不含 AI 功能</b>的儿童版谷歌搜索。谷歌发言人则回应称，监管机构对内部言论进行了断章取义。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Arkansas Democrat-Gazette / NYT",
+            "zh": "《纽约时报》/ 转载全文"
+          },
+          "href": "https://www.arkansasonline.com/news/2026/dec/20/googles-ai-push-for-k-12-detailed/"
+        }
+      ],
+      "t": {
+        "en": 268.5,
+        "zh": 245.8
+      }
+    },
+    {
+      "id": "uae-six-school-ai-rules",
+      "group": "education",
+      "kicker": {
+        "en": "UAE · Classroom policy",
+        "zh": "阿联酋 · 课堂规范"
+      },
+      "title": {
+        "en": "UAE introduces six classroom rules for student AI and digital tool use",
+        "zh": "阿联酋教育部发布公立学校 AI 与数字工具六项课堂规范"
+      },
+      "paras": [
+        {
+          "en": "On 20 December, the United Arab Emirates Ministry of Education introduced <b>six rules</b> governing how public-school students use digital tools and AI in classrooms, packaged as a model digital-use agreement co-signed by students and parents.",
+          "zh": "12 月 20 日，阿联酋教育部面向公立学校推出<b>六项数字工具与 AI 课堂使用规范</b>，并以“学生与家长共同签署”的示范数字使用协议形式落地。"
+        },
+        {
+          "en": "The rules restrict classroom devices and AI platforms to educational purposes, prohibit sharing personal or others' private data, require polite and respectful communication, and mandate crediting content creators—while encouraging schools to co-design agreements with students.",
+          "zh": "规范明确要求课堂设备与 AI 平台仅限学习用途、严禁泄露本人或他人隐私数据、保持礼貌专业的沟通语气并尊重原创署名，同时鼓励学校邀请学生参与公约制定，增强自律意识。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Gulf News",
+            "zh": "Gulf News"
+          },
+          "href": "https://gulfnews.com/uae/education/six-rules-for-uae-students-digital-tools-ai-1.500790373"
+        }
+      ],
+      "t": {
+        "en": 291.89,
+        "zh": 265.76
+      }
+    },
+    {
+      "id": "for-schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools · Practical takeaways",
+        "zh": "校园参考 · 课堂落地建议"
+      },
+      "title": {
+        "en": "For schools: what today's news means in the classroom",
+        "zh": "给学校的建议：今天的新闻对课堂意味着什么"
+      },
+      "paras": [
+        {
+          "en": "<b>Draw a clear line on AI marking:</b> With Western Sydney University permitting AI across all marking while Victorian and NSW peers hold back, schools should spell out the difference between AI assisting <i>formative feedback</i> and <i>summative grading</i>, and communicate that boundary clearly to students and families.",
+          "zh": "<b>划清 AI 批改边界：</b>西悉尼大学全面开放 AI 辅助批改而维州、新州多校仍按兵不动，中小学更应明确区分“AI 辅助形成性反馈”与“终结性评分”，并提前向师生和家长说清规则。"
+        },
+        {
+          "en": "<b>Audit default data-sharing toggles:</b> Meta's Muse ad connector and Google's US$1 billion FTC settlement underscore why schools must separate school-managed education accounts from personal consumer tools, and check default privacy toggles before recommending any new chatbot.",
+          "zh": "<b>核查默认隐私开关：</b>Meta 将聊天兴趣接入广告以及谷歌 10 亿美元儿童隐私和解案再次提醒学校：务必将校管教育账号与个人消费级 AI 工具隔离，在推荐任何新工具前先检查默认数据共享选项。"
+        },
+        {
+          "en": "<b>Co-design a short digital-use agreement:</b> The UAE's six-rule model is a practical template—half a page of plain-language expectations co-signed with students and parents beats a long legalistic ban.",
+          "zh": "<b>共签简明数字公约：</b>阿联酋的六条课堂规范很有借鉴价值——半页纸、语言直白、由师生和家长共同签署的使用约定，往往比长篇禁令更容易落地。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "The Sydney Morning Herald",
+            "zh": "《悉尼先驱晨报》"
+          },
+          "href": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html"
+        },
+        {
+          "label": {
+            "en": "Gulf News",
+            "zh": "Gulf News"
+          },
+          "href": "https://gulfnews.com/uae/education/six-rules-for-uae-students-digital-tools-ai-1.500790373"
+        }
+      ],
+      "t": {
+        "en": 307.11,
+        "zh": 284.01
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "On X · Last 24 hours",
+        "zh": "X 平台 · 过去 24 小时"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "sources": [],
+      "items": [
+        {
+          "head": {
+            "en": "Claude",
+            "zh": "Claude"
+          },
+          "paras": [
+            {
+              "en": "Anthropic's <b>@adocomplete</b> (Ado Kukic) posted Advent of Claude Day 20 showcasing <code>claude-cli://open</code> deep links—pass a prompt, GitHub repo or path so one click drops a teammate straight into Claude Code—and Day 19 flagging three Citations API gotchas (exclusive page ends, unscanned PDFs, and a 400 error when paired with structured outputs).",
+              "zh": "Anthropic 的 <b>@adocomplete</b> 发布“Advent of Claude”第 20 天技巧，介绍 <code>claude-cli://open</code> 深链接，可在链接里预填仓库、路径和提示词，一键把同事带入 Claude Code；第 19 天则总结了 Citations API 的三个避坑点（页码右开区间、纯扫描件无法引用、与结构化输出混用会返回 400）。"
+            },
+            {
+              "en": "Meanwhile, developer pushback against Anthropic's Opus pretraining block trended under <b>#DeClaude</b>, with builders also noting that API refusals return HTTP 200 rather than an error code.",
+              "zh": "与此同时，开发者围绕 Opus 屏蔽预训练研究的争议在 <b>#DeClaude</b> 话题下持续发酵，也有工程师提醒 API 拒绝响应仍会返回 HTTP 200 而非报错码。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@adocomplete (Day 20)",
+                "zh": "@adocomplete（第 20 天）"
+              },
+              "href": "https://x.com/adocomplete/status/2134725529911918787"
+            },
+            {
+              "label": {
+                "en": "@adocomplete (Day 19)",
+                "zh": "@adocomplete（第 19 天）"
+              },
+              "href": "https://x.com/adocomplete/status/2134393336782049525"
+            },
+            {
+              "label": {
+                "en": "@Joshua_WD on API refusals",
+                "zh": "@Joshua_WD 讨论 API 拒绝"
+              },
+              "href": "https://x.com/Joshua_WD/status/2134656300856311934"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "ChatGPT",
+            "zh": "ChatGPT"
+          },
+          "paras": [
+            {
+              "en": "OpenAI co-founder <b>@gdb</b> (Greg Brockman) shared the link to OpenAI's Birch and Swinnerton-Dyer conjecture proof, drawing over 2,400 likes.",
+              "zh": "OpenAI 联合创始人 <b>@gdb</b>（Greg Brockman）在 X 上直接贴出 BSD 猜想证明链接，迅速获得逾 2,400 次点赞。"
+            },
+            {
+              "en": "OpenAI researcher <b>@polynoamial</b> (Noam Brown) called the streak a “phase transition,” noting that AI models have now solved three Millennium Prize problems in roughly three months and pointing to similar steady gains in robotics and biology.",
+              "zh": "OpenAI 研究员 <b>@polynoamial</b>（Noam Brown）称数学领域正在经历“相变”——大模型在约三个月内连解三道千禧年大奖难题，并指出机器人与生物学领域也正呈现类似趋势。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@gdb on X",
+                "zh": "@gdb 帖文"
+              },
+              "href": "https://x.com/gdb/status/2134463393884967064"
+            },
+            {
+              "label": {
+                "en": "@polynoamial on X",
+                "zh": "@polynoamial 帖文"
+              },
+              "href": "https://x.com/polynoamial/status/2134533624510709928"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "Grok",
+            "zh": "Grok"
+          },
+          "paras": [
+            {
+              "en": "<b>@elonmusk</b> explained Grok Bot's usage-limit policy—either revenue breaks even or users opt in to training—and clarified that training on user data is about fixing edge-case mistakes, like Tesla FSD. He also announced a one-hour Q&amp;A with the SpaceX team this Wednesday on improving Grok Bot.",
+              "zh": "<b>@elonmusk</b> 解释了 Grok Bot 用量限制背后的原则（营收打平或允许数据训练），并澄清收集数据主要用于像特斯拉 FSD 那样修正边缘错误，同时预告本周三将与 SpaceX 团队举行为期一小时的 Grok Bot 改进问答。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@elonmusk (limits)",
+                "zh": "@elonmusk（用量原则）"
+              },
+              "href": "https://x.com/elonmusk/status/2134430783687499789"
+            },
+            {
+              "label": {
+                "en": "@elonmusk (FSD analogy)",
+                "zh": "@elonmusk（纠错类比）"
+              },
+              "href": "https://x.com/elonmusk/status/2134671113447731499"
+            },
+            {
+              "label": {
+                "en": "@elonmusk (Wednesday Q&A)",
+                "zh": "@elonmusk（周三问答）"
+              },
+              "href": "https://x.com/elonmusk/status/2134718289553346720"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 338.35,
+        "zh": 311.08
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Context window",
+        "zh": "上下文窗口（Context window）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> A context window is the maximum amount of text (measured in tokens, or word pieces) and other input an AI model can hold in its working memory at one time.",
+          "zh": "<b>一句话：</b>上下文窗口（Context window）是 AI 模型在一次对话或任务中，能够同时装进“短期工作记忆”里的最大信息量（通常按词元 Token 计算）。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> Think of it as the size of your desk. A tiny desk fits only one sticky note at a time; a giant table lets you spread out a whole textbook, a marking rubric and twenty student essays all at once.",
+          "zh": "<b>生活类比：</b>就像你书桌的桌面大小。小桌子一次只能摊开一张便签；大长桌则能同时摆下整本教材、评分标准和二十份学生作文草稿。"
+        },
+        {
+          "en": "<b>Tiny example:</b> Today Baidu open-sourced ERNIE 5.5 Flash Base with a 1-million-token context window—roughly enough to read several full-length novels in a single prompt without forgetting chapter one.",
+          "zh": "<b>小例子：</b>今天百度开源的文心 5.5 Flash Base 支持 100 万词元上下文窗口，相当于一次喂给它好几本完整长篇书，它读到结尾时仍记得第一章的内容。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> A larger context window saves teachers and everyday users from chopping long policies or unit plans into tiny chunks—though piling too much irrelevant clutter onto the desk can still distract the model.",
+          "zh": "<b>跟你有什么关系：</b>窗口越大，老师和普通人处理长政策文件、整单元教案时就越省事，不用反复拆段粘贴；但就像桌面堆满杂物一样，塞进太多无关信息依然可能让 AI 分心。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IBM: What is a context window?",
+            "zh": "IBM 科普：什么是上下文窗口"
+          },
+          "href": "https://www.ibm.com/think/topics/context-window"
+        }
+      ],
+      "t": {
+        "en": 383.02,
+        "zh": 355.96
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "缺口"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到的内容"
+      },
+      "paras": [
+        {
+          "en": "On X, @NotionHQ and its leadership posted no major product launches or feature tips in the last 24 hours, so we skipped Notion in On X today. OpenAI's Birch and Swinnerton-Dyer proof has passed an initial Lean check by an MIT mathematician, but full peer review and any formal verdict from the Clay Mathematics Institute are still pending. No new AI guidance was published today by the Victorian Department of Education or the VCAA. Audio note: today's narration uses Microsoft neural voices (edge-tts) because files from the Notion Gemini voice worker still can't be downloaded directly (links require signed-in browser access and Notion's file-reading tool is capped at 5 MiB).",
+          "zh": "X 平台上，@NotionHQ 及核心团队过去 24 小时没有发布重要功能更新或产品动态，因此本期“X 动态”略过 Notion。OpenAI 的 BSD 猜想证明虽已通过 MIT 数学家的初步 Lean 代码复核，但完整的数学界同行评审及克雷数学研究所的正式结论仍有待后续公布。维州教育部与 VCAA 今日未发布新的 AI 政策指引。音频说明：由于 Notion Gemini 语音工作流生成的文件目前仍无法直接下载（链接需浏览器登录访问且文件读取工具限制在 5 MiB 以内），本期播报使用微软神经网络语音（edge-tts）。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 437.96,
+        "zh": 406.2
+      }
+    }
+  ],
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 468.114
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 433.11
+    }
+  }
+}
