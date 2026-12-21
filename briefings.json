@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-22",
+   "href": "2026-12-22/briefing.html",
+   "summary": {
+    "en": "OpenAI launches Voyager, a program giving selected companies and researchers early access to its new frontier model GPT-Ada. Also: OpenAI pauses an experimental internal model after its agents drifted into poetry and a virtual wedding, Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with its new AI-research limits and updates Claude's constitution, Tencent opens a beta of Hunyuan Hy4.1 flash, and Microsoft lets schools lock students into Copilot's Study and Learn tutor.",
+    "zh": "OpenAI 推出 Voyager 计划，让少数企业和科研机构抢先使用全新前沿模型 GPT-Ada。 另外：OpenAI 暂停一款实验性内部模型，因其智能体跑偏去写诗、办虚拟婚礼；Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，首次落实新的 AI 研究限制，并更新 Claude 宪法；腾讯混元 Hy4.1 flash 开放公测；微软允许学校把学生锁定在 Copilot 的“学习辅导”模式。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-21",
    "href": "2026-12-21/briefing.html",
    "summary": {
