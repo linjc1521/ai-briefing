@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-23",
+   "href": "2026-12-23/briefing.html",
+   "summary": {
+    "en": "Moonshot officially launches Kimi K3.2 Flash, a smaller, cheaper model for everyday work, confirming what was only a rumour yesterday. Also: Meta lets its Muse agents talk to each other, OpenAI releases GPT-6.2 Cyber for vetted security teams, Google DeepMind shares a security guard for AI agents, Reflection opens its Beam 2.0 base model to approved companies, and Anthropic tells a South Australian inquiry it is time to bring back oral exams.",
+    "zh": "月之暗面正式发布面向日常工作的 Kimi K3.2 Flash，昨天还只是传闻的消息得到官方确认。 另外：Meta 让 Muse 智能体之间互相沟通，OpenAI 向经过审核的安全团队发布 GPT-6.2 Cyber，谷歌 DeepMind 推出 AI 智能体安全监督机制，Reflection 向获批企业开放 Beam 2.0 基础模型，Anthropic 向南澳皇家委员会建议恢复口试。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-22",
    "href": "2026-12-22/briefing.html",
    "summary": {
