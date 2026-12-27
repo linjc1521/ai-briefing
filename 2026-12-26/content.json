@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "AI Briefing",
+      "zh": "AI 简报"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Saturday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周六版"
+    },
+    "dateline": {
+      "en": "Saturday 26 December 2026",
+      "zh": "2026年12月26日 星期六"
+    },
+    "lede": {
+      "en": "<b>The Wall Street Journal reports that North Korean operatives used ChatGPT, Claude, Gemini and Grok across a crypto-theft ring the FBI ties to more than $400 million.</b> Also: Spain’s BBVA will bar customers from sharing bank passwords with AI agents, China’s National Data Administration vows to speed rules for training AI on lawful data, and NVIDIA open-sources Dory 2.0, a 4B model with a compute dial.",
+      "zh": "<b>《华尔街日报》报道，朝鲜相关人员在一起被 FBI 关联逾 4 亿美元的加密货币盗窃案中，使用了 ChatGPT、Claude、Gemini 和 Grok。</b>另外：西班牙 BBVA 将禁止客户把网银密码交给 AI 智能体；中国国家数据局表示将加快出台支持合法数据训练 AI 的规则；英伟达开源 40 亿参数的 Dory 2.0，推理时可调节算力。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Saturday 26 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026年12月26日 星期六 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 223.295
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 155.716
+    }
+  },
+  "sections": [
+    {
+      "id": "nk-facestealer-ai",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · Security · North Korea",
+        "zh": "头条 · 安全 · 朝鲜"
+      },
+      "title": {
+        "en": "WSJ: North Korean hackers used ChatGPT, Claude, Gemini and Grok in a $400M crypto scheme",
+        "zh": "华尔街日报：朝鲜黑客在约 4 亿美元加密骗局中使用美企四大模型"
+      },
+      "paras": [
+        {
+          "en": "A <b>Wall Street Journal</b> investigation, widely summarised on 26 December, says operatives behind an FBI case known as <b>FaceStealer</b> used <b>OpenAI ChatGPT, Anthropic Claude, Google Gemini and xAI Grok</b> at nearly every step of a crypto-theft ring tied to more than <b>$400 million</b> and over <b>1,400</b> victims — including writing messages, researching targets and processing stolen face imagery. The report underscores that mainstream chatbots can be misused when accounts and safeguards are bypassed.",
+          "zh": "12 月 26 日被广泛转述的 <b>《华尔街日报》</b>调查称，FBI 案件 <b>FaceStealer</b> 相关人员在几乎每个步骤都使用了 <b>OpenAI ChatGPT、Anthropic Claude、谷歌 Gemini 与 xAI Grok</b>，涉案加密货币盗窃据称逾 <b>4 亿美元</b>、受害者超过 <b>1,400</b> 人——包括撰写话术、调研目标和处理被盗人脸图像。报道凸显：当账户与防护被绕过时，主流聊天机器人也可能被滥用。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "WSJ",
+          "href": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+        },
+        {
+          "label": "AI News Today summary",
+          "href": "https://www.ainewstoday.net/north-korean-hackers-leaned-on-gemini-chatgpt-claude-and-grok-wsj-says"
+        }
+      ],
+      "t": {
+        "en": 37.41,
+        "zh": 31.56
+      }
+    },
+    {
+      "id": "bbva-ai-passwords",
+      "group": "companies",
+      "kicker": {
+        "en": "Banking · AI agents",
+        "zh": "银行业 · AI 智能体"
+      },
+      "title": {
+        "en": "BBVA will bar customers from sharing bank passwords with AI agents from February 2027",
+        "zh": "BBVA：2027 年 2 月起禁止客户把网银密码交给 AI 智能体"
+      },
+      "paras": [
+        {
+          "en": "Spain’s <b>BBVA</b> is rewriting its retail banking contract so that from <b>24 February 2027</b> passwords are “personal and non-transferable,” covering bots as well as people. Customers must not share login secrets with AI agents; BBVA says it will not take responsibility for actions by outside agents. The move follows a wave of agent products that can sign into websites for users.",
+          "zh": "西班牙 <b>BBVA</b> 正在修改零售银行合同：自 <b>2027 年 2 月 24 日</b>起，密码为「个人且不可转让」，对机器人和人同样适用。客户不得把登录密钥交给 AI 智能体；BBVA 表示不对外部智能体的操作负责。此举正值各类可代用户登录网站的智能体产品涌现。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Crypto Briefing",
+          "href": "https://cryptobriefing.com/bbva-bans-sharing-passwords-ai-agents/"
+        }
+      ],
+      "t": {
+        "en": 60.27,
+        "zh": 44.86
+      }
+    },
+    {
+      "id": "nvidia-dory-2",
+      "group": "companies",
+      "kicker": {
+        "en": "NVIDIA · Open model",
+        "zh": "英伟达 · 开放模型"
+      },
+      "title": {
+        "en": "NVIDIA open-sources Dory 2.0, a 4B model with a 1–4 loop compute dial",
+        "zh": "英伟达开源 Dory 2.0：40 亿参数，推理可调 1–4 次循环"
+      },
+      "paras": [
+        {
+          "en": "NVIDIA’s Nemotron team posted <b>Dory 2.0</b>, a <b>4B</b> language model where the caller sets a loop count of 1, 2, 3 or 4 to trade compute for accuracy from the same weights. Public write-ups cite AIME25 rising from about <b>74.8%</b> at one loop to <b>94.6%</b> at four. It is aimed at developers who want one small checkpoint with a dial, not four separate models.",
+          "zh": "英伟达 Nemotron 团队发布 <b>Dory 2.0</b>，一个 <b>40 亿</b>参数语言模型：调用方可设定循环次数 1、2、3 或 4，用同一套权重在算力与精度之间权衡。公开报道称 AIME25 成绩约从单次循环的 <b>74.8%</b> 升至四次循环的 <b>94.6%</b>。面向希望「一个小模型、一个旋钮」而非四个独立模型的开发者。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "AI Weekly (26 Dec toolbox)",
+            "zh": "AI Weekly（12 月 26 日工具箱）"
+          },
+          "href": "https://aiweekly.co/ai-news-today/edition/2026-12-26"
+        }
+      ],
+      "t": {
+        "en": 77.98,
+        "zh": 56.05
+      }
+    },
+    {
+      "id": "china-nda-ai-data",
+      "group": "china",
+      "kicker": {
+        "en": "China · Data policy",
+        "zh": "中国 · 数据政策"
+      },
+      "title": {
+        "en": "China’s National Data Administration to speed rules for AI training on lawful data",
+        "zh": "中国国家数据局：加快出台支持合法数据训练 AI 的规则"
+      },
+      "paras": [
+        {
+          "en": "On <b>25 December</b>, China’s <b>National Data Administration</b> said at its annual work conference that it would accelerate a policy supporting the use of <b>legally obtained data</b> to train and run AI models, according to state media cited by Bloomberg and AI Weekly. A 12-point November draft drew <b>564</b> public comments through 6 December. Under the draft, rights holders may use data for training if no law or contract is broken; third-party processors need explicit client authorisation. No final publication date was given.",
+          "zh": "据彭博社与 AI Weekly 援引的官方媒体，中国<b>国家数据局</b>在 <b>12 月 25 日</b>年度工作会议上表示，将加快出台支持用<b>合法获得的数据</b>训练与运行 AI 模型的政策。11 月的 12 条征求意见稿截至 12 月 6 日共收到 <b>564</b> 条公众意见。草案下，数据权利人在不违法、不违约前提下可用于训练；为客户处理数据的第三方需获得明确授权。尚未公布最终出台日期。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Weekly",
+          "href": "https://aiweekly.co/alerts/chinas-nda-to-speed-up-rules-for-ai-training-on-lawful-data"
+        }
+      ],
+      "t": {
+        "en": 96.05,
+        "zh": 69.38
+      }
+    },
+    {
+      "id": "for-schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools",
+        "zh": "给学校"
+      },
+      "title": {
+        "en": "For schools: passwords, deepfakes and student safety",
+        "zh": "给学校：密码、深度伪造与学生安全"
+      },
+      "paras": [
+        {
+          "en": "Today’s security stories map straight into school practice. <b>Do not</b> paste school or student portal passwords into AI agents — BBVA’s banking rule is the same common-sense ban schools should already teach. Face-theft cases are also a prompt to revisit deepfake and consent lessons: students should know that photos can be misused at scale. Victoria’s generative AI policy still expects staff to protect personal information when using AI tools.",
+          "zh": "今天的安全新闻可直接落到学校实践。<b>不要</b>把学校或学生门户密码粘贴给 AI 智能体——BBVA 的银行禁令，正是学校本该教的常识。人脸盗用案例也提醒我们重温深度伪造与知情同意课：学生需明白照片可能被大规模滥用。维州生成式 AI 政策仍要求教职工在使用 AI 时保护个人信息。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Crypto Briefing",
+          "href": "https://cryptobriefing.com/bbva-bans-sharing-passwords-ai-agents/"
+        },
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 121.29,
+        "zh": 86.06
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "On X · Last 24 hours",
+        "zh": "X 平台 · 过去 24 小时"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "items": [
+        {
+          "head": {
+            "en": "Gemini",
+            "zh": "Gemini"
+          },
+          "paras": [
+            {
+              "en": "<b>@GeminiApp</b> amplified a Google holiday demo: Canvas in Gemini used with <b>Gemini Helium</b> to build a 3D holiday tree designer.",
+              "zh": "<b>@GeminiApp</b> 转发谷歌节日演示：在 Gemini 的 Canvas 中用 <b>Gemini Helium</b> 制作三维圣诞树设计器。"
+            }
+          ],
+          "sources": []
+        },
+        {
+          "head": {
+            "en": "Notion",
+            "zh": "Notion"
+          },
+          "paras": [
+            {
+              "en": "<b>@NotionHQ</b> opened Software Engineering Intern applications for Summer 2027 at Notion HQ — hiring news, not a product feature, so we note it lightly.",
+              "zh": "<b>@NotionHQ</b> 开放 2027 年夏季总部软件工程实习生申请——属招聘信息而非产品功能，略记一笔。"
+            }
+          ],
+          "sources": [
+            {
+              "label": "@NotionHQ",
+              "href": "https://x.com/NotionHQ/status/2136900796956717510"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "Claude / ChatGPT / Grok",
+            "zh": "Claude / ChatGPT / Grok"
+          },
+          "paras": [
+            {
+              "en": "No major new product posts from Claude, ChatGPT or Grok accounts in this Saturday window after the Christmas lull.",
+              "zh": "圣诞节后的周六窗口内，Claude、ChatGPT、Grok 账号无明显新产品帖。"
+            }
+          ],
+          "sources": []
+        }
+      ],
+      "sources": [],
+      "t": {
+        "en": 145.11,
+        "zh": 101.19
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "RAG (Retrieval-Augmented Generation)",
+        "zh": "检索增强生成（RAG）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> RAG means the AI looks up relevant documents first, then writes an answer using what it found, instead of relying only on memory from training.<br><b>Everyday analogy:</b> an open-book test — you may check the textbook before you write.<br><b>Tiny example:</b> a school chatbot searches the latest handbook PDF, then answers “When is the next pupil-free day?”<br><b>Why it matters to you:</b> RAG can reduce outdated answers, but if the retrieved file is wrong or stale, the answer will be too — keep source docs current.",
+          "zh": "<b>一句话：</b>RAG（检索增强生成）是让 AI 先查找相关文档，再根据查到的内容写回答，而不是只靠训练时记住的东西。<br><b>生活类比：</b>开卷考试——动笔前可以先翻课本。<br><b>小例子：</b>学校聊天机器人先检索最新学生手册 PDF，再回答「下一个学生自由日是哪天？」<br><b>跟你有什么关系：</b>RAG 能减少过时答案，但若检索到的文件本身错了或过期，答案也会错——要保持源文档更新。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "AWS: What is RAG?",
+            "zh": "AWS：什么是 RAG？"
+          },
+          "href": "https://aws.amazon.com/what-is/retrieval-augmented-generation/"
+        }
+      ],
+      "t": {
+        "en": 163.31,
+        "zh": 115.98
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "未收录"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到什么"
+      },
+      "paras": [
+        {
+          "en": "Ant Group’s Ling-3.3-flash open-source release appears in Saturday digests but is covered in the already-published 28 December issue, so we do not repeat it. Claude Saved Logins was already in the 23 December On X section. No new Victorian AI school guidance found.",
+          "zh": "蚂蚁集团 Ling-3.3-flash 开源出现在周六摘要中，但已收录于 12 月 28 日已发布期，本期不重复。Claude 保存登录信息已在 12 月 23 日「X 动态」出现。未发现维州新的学校 AI 指引。"
+        }
+      ],
+      "sources": [],
+      "t": {
+        "en": 193.18,
+        "zh": 132.87
+      }
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "AI Briefing",
+      "zh": "AI 简报"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Sunday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周日版"
+    },
+    "dateline": {
+      "en": "Sunday 27 December 2026",
+      "zh": "2026年12月27日 星期日"
+    },
+    "lede": {
+      "en": "<b>Singapore’s police and cybersecurity agency say recent data breaches involved AI agent tools such as Artex used by overseas suspects.</b> Also: Seoul sets AI-app safety standards to protect student data when teachers build lesson tools by voice, and SK hynix begins mass production of HBM4E memory for AI. Holiday quiet continued at many frontier labs.",
+      "zh": "<b>新加坡警方与网络安全机构表示，近期数据泄露案件中，境外嫌疑人使用了 Artex 等 AI 智能体工具。</b>另外：首尔出台 AI 应用安全标准，保护教师用语音生成备课工具时的学生数据；SK 海力士开始量产面向 AI 的 HBM4E 内存。多数前沿实验室仍处节日安静期。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Sunday 27 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026年12月27日 星期日 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 208.091
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 146.338
+    }
+  },
+  "sections": [
+    {
+      "id": "singapore-ai-breaches",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · Singapore · Cybersecurity",
+        "zh": "头条 · 新加坡 · 网络安全"
+      },
+      "title": {
+        "en": "Singapore: recent data breaches used AI agent tools such as Artex",
+        "zh": "新加坡：近期数据泄露使用了 Artex 等 AI 智能体工具"
+      },
+      "paras": [
+        {
+          "en": "On 27 December, <b>The Straits Times</b> reported that Singapore police and the Cyber Security Agency said recent data breaches involved AI tools — including agentic offensive frameworks such as <b>Artex</b> — used by suspects overseas. Authorities said they have identified individuals who may be linked to some attacks. The announcement connects the holiday week’s wider story about cheap AI hacking autopilots to a concrete national case.",
+          "zh": "12 月 27 日，<b>《海峡时报》</b>报道，新加坡警方与网络安全局表示，近期数据泄露案件涉及 AI 工具——包括 <b>Artex</b> 等智能体攻击框架——由境外嫌疑人使用。当局称已锁定可能与部分攻击有关的人员。这则消息把本周关于廉价 AI 黑客「自动驾驶」的讨论，落到了一个具体的国家案例上。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Straits Times",
+          "href": "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa"
+        }
+      ],
+      "t": {
+        "en": 34.73,
+        "zh": 27.48
+      }
+    },
+    {
+      "id": "sk-hynix-hbm4e",
+      "group": "companies",
+      "kicker": {
+        "en": "Chips · AI memory",
+        "zh": "芯片 · AI 内存"
+      },
+      "title": {
+        "en": "SK hynix begins mass production of HBM4E high-bandwidth memory for AI",
+        "zh": "SK 海力士开始量产面向 AI 的 HBM4E 高带宽内存"
+      },
+      "paras": [
+        {
+          "en": "On 27 December, <b>SK hynix</b> said it had completed development and begun early mass production of <b>8-High 32GB HBM4E</b> for AI accelerators, claiming speeds above <b>16 Gbps</b> per pin and more than <b>20%</b> better power efficiency, using 1c DRAM, a 12 nm base die and Advanced MR-MUF packaging. Extra HBM supply matters because memory, not only GPUs, has been a bottleneck for training and serving large models.",
+          "zh": "12 月 27 日，<b>SK 海力士</b>宣布已完成开发并开始提前量产面向 AI 加速器的 <b>8 层 32GB HBM4E</b>，称单引脚速率超过 <b>16 Gbps</b>，能效提升逾 <b>20%</b>，采用 1c DRAM、12 纳米基底芯片与 Advanced MR-MUF 封装。额外的 HBM 供应很重要，因为内存——而不仅仅是 GPU——一直是大模型训练与推理的瓶颈之一。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SK hynix Newsroom",
+          "href": "https://news.skhynix.com/en/mass-production-hbm4e/"
+        }
+      ],
+      "t": {
+        "en": 56.43,
+        "zh": 42.19
+      }
+    },
+    {
+      "id": "seoul-ai-app-standards",
+      "group": "education",
+      "kicker": {
+        "en": "South Korea · Student data",
+        "zh": "韩国 · 学生数据"
+      },
+      "title": {
+        "en": "Seoul sets AI-app safety standards to protect student data in teacher-built tools",
+        "zh": "首尔出台 AI 应用安全标准，保护教师自建工具中的学生数据"
+      },
+      "paras": [
+        {
+          "en": "On 27 December, Seoul’s education office announced what local media call the city’s <b>first AI-app safety standards</b> for schools. As more teachers use spoken instructions to have AI create lesson programs, concerns have grown about leaking students’ personal information. The standards aim to set baseline rules for how such apps handle student data when teachers build tools by voice.",
+          "zh": "12 月 27 日，首尔教育部门公布了当地媒体所称的全市学校<b>首份 AI 应用安全标准</b>。越来越多教师用语音让 AI 生成备课程序，学生个人信息泄露的担忧也随之上升。该标准旨在为教师用语音自建工具时如何处理学生数据设定底线规则。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Financial News (Korea)",
+          "href": "https://en.fnnews.com/news/202612271022011915"
+        }
+      ],
+      "t": {
+        "en": 79.18,
+        "zh": 57.89
+      }
+    },
+    {
+      "id": "for-schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools",
+        "zh": "给学校"
+      },
+      "title": {
+        "en": "For schools: student data when teachers build with AI",
+        "zh": "给学校：教师用 AI 建工具时的学生数据"
+      },
+      "paras": [
+        {
+          "en": "Seoul’s move is a useful mirror for Victoria. If staff use voice or chat to generate classroom apps, quizzes or dashboards, treat student names, photos and IDs as sensitive by default — prefer synthetic or anonymised sample data while prototyping. Pair that with the week’s breach news: AI agents used by attackers make weak school cloud settings more dangerous. Victoria’s generative AI policy already expects privacy-aware use; today’s story is a prompt to check what data leaves the school network.",
+          "zh": "首尔的做法可作为维州的镜子。若教职工用语音或聊天生成课堂应用、测验或数据看板，默认把学生姓名、照片与学号视为敏感信息——原型阶段优先用合成或匿名样例数据。再结合本周泄露新闻：攻击者使用的 AI 智能体，会让薄弱的学校云配置更危险。维州生成式 AI 政策已要求注重隐私；今天的新闻提醒我们检查哪些数据离开了校园网。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Financial News (Korea)",
+          "href": "https://en.fnnews.com/news/202612271022011915"
+        },
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        },
+        {
+          "label": "The Straits Times",
+          "href": "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa"
+        }
+      ],
+      "t": {
+        "en": 96.59,
+        "zh": 71.95
+      }
+    },
+    {
+      "id": "china-holiday-quiet",
+      "group": "china",
+      "kicker": {
+        "en": "China · Holiday window",
+        "zh": "中国 · 节日窗口"
+      },
+      "title": {
+        "en": "Chinese model labs stay quiet on Sunday after a busy mid-week of releases",
+        "zh": "中国模型实验室周日继续安静，密集发布集中在周中"
+      },
+      "paras": [
+        {
+          "en": "Sunday digests were thin on brand-new Chinese model drops. Major open-weight stories from the wider gap week — including Ant Group’s Ling-3.3-flash, Tencent Hy4.1 flash and Zhipu GLM-5.4 — are already in the published 28 December issue. Today we simply note the holiday lull rather than re-reporting those launches.",
+          "zh": "周日摘要几乎没有全新的中国模型发布。缺口周内的重要开放权重新闻——包括蚂蚁 Ling-3.3-flash、腾讯混元 Hy4.1 flash 与智谱 GLM-5.4——已收录于 12 月 28 日已发布期。今天只记录节日空档，不重复那些发布。"
+        }
+      ],
+      "sources": [],
+      "t": {
+        "en": 120.21,
+        "zh": 87.26
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "On X · Last 24 hours",
+        "zh": "X 平台 · 过去 24 小时"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "items": [
+        {
+          "head": {
+            "en": "Claude / ChatGPT / Notion / Grok",
+            "zh": "Claude / ChatGPT / Notion / Grok"
+          },
+          "paras": [
+            {
+              "en": "A quiet Sunday on the tracked product accounts: no notable Claude, ChatGPT, Notion or Grok product posts after the holiday weekend. We skip empty product slots rather than padding.",
+              "zh": "追踪的产品账号在周日继续安静：节日周末后 Claude、ChatGPT、Notion、Grok 均无明显产品帖。空档不硬凑。"
+            }
+          ],
+          "sources": []
+        }
+      ],
+      "sources": [],
+      "t": {
+        "en": 135.03,
+        "zh": 98.31
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Embedding",
+        "zh": "向量嵌入（Embedding）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> an embedding is a list of numbers that represents the meaning of a word, sentence or image so a computer can compare “how similar” things are.<br><b>Everyday analogy:</b> putting every book in a library on a map where nearby books share topics — distance shows relatedness.<br><b>Tiny example:</b> “pupil-free day” and “student free day” land close together in embedding space, so a search can find either.<br><b>Why it matters to you:</b> school search, recommendation and RAG systems all lean on embeddings; messy or biased training text can cluster the wrong neighbours.",
+          "zh": "<b>一句话：</b>向量嵌入是用一串数字表示词、句子或图像的含义，好让电脑比较事物「有多像」。<br><b>生活类比：</b>把图书馆每本书放在一张地图上，主题相近的书靠得近——距离表示相关程度。<br><b>小例子：</b>「pupil-free day」和「student free day」在嵌入空间里很近，所以搜索能互相找到。<br><b>跟你有什么关系：</b>学校搜索、推荐和 RAG 都依赖嵌入；训练文本若杂乱或有偏见，可能把错误的邻居聚在一起。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Google Developers: Embeddings",
+            "zh": "谷歌开发者：嵌入"
+          },
+          "href": "https://developers.google.com/machine-learning/crash-course/embeddings"
+        }
+      ],
+      "t": {
+        "en": 147.78,
+        "zh": 108.69
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps",
+        "zh": "未收录"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没找到什么"
+      },
+      "paras": [
+        {
+          "en": "OpenAI’s full BSD proof materials and Google DeepMind’s cryptanalysis safeguards for Gemini, both dated around 27 December, are covered in the already-live 28 December issue and are not repeated. No new Victorian or VCAA AI guidance found over the holiday weekend.",
+          "zh": "OpenAI 完整 BSD 证明材料与谷歌 DeepMind 面向 Gemini 的密码分析护栏（约在 12 月 27 日），已收录于线上的 12 月 28 日一期，本期不重复。节日周末未发现维州或 VCAA 新的 AI 指引。"
+        }
+      ],
+      "sources": [],
+      "t": {
+        "en": 178.32,
+        "zh": 123.63
+      }
+    }
+  ]
+}

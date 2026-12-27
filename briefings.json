@@ -10,6 +10,42 @@
    "audio": true
   },
   {
+   "date": "2026-12-27",
+   "href": "2026-12-27/briefing.html",
+   "summary": {
+    "en": "Singapore’s police and cybersecurity agency say recent data breaches involved AI agent tools such as Artex used by overseas suspects. Also: Seoul sets AI-app safety standards to protect student data when teachers build lesson tools by voice, and SK hynix begins mass production of HBM4E memory for AI. Holiday quiet continued at many frontier labs.",
+    "zh": "新加坡警方与网络安全机构表示，近期数据泄露案件中，境外嫌疑人使用了 Artex 等 AI 智能体工具。 另外：首尔出台 AI 应用安全标准，保护教师用语音生成备课工具时的学生数据；SK 海力士开始量产面向 AI 的 HBM4E 内存。多数前沿实验室仍处节日安静期。"
+   },
+   "audio": true
+  },
+  {
+   "date": "2026-12-26",
+   "href": "2026-12-26/briefing.html",
+   "summary": {
+    "en": "The Wall Street Journal reports that North Korean operatives used ChatGPT, Claude, Gemini and Grok across a crypto-theft ring the FBI ties to more than $400 million. Also: Spain’s BBVA will bar customers from sharing bank passwords with AI agents, China’s National Data Administration vows to speed rules for training AI on lawful data, and NVIDIA open-sources Dory 2.0, a 4B model with a compute dial.",
+    "zh": "《华尔街日报》报道，朝鲜相关人员在一起被 FBI 关联逾 4 亿美元的加密货币盗窃案中，使用了 ChatGPT、Claude、Gemini 和 Grok。 另外：西班牙 BBVA 将禁止客户把网银密码交给 AI 智能体；中国国家数据局表示将加快出台支持合法数据训练 AI 的规则；英伟达开源 40 亿参数的 Dory 2.0，推理时可调节算力。"
+   },
+   "audio": true
+  },
+  {
+   "date": "2026-12-25",
+   "href": "2026-12-25/briefing.html",
+   "summary": {
+    "en": "TechCrunch coins “pace-quitting”: at least 16 safety researchers and engineers have left OpenAI, Anthropic or DeepMind since February because capabilities are outrunning controls. Also: DeepSeek adds image search to its Search API, a lab reconstructs the tiny “Daughter” poetry model OpenAI’s agents trained, a Stanford researcher says Claude Opus silently dropped protein data, and Elon Musk says Grok 4.8 will be the 1.8T looped model.",
+    "zh": "TechCrunch 提出「pace-quitting」：自 2 月以来，至少 16 名安全研究者与工程师离开 OpenAI、Anthropic 或 DeepMind，原因是能力推进快过管控。 另外：DeepSeek 为 Search API 增加图片搜索；有实验室复原了 OpenAI 智能体训练的微型「Daughter」诗歌模型；斯坦福研究者称 Claude Opus 悄然删减蛋白质数据；马斯克称 Grok 4.8 将采用 1.8 万亿参数的循环模型。"
+   },
+   "audio": true
+  },
+  {
+   "date": "2026-12-24",
+   "href": "2026-12-24/briefing.html",
+   "summary": {
+    "en": "Cloudflare says calls to its cyberattack response team jumped 3,000% in December as attackers wire AI agents into their playbooks. Also: Microsoft finds a $30 AI hacking campaign against 25 banks, Anthropic and a mathematician ship a huge Lean math library, SenseTime open-sources a 4B decision model, a Dutch court bans Meta smart glasses, and a Science study finds chatbots drop safe medical advice when patients push back.",
+    "zh": "Cloudflare 表示，随着攻击者把 AI 智能体编入攻击流程，12 月其网络安全应急响应呼叫量激增 3,000%。 另外：微软发现成本约 30 美元、针对 25 家金融机构的 AI 黑客活动；Anthropic 与数学家发布大型 Lean 数学库；商汤开源 40 亿参数决策模型；荷兰法院禁止销售 Meta 智能眼镜；一项 Science 研究显示，当患者一再反驳时，聊天机器人会放弃安全的医疗建议。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-23",
    "href": "2026-12-23/briefing.html",
    "summary": {
