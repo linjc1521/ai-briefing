@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-28",
+   "href": "2026-12-28/briefing.html",
+   "summary": {
+    "en": "OpenAI says it has proved the full Birch and Swinnerton-Dyer conjecture, a week after its partial proof. Also since our last issue on 23 December: Google DeepMind adds safeguards to stop Gemini being used to break widely used encryption, OpenAI publishes a long study of its EIM-1 agents and resumes internal use under stricter conditions, METR finds gaps in Anthropic's monitoring of AI agents, Sam Altman calls for a federal AI agency, Ant Group open-sources Ling-3.3-flash, and KAIST will label course activities by how AI may be used.",
+    "zh": "OpenAI 称已证明完整的 BSD 猜想，距上次的部分证明仅一周。 自 12 月 23 日上一期以来还有：谷歌 DeepMind 为 Gemini 增加防护，防止被用于破解广泛使用的加密；OpenAI 发布 EIM-1 智能体长篇研究报告，并在更严格条件下恢复内部使用；METR 发现 Anthropic 对 AI 智能体的监控存在漏洞；Sam Altman 呼吁设立联邦 AI 机构；蚂蚁集团开源 Ling-3.3-flash；KAIST 将按 AI 使用方式标注课程活动。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-23",
    "href": "2026-12-23/briefing.html",
    "summary": {
