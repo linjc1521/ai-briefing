@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-29",
+   "href": "2026-12-29/briefing.html",
+   "summary": {
+    "en": "OpenAI's Codex Cloud can now build and preview iPhone and iPad apps, including from an iPhone. Also since yesterday morning: Trump says he will not sign a tougher AI chip export-control bill but will let it become law, Singapore charges Megaspeed over Nvidia servers, Anthropic turns off a hidden Claude Desktop device check after a privacy backlash, and Mistral discloses a November breach of some Vibe sandboxes. In China, 原力灵机 open-sources a 5-billion-parameter robot model, and Ant Group's AI team adds a licence clause barring Anthropic. In education, Tripura signs school AI deals with IIT Madras and Google, and Japan's education ministry publishes a draft revision of its school generative-AI guidelines.",
+    "zh": "OpenAI 的 Codex Cloud 现在可以编写并预览 iPhone 和 iPad 应用，在 iPhone 上也能操作。 昨天早上以来还有：特朗普表示不会签署更严格的 AI 芯片出口管制法案，但会让它成为法律；新加坡起诉 Megaspeed 涉嫌转移英伟达服务器；Anthropic 在隐私争议后关闭 Claude Desktop 中隐藏的设备检查；Mistral 披露 11 月部分 Vibe 沙盒遭入侵。中国方面，原力灵机开源 50 亿参数机器人模型，蚂蚁集团 AI 团队在许可证中加入禁止 Anthropic 使用的条款。教育方面，印度特里普拉邦与 IIT Madras 和谷歌签署学校 AI 合作，日本文部科学省公布学校生成式 AI 指南的修订草案。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-28",
    "href": "2026-12-28/briefing.html",
    "summary": {

@@ -1,0 +1,656 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Tuesday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周二版"
+    },
+    "dateline": {
+      "en": "Tuesday 29 December 2026",
+      "zh": "2026年12月29日 星期二"
+    },
+    "lede": {
+      "en": "<b>OpenAI's Codex Cloud can now build and preview iPhone and iPad apps, including from an iPhone.</b> Also since yesterday morning: Trump says he will not sign a tougher AI chip export-control bill but will let it become law, Singapore charges Megaspeed over Nvidia servers, Anthropic turns off a hidden Claude Desktop device check after a privacy backlash, and Mistral discloses a November breach of some Vibe sandboxes. In China, 原力灵机 open-sources a 5-billion-parameter robot model, and Ant Group's AI team adds a licence clause barring Anthropic. In education, Tripura signs school AI deals with IIT Madras and Google, and Japan's education ministry publishes a draft revision of its school generative-AI guidelines.",
+      "zh": "<b>OpenAI 的 Codex Cloud 现在可以编写并预览 iPhone 和 iPad 应用，在 iPhone 上也能操作。</b>昨天早上以来还有：特朗普表示不会签署更严格的 AI 芯片出口管制法案，但会让它成为法律；新加坡起诉 Megaspeed 涉嫌转移英伟达服务器；Anthropic 在隐私争议后关闭 Claude Desktop 中隐藏的设备检查；Mistral 披露 11 月部分 Vibe 沙盒遭入侵。中国方面，原力灵机开源 50 亿参数机器人模型，蚂蚁集团 AI 团队在许可证中加入禁止 Anthropic 使用的条款。教育方面，印度特里普拉邦与 IIT Madras 和谷歌签署学校 AI 合作，日本文部科学省公布学校生成式 AI 指南的修订草案。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Tuesday 29 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 29 日星期二 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 420.284
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 381.518
+    }
+  },
+  "sections": [
+    {
+      "id": "openai-codex-iphone-previews",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · OpenAI · Codex",
+        "zh": "头条 · OpenAI · Codex"
+      },
+      "title": {
+        "en": "Codex Cloud can now build and preview iPhone and iPad apps, even from an iPhone",
+        "zh": "Codex Cloud 现在能编写并预览 iPhone、iPad 应用，在手机上也能操作"
+      },
+      "paras": [
+        {
+          "en": "Early on Tuesday 29 December, Beijing time, OpenAI's developer account announced live <b>iPhone and iPad app previews in Codex Cloud</b>. On a computer or a phone, you describe the iOS app you want, watch a live preview beside the chat, and ask for changes as you go. OpenAI says no Xcode setup is required to try this.",
+          "zh": "北京时间 12 月 29 日周二凌晨，OpenAI 开发者账号宣布，<b>Codex Cloud 支持 iPhone 和 iPad 应用的实时预览</b>。无论在电脑还是手机上，你都可以描述想做的 iOS 应用，在对话旁边看到实时预览，并边看边改。OpenAI 表示，试用这一功能不需要先配置 Xcode。"
+        },
+        {
+          "en": "9to5Mac reported the change on 28 December, US Pacific time. In OpenAI's demo, a prompt asks Codex to “add backflips” to a snowboarding game; Codex edits the code and adds a Flip button that the player can try. The preview runs in a browser and supports part of Apple's SwiftUI. A private preview link does not install the app on the phone. Building, signing and installing a native app still needs a Mac with Xcode.",
+          "zh": "9to5Mac 在美国太平洋时间 12 月 28 日报道了这项更新。OpenAI 的演示里，用户让 Codex 给一款滑雪游戏“加上后空翻”，Codex 修改代码并加上 Flip 按钮，玩家可以马上试。预览在浏览器中运行，只支持 Apple SwiftUI 的一部分。打开对话里的私人预览链接，并不会把应用安装到手机上。要编译、签名并安装原生应用，仍然需要一台装有 Xcode 的 Mac。"
+        },
+        {
+          "en": "OpenAI Developers said previews are for iPhone and iPad app development, and that ChatGPT Plus, Pro or Business users can select a cloud environment in Codex and start building.",
+          "zh": "OpenAI Developers 表示，预览功能面向 iPhone 和 iPad 应用开发；ChatGPT Plus、Pro 或 Business 用户可以在 Codex 中选择云端环境后开始制作。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "@OpenAIDevs: build and preview iPhone apps",
+            "zh": "@OpenAIDevs：编写并预览 iPhone 应用"
+          },
+          "href": "https://x.com/OpenAIDevs/status/2137619257206976604"
+        },
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+        }
+      ],
+      "t": {
+        "en": 9.49,
+        "zh": 9.26
+      }
+    },
+    {
+      "id": "trump-chip-export-bill",
+      "group": "companies",
+      "kicker": {
+        "en": "Policy · United States · AI chips",
+        "zh": "政策 · 美国 · AI 芯片"
+      },
+      "title": {
+        "en": "Trump says he will not sign a tougher AI chip export-control bill, but will let it become law",
+        "zh": "特朗普称不会签署更严格的 AI 芯片出口管制法案，但会让它成为法律"
+      },
+      "paras": [
+        {
+          "en": "On Sunday, US President Donald Trump said he will not sign the <b>Export Controls Modernization Act of 2026</b>, which limits China's access to advanced AI chips, but will allow it to become law. The Verge reported this on 28 December, citing CNBC. In a Truth Social post, Trump called the bill “misguided” and said it would do “serious damage to our relationship with China.”",
+          "zh": "美国总统特朗普周日表示，他不会签署限制中国获取先进 AI 芯片的<b>《2026 年出口管制现代化法案》</b>，但会让它成为法律。The Verge 于 12 月 28 日援引 CNBC 报道了此事。特朗普在 Truth Social 上称该法案“判断失误”，并说它会“严重损害我们与中国的关系”。"
+        },
+        {
+          "en": "Congress passed the bill unanimously last week. It bans sales of Nvidia's most advanced Blackwell chips to China, requires the administration to tell Congress when it allows certain chip sales to China, and requires companies to use a security mechanism that checks where exported AI chips are located. It also pushes allies to adopt similar controls and raises penalties.",
+          "zh": "国会上周一致通过该法案。法案禁止向中国出售英伟达最先进的 Blackwell 芯片，要求政府在允许向中国出售某些芯片时告知国会，并要求企业使用安全机制核查出口 AI 芯片的所在位置。法案还推动盟友采取类似管制，并提高违法处罚。"
+        },
+        {
+          "en": "The Verge noted that Trump had told NBC News last week that he would sign the bill. A bill that sits unsigned for 10 days while Congress is in session can become law without the president's signature. Trump argued the measure would reduce China's reliance on US chips and speed up its own chipmaking. China has threatened to retaliate if the bill takes effect.",
+          "zh": "The Verge 指出，特朗普上周曾对 NBC News 说他会签署该法案。如果国会仍在会期，法案送到总统案头后 10 天内未签署，也可以在没有总统签字的情况下成为法律。特朗普认为，这项措施会降低中国对美国芯片的依赖，并加快中国自主造芯。中国已表示，如果法案生效将采取反制。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "href": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        }
+      ],
+      "t": {
+        "en": 65.33,
+        "zh": 65.3
+      }
+    },
+    {
+      "id": "singapore-megaspeed-charges",
+      "group": "companies",
+      "kicker": {
+        "en": "Chips · Singapore · Nvidia",
+        "zh": "芯片 · 新加坡 · 英伟达"
+      },
+      "title": {
+        "en": "Singapore charges Megaspeed over the alleged transfer of Nvidia servers worth about $162 million",
+        "zh": "新加坡起诉 Megaspeed，涉案英伟达服务器约值 1.62 亿美元"
+      },
+      "paras": [
+        {
+          "en": "On Monday 28 December, Singapore brought criminal charges against <b>Megaspeed</b>, a Singapore-based technology firm. The BBC reported that this makes Singapore the first country to charge the company. Megaspeed faces two charges under an anti-corruption law, related to moving alleged criminal proceeds.",
+          "zh": "12 月 28 日周一，新加坡对总部位于当地的科技公司 <b>Megaspeed</b> 提起刑事指控。BBC 报道称，新加坡是第一个起诉该公司的国家。Megaspeed 面临两项与转移涉嫌犯罪所得有关的反腐败法律指控。"
+        },
+        {
+          "en": "Court documents cited by the BBC say Megaspeed and Aperia International allegedly conspired in 2024 to transfer servers obtained through criminal conduct. Singapore police said the alleged conspiracy involved 576 servers containing Nvidia chips, worth about $162 million, moved to another Singapore-registered firm, Superphi, which was charged in November. The hearing was adjourned for eight weeks.",
+          "zh": "BBC 援引的法庭文件称，Megaspeed 与 Aperia International 涉嫌在 2024 年合谋转移通过犯罪手段获得的服务器。新加坡警方表示，相关指控涉及 576 台装有英伟达芯片的服务器，价值约 1.62 亿美元，被转移到另一家新加坡注册公司 Superphi，后者已在 11 月被起诉。案件押后八周再审。"
+        },
+        {
+          "en": "The United States is separately investigating whether Megaspeed helped ship Nvidia chips to China in violation of US export controls. Singapore police said Megaspeed is the seventh company charged in the country's probe involving Nvidia chips, and that five individuals have also been charged.",
+          "zh": "美国正在另行调查 Megaspeed 是否协助把英伟达芯片运往中国、违反美国出口管制。新加坡警方说，Megaspeed 是该国英伟达芯片调查中第七家被起诉的公司，另有五名个人也被起诉。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "BBC News",
+          "href": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+        }
+      ],
+      "t": {
+        "en": 98.09,
+        "zh": 93.64
+      }
+    },
+    {
+      "id": "anthropic-umber-finch",
+      "group": "companies",
+      "kicker": {
+        "en": "Anthropic · Claude Desktop · Privacy",
+        "zh": "Anthropic · Claude Desktop · 隐私"
+      },
+      "title": {
+        "en": "Anthropic turns off a hidden Claude Desktop device check after users call it spyware",
+        "zh": "用户指其为间谍软件后，Anthropic 关闭 Claude Desktop 中隐藏的设备检查"
+      },
+      "paras": [
+        {
+          "en": "Developers found a hidden component, internally named <b>Umber Finch</b>, inside Claude Desktop. Decrypt reported on 28 December that the component could inspect details such as administrator usernames, antivirus settings, open network ports and whether the app was running in a virtual machine, and could count keyboard and mouse activity. Researchers said an offline Windows test produced a report with 136 fields, and that they found no setting to opt out.",
+          "zh": "开发者在 Claude Desktop 中发现了一个内部名为 <b>Umber Finch</b> 的隐藏组件。Decrypt 于 12 月 28 日报道，该组件可以查看管理员用户名、杀毒软件设置、开放的网络端口，以及应用是否运行在虚拟机中，还可以统计键盘和鼠标活动。研究人员称，一次离线的 Windows 测试生成了包含 136 个字段的报告，并且没有找到可供用户关闭的设置。"
+        },
+        {
+          "en": "On Sunday, Anthropic's Addy Osmani said on X that this “was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude,” that it “didn't read your chats,” and that Anthropic had “turned off the test.” He later wrote that he had not been involved in shipping the change and had pushed for it to be removed.",
+          "zh": "周日，Anthropic 的 Addy Osmani 在 X 上表示，这“是在部分 Claude Desktop 账户上做的测试，用来发现账户农场和转售 Claude 访问权限的人”，并说它“没有读取你的聊天内容”，公司“已经关闭了这项测试”。他后来又写道，自己没有参与这项改动的上线，并在得知后推动将其移除。"
+        },
+        {
+          "en": "The findings were published on Christmas Day by developers behind LiteLoaderCC, an unofficial customisation tool, after they reverse-engineered the encrypted component. Anthropic has not published a fuller account of how many accounts were included.",
+          "zh": "这些发现由非官方定制工具 LiteLoaderCC 的开发者在圣诞节当天公布，他们逆向分析了这个加密组件。Anthropic 尚未详细说明有多少账户被纳入测试。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Decrypt",
+          "href": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+        },
+        {
+          "label": {
+            "en": "@addyosmani: Anthropic's explanation",
+            "zh": "@addyosmani：Anthropic 的说明"
+          },
+          "href": "https://x.com/addyosmani/status/2137276318526148657"
+        }
+      ],
+      "t": {
+        "en": 126.62,
+        "zh": 117.27
+      }
+    },
+    {
+      "id": "mistral-vibe-sandbox-breach",
+      "group": "companies",
+      "kicker": {
+        "en": "Mistral AI · Security",
+        "zh": "Mistral AI · 安全"
+      },
+      "title": {
+        "en": "Mistral AI discloses a November breach that may have exposed some Vibe users' code and session history",
+        "zh": "Mistral AI 披露 11 月的入侵事件，部分 Vibe 用户的代码和会话记录可能外泄"
+      },
+      "paras": [
+        {
+          "en": "French AI company <b>Mistral AI</b> has disclosed a security breach affecting some cloud sandboxes used by its Vibe coding and productivity tools. SecurityWeek reported on 28 December that Mistral began notifying affected customers on 24 December and confirmed the incident to AFP on Sunday.",
+          "zh": "法国 AI 公司 <b>Mistral AI</b> 披露了一起安全事件，涉及 Vibe 编程和效率工具所用的部分云端沙盒。SecurityWeek 于 12 月 28 日报道，Mistral 从 12 月 24 日开始通知受影响客户，并在周日向法新社确认了此事。"
+        },
+        {
+          "en": "An unidentified attacker accessed a “limited number” of sandboxes created on 3 and 4 November and active during the attack. Mistral said data submitted to Vibe after 4 November was not exposed. It told customers it could not confirm exactly which data was in each sandbox or what was copied. Potentially exposed material may include source code, uploaded files, and Vibe session content and history.",
+          "zh": "一名身份不明的攻击者进入了“数量有限”的沙盒，这些沙盒创建于 11 月 3 日和 4 日，并在攻击期间处于活动状态。Mistral 表示，11 月 4 日之后提交给 Vibe 的数据没有外泄。公司告诉客户，无法确认每个沙盒里具体有哪些数据、实际被复制了什么。可能暴露的内容包括源代码、上传的文件，以及 Vibe 会话的内容和历史记录。"
+        },
+        {
+          "en": "Mistral advised affected users to replace credentials and other secrets that may have been stored there. It said the access was contained within a few hours, stolen system credentials were revoked, and affected sandboxes were decommissioned. It has not said how the attacker got in, when the intrusion was detected, or how many customers were affected.",
+          "zh": "Mistral 建议受影响用户更换可能存放在这些环境中的凭证和其他机密信息。公司称，入侵在几个小时内得到控制，被盗的系统凭证已被吊销，受影响的沙盒也已停用。它没有说明攻击者如何进入、何时发现入侵，以及有多少客户受到影响。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SecurityWeek",
+          "href": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+        }
+      ],
+      "t": {
+        "en": 147.15,
+        "zh": 138.72
+      }
+    },
+    {
+      "id": "yuanli-dm10-flash",
+      "group": "china",
+      "kicker": {
+        "en": "原力灵机 · Embodied AI · Open source",
+        "zh": "原力灵机 · 具身智能 · 开源"
+      },
+      "title": {
+        "en": "原力灵机 open-sources DM1.0-Flash, a 5-billion-parameter model for robots",
+        "zh": "原力灵机发布并开源 50 亿参数机器人模型 DM1.0-Flash"
+      },
+      "paras": [
+        {
+          "en": "On the morning of 28 December, Chinese embodied-AI company <b>原力灵机</b> released and open-sourced <b>DM1.0-Flash</b>, a general robot foundation model with 5 billion parameters. Sina Tech reported that the model jointly learns vision, language instructions, reasoning and action from pretraining, so one policy can judge task progress, plan the next step and generate continuous actions. Weights and inference code are on GitHub and Hugging Face.",
+          "zh": "12 月 28 日上午，具身智能公司<b>原力灵机</b>发布并开源通用机器人基础模型 <b>DM1.0-Flash</b>，参数量为 50 亿。新浪科技报道，该模型从预训练阶段就联合学习视觉、语言指令、推理与动作，同一套策略可以判断任务进展、规划下一步并生成连续动作。模型权重和推理代码已放在 GitHub 和 Hugging Face。"
+        },
+        {
+          "en": "In the company's own zero-shot real-robot tests, covering 178 tasks and 534 trials, it reported 336 successes, a 62.92% success rate, up from 24.16% for the previous DM0.5. With reasoning turned off, the success rate was 54.87%. The company said successful tasks took 64.25 seconds on average. These figures are the company's own evaluation, not an independent test.",
+          "zh": "在公司自己的零样本真机评测中，178 项任务共 534 次试验，成功 336 次，成功率 62.92%，上一代 DM0.5 为 24.16%。关闭推理时，成功率为 54.87%。公司称，成功完成一次任务平均用时 64.25 秒。这些数字来自公司自评，并非独立测试。"
+        },
+        {
+          "en": "原力灵机 said pretraining used more than one million hours of robot data, including first-person video, operation data, trajectories from several robot types and simulation data.",
+          "zh": "原力灵机表示，预训练使用了超过 100 万小时的机器人数据，包括第一人称视频、操作数据、多种机器人构型的轨迹和仿真数据。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Sina Tech",
+            "zh": "新浪科技"
+          },
+          "href": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfshhn6141991.shtml"
+        }
+      ],
+      "t": {
+        "en": 172.19,
+        "zh": 160.53
+      }
+    },
+    {
+      "id": "ant-refineicl-no-claude",
+      "group": "china",
+      "kicker": {
+        "en": "Ant Group · Licensing",
+        "zh": "蚂蚁集团 · 许可证"
+      },
+      "title": {
+        "en": "Ant Group's AI team bars Anthropic from using its RefineICL-2 model",
+        "zh": "蚂蚁集团 AI 团队禁止 Anthropic 使用其 RefineICL-2 模型"
+      },
+      "paras": [
+        {
+          "en": "TechNode reported on 28 December that Ant Group's AI research team, <b>inclusionAI</b>, added a licence restriction that prohibits Anthropic and its affiliates from using its <b>RefineICL-2</b> model and related materials to train or evaluate AI systems.",
+          "zh": "TechNode 于 12 月 28 日报道，蚂蚁集团 AI 研究团队 <b>inclusionAI</b> 在许可证中加入限制，禁止 Anthropic 及其关联方使用 <b>RefineICL-2</b> 模型及相关材料来训练或评估 AI 系统。"
+        },
+        {
+          "en": "The modified licence, called “MIT + NO CLAUDE,” covers the source code, two sets of model weights, technical reports and documentation. TechNode said independent developers remain free to choose their own AI tools for personal projects. The same report noted that Chinese podcast platform WavPub restricted Claude's web crawlers after counting 11,857 automated audio requests over the past year, compared with 96 requests from Claude users.",
+          "zh": "这份修改后的许可证被称为“MIT + NO CLAUDE”，覆盖源代码、两套模型权重、技术报告和文档。TechNode 说，独立开发者在个人项目中仍可自行选择 AI 工具。同一篇报道还提到，中国播客平台WavPub限制了 Claude 的网络爬虫，理由是过去一年记录到 11,857 次自动音频请求，而来自 Claude 用户的请求只有 96 次。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TechNode",
+          "href": "https://technode.com/2026/12/28/ant-group-bars-anthropic-from-using-its-ai-model-as-chinese-platforms-restrict-claude/"
+        }
+      ],
+      "t": {
+        "en": 195.88,
+        "zh": 179.62
+      }
+    },
+    {
+      "id": "turing-quantum-quslim",
+      "group": "china",
+      "kicker": {
+        "en": "图灵量子 · Model compression",
+        "zh": "图灵量子 · 模型压缩"
+      },
+      "title": {
+        "en": "图灵量子 releases QuSlim 1.0, saying it cut GLM-5.3's parameters by about 24%",
+        "zh": "图灵量子发布 QuSlim 1.0，称可将 GLM-5.3 参数减少约 24%"
+      },
+      "paras": [
+        {
+          "en": "On 28 December, <b>图灵量子</b> released <b>QuSlim 1.0</b>, software that uses quantum optimisation and quantum machine-learning methods in model compression, including pruning, capability recovery and multi-GPU inference optimisation. Phoenix Tech reported that the compressed model still runs on ordinary GPUs and does not need quantum hardware at inference time.",
+          "zh": "12 月 28 日，<b>图灵量子</b>发布 <b>QuSlim 1.0</b>。这款软件把量子优化和量子机器学习方法用于模型压缩，包括剪枝、能力恢复和多卡推理优化。凤凰网科技报道，压缩后的模型仍可在现有 GPU 上运行，推理时不需要额外的量子计算资源。"
+        },
+        {
+          "en": "The company said QuSlim reduced the roughly 753-billion-parameter open model GLM-5.3 by about 183.6 billion parameters, or 24.38%. In an 8-way concurrent test with 320K-token inputs, output throughput rose from 159.89 to 199.96 tokens per second, and estimated GPU cost per million generated tokens fell by about 20%. Across four task tests, the pass count fell from 489 to 481. The software is open for enterprise test bookings, and the company plans to adapt DeepSeek and Qwen models later.",
+          "zh": "公司称，QuSlim 把参数量约 7530 亿的开源模型 GLM-5.3 减少了约 1836 亿参数，降幅 24.38%。在 8 并发、32 万 Token 长输入测试中，输出吞吐量从每秒 159.89 个 Token 升至 199.96 个，按估算每生成 100 万个 Token 的 GPU 成本下降约 20%。在四项任务测试中，通过题数从 489 道降至 481 道。该软件已面向企业开放测试预约，公司计划之后适配 DeepSeek、Qwen 等模型。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Phoenix Tech",
+            "zh": "凤凰网科技"
+          },
+          "href": "https://tech.ifeng.com/c/8zENDvcSwtt"
+        }
+      ],
+      "t": {
+        "en": 212.56,
+        "zh": 196.17
+      }
+    },
+    {
+      "id": "tripura-iit-madras-google",
+      "group": "education",
+      "kicker": {
+        "en": "India · School AI",
+        "zh": "印度 · 学校 AI"
+      },
+      "title": {
+        "en": "Tripura signs school AI agreements with IIT Madras and Google",
+        "zh": "印度特里普拉邦与 IIT Madras、谷歌签署学校 AI 合作"
+      },
+      "paras": [
+        {
+          "en": "On Monday 28 December, Tripura Chief Minister Manik Saha said the state would use technology and AI to improve school education and narrow the urban-rural learning gap, especially for students in remote areas. The state signed an MoU with <b>IIT Madras</b> for <b>Project Vidya Shakti</b> and a statement of intent with <b>Google</b>.",
+          "zh": "12 月 28 日周一，印度特里普拉邦首席部长 Manik Saha 表示，该邦将用科技和 AI 提升学校教育，缩小城乡学习差距，尤其是偏远地区的学生。该邦与 <b>IIT Madras</b> 就 <b>Project Vidya Shakti</b> 签署谅解备忘录，并与<b>谷歌</b>签署意向书。"
+        },
+        {
+          "en": "Nation Press reported that Project Vidya Shakti offers free supplementary learning in mathematics, science and English, using VR, animation and AI-backed lessons. The Google agreement is meant to train teachers on tools such as Gemini for Education and NotebookLM at no cost to the state. The rollout starts in PM-SHRI and Vidyajyoti schools, with a review after 90 days to decide whether to scale statewide.",
+          "zh": "Nation Press 报道，Project Vidya Shakti 提供数学、科学和英语的免费补充学习，课程结合 VR、动画和 AI。与谷歌的合作旨在免费为教师培训 Gemini for Education、NotebookLM 等工具。项目先在 PM-SHRI 和 Vidyajyoti 学校开展，90 天后评估是否推广到全邦。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nation Press",
+          "href": "https://www.nationpress.com/national/tripura-bets-on-ai-with-iit-madras-google"
+        }
+      ],
+      "t": {
+        "en": 235.18,
+        "zh": 217.35
+      }
+    },
+    {
+      "id": "japan-mext-genai-guideline-draft",
+      "group": "education",
+      "kicker": {
+        "en": "Japan · School guidelines",
+        "zh": "日本 · 学校指南"
+      },
+      "title": {
+        "en": "Japan's education ministry publishes a draft revision of its school generative-AI guidelines",
+        "zh": "日本文部科学省公布学校生成式 AI 指南修订草案"
+      },
+      "paras": [
+        {
+          "en": "Japan's Ministry of Education, Culture, Sports, Science and Technology showed a draft revision, <b>Version 2.1</b>, of its guidelines on generative AI in primary and secondary education at a Central Council for Education committee on 23 December. The education site こどもとIT reported the draft on 28 December, after our previous issue. The guidelines do not ban or require generative AI in schools; they set out basic principles. Compared with Version 2.0 from December 2024, the draft adds a section for service providers, examples of points to watch in each subject, and a fuller description of risks.",
+          "zh": "日本文部科学省于 12 月 23 日在中央教育审议会的相关委员会上，公布了面向中小学的生成式 AI 活用指南修订草案 <b>Ver. 2.1</b>。教育网站“こどもとIT”在 12 月 28 日、也就是上一期之后报道了这份草案。指南并不一律禁止或强制学校使用生成式 AI，而是整理基本思路。与 2024 年 12 月的 Ver. 2.0 相比，草案新增了面向服务提供者的内容、各学科注意事项的例子，并扩充了风险说明。"
+        },
+        {
+          "en": "The basic principle is “human-centred”: generative AI can support and extend people's abilities, but a person should make the final judgement and take responsibility for the result. Listed risks include wrong answers, bias, handing thinking over to AI, emotional dependence, leaks of personal information and copyright problems. The draft asks for both better literacy and technical controls, including AI with built-in guardrails.",
+          "zh": "基本方针是“以人为本”：生成式 AI 可以辅助和扩展人的能力，但最终应由人来判断，并对结果负责。列出的风险包括错误信息、偏见、把思考和试错交给 AI、情感依赖、个人信息泄露和侵犯著作权。草案要求同时提升使用者的素养，并采取技术措施，包括带有安全护栏的 AI。"
+        },
+        {
+          "en": "For staff administration, the draft encourages AI for paperwork and drafts so teachers have more time with students, but says personal accounts and unapproved personal devices should not be used, and that grades and other sensitive information should not be entered unless the environment has proper security arrangements. It also says primary pupils using AI directly needs especially careful judgement. Providers are asked to design for school risks, including checking whether student inputs are used for training and making sure important decisions are not made by AI output alone.",
+          "zh": "在教师事务方面，草案鼓励用 AI 处理文书和起草文稿，好让教师有更多时间面对学生；但不应使用私人账号或未经许可的私人设备，除非环境有适当的安全措施，否则不要输入成绩等重要信息。草案还说，小学生直接使用 AI 需要更加慎重地判断。对服务提供者，草案要求按学校场景的风险来设计，包括让学校能够确认学生输入是否被用于训练，并确保重要决定不会只凭 AI 的输出作出。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "こどもとIT",
+            "zh": "こどもとIT"
+          },
+          "href": "https://edu.watch.impress.co.jp/docs/news/2168364.html"
+        }
+      ],
+      "t": {
+        "en": 264.01,
+        "zh": 243.44
+      }
+    },
+    {
+      "id": "for-schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools · Practical takeaways",
+        "zh": "校园参考 · 课堂落地建议"
+      },
+      "title": {
+        "en": "For schools: what today's news means in the classroom",
+        "zh": "给学校的建议：今天的新闻对课堂意味着什么"
+      },
+      "paras": [
+        {
+          "en": "<b>Keep student records off personal AI accounts:</b> Japan's draft guidelines say staff should not use personal accounts or unapproved personal devices for school AI work, and should not enter grades or other sensitive information unless the service has proper security arrangements. That is a simple rule worth repeating with staff.",
+          "zh": "<b>学生资料不要放进私人 AI 账号：</b>日本的指南草案提出，教职员做学校相关的 AI 工作时，不应使用私人账号或未经许可的私人设备；除非服务有适当的安全安排，否则不要输入成绩等敏感信息。这条简单规则值得和教职员再强调一次。"
+        },
+        {
+          "en": "<b>Ask who can see what an app collects:</b> The Claude Desktop device-check story is a reminder that a desktop app can inspect a computer even when it does not read chats. Before installing AI apps on school machines, check what the vendor says the software collects.",
+          "zh": "<b>先问清楚应用会收集什么：</b>Claude Desktop 设备检查一事提醒我们，桌面应用即使不读取聊天内容，也可能查看电脑上的信息。在学校电脑上安装 AI 应用之前，先看看厂商如何说明软件会收集哪些数据。"
+        },
+        {
+          "en": "<b>Treat leaked secrets as urgent:</b> Mistral asked affected Vibe users to replace credentials that may have been stored in compromised sandboxes. If a class project uses keys or passwords with an AI coding tool, students and teachers should know how to revoke and replace them.",
+          "zh": "<b>密钥一旦可能泄露就要马上处理：</b>Mistral 建议受影响的 Vibe 用户更换可能存放在被入侵沙盒中的凭证。如果课堂项目会在 AI 编程工具里使用密钥或密码，学生和教师应知道如何吊销并更换它们。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "こどもとIT: Japan draft guidelines",
+            "zh": "こどもとIT：日本指南草案"
+          },
+          "href": "https://edu.watch.impress.co.jp/docs/news/2168364.html"
+        },
+        {
+          "label": "Decrypt: Claude Desktop",
+          "href": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+        },
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 290.99,
+        "zh": 265.24
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "On X · Since yesterday morning",
+        "zh": "X 平台 · 自昨天早上以来"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "sources": [],
+      "items": [
+        {
+          "head": {
+            "en": "Claude",
+            "zh": "Claude"
+          },
+          "paras": [
+            {
+              "en": "The Claude discussion on X was dominated by the hidden <b>Umber Finch</b> device check in Claude Desktop. Anthropic's <b>Addy Osmani</b> wrote on Sunday that it was a test on some accounts to catch account farms and resellers, that it did not read chats, and that the test had been turned off (about 4,000 likes). He later said he had pushed for the change to be removed.",
+              "zh": "X 上关于 Claude 的讨论，主要集中在 Claude Desktop 中隐藏的 <b>Umber Finch</b> 设备检查。Anthropic 的 <b>Addy Osmani</b> 周日写道，这是在部分账户上做的测试，用来发现账户农场和转售者，没有读取聊天内容，测试已经关闭（约 4,000 次点赞）。他后来表示，自己曾推动移除这项改动。"
+            },
+            {
+              "en": "Official accounts <b>@claudeai</b>, <b>@AnthropicAI</b> and <b>@ClaudeDevs</b> posted no new product launches in this window. Their latest original posts were from 23 December.",
+              "zh": "官方账号 <b>@claudeai</b>、<b>@AnthropicAI</b> 和 <b>@ClaudeDevs</b> 在这段时间没有发布新的产品动态。它们最近的原创帖停留在 12 月 23 日。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@addyosmani: Umber Finch test turned off",
+                "zh": "@addyosmani：Umber Finch 测试已关闭"
+              },
+              "href": "https://x.com/addyosmani/status/2137276318526148657"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "ChatGPT",
+            "zh": "ChatGPT"
+          },
+          "paras": [
+            {
+              "en": "<b>@OpenAIDevs</b> announced that you can now <b>build and preview iPhone apps from your iPhone</b> in Codex Cloud: describe the app, try a live preview beside the chat, and iterate. “No Xcode setup required” for the preview (about 2,000 likes). A follow-up said previews support iPhone and iPad app development on ChatGPT Plus, Pro or Business.",
+              "zh": "<b>@OpenAIDevs</b> 宣布，现在可以在 Codex Cloud 里<b>用 iPhone 编写并预览 iPhone 应用</b>：描述想做的应用，在对话旁试用实时预览，再继续修改。预览“不需要配置 Xcode”（约 2,000 次点赞）。随后一条帖子说明，预览支持 iPhone 和 iPad 应用开发，适用于 ChatGPT Plus、Pro 或 Business。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@OpenAIDevs: iPhone app previews",
+                "zh": "@OpenAIDevs：iPhone 应用预览"
+              },
+              "href": "https://x.com/OpenAIDevs/status/2137619257206976604"
+            },
+            {
+              "label": {
+                "en": "@OpenAIDevs: Plus, Pro or Business",
+                "zh": "@OpenAIDevs：Plus、Pro 或 Business 可用"
+              },
+              "href": "https://x.com/OpenAIDevs/status/2137619269257191865"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "Grok",
+            "zh": "Grok"
+          },
+          "paras": [
+            {
+              "en": "<b>@elonmusk</b> promoted Grok Bot, writing: “Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot” (about 17,000 likes). He also posted “Grok Bot” with a link.",
+              "zh": "<b>@elonmusk</b> 推荐 Grok Bot，写道：“把最难的工作交给 Grok @Bot，把它当成非常聪明的员工，而不只是聊天机器人”（约 1.7 万次点赞）。他还发了一条带链接的“Grok Bot”。"
+            },
+            {
+              "en": "<b>@grok</b> and <b>@xai</b> posted no original product announcements of their own in this window. Talk about Grok 4.8 on X was still about rumours and timing, not a release.",
+              "zh": "<b>@grok</b> 和 <b>@xai</b> 在这段时间没有发布自己的产品公告。X 上关于 Grok 4.8 的讨论仍是传闻和时间猜测，并不是正式发布。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@elonmusk: treat Grok Bot like a smart employee",
+                "zh": "@elonmusk：把 Grok Bot 当成聪明的员工"
+              },
+              "href": "https://x.com/elonmusk/status/2137416651914317937"
+            },
+            {
+              "label": {
+                "en": "@elonmusk: Grok Bot",
+                "zh": "@elonmusk：Grok Bot"
+              },
+              "href": "https://x.com/elonmusk/status/2137544360115737053"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 310.34,
+        "zh": 284.3
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Sandbox",
+        "zh": "沙盒（Sandbox）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> A sandbox is a separate, fenced-off workspace where a program, or an AI tool, can run and handle files without freely touching the rest of the computer or other people's data.",
+          "zh": "<b>一句话：</b>沙盒（Sandbox）是一块隔开的工作空间。程序或 AI 工具可以在里面运行、处理文件，但不能随意碰到电脑的其他部分，也不能碰到别人的数据。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> Think of a child's sandbox in a playground. The sand stays inside the wooden frame, so digging and building do not spill across the whole park.",
+          "zh": "<b>生活类比：</b>想象游乐场里小朋友玩的沙坑。沙子留在木框里面，挖沙、堆城堡都不会撒到整个公园。"
+        },
+        {
+          "en": "<b>Tiny example:</b> An AI coding tool may open a temporary sandbox, copy in a project, and let the AI edit and test code there. If something goes wrong, the damage is meant to stay inside that box. Today's Mistral news is about an attacker reaching some of those Vibe sandboxes.",
+          "zh": "<b>小例子：</b>AI 编程工具可能会打开一个临时沙盒，把项目复制进去，让 AI 在里面改代码、做测试。如果出了问题，影响按理应留在这个框里。今天 Mistral 的新闻，就是有攻击者进入了部分 Vibe 沙盒。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> A sandbox lowers risk, but it is not a guarantee. If secrets such as passwords or keys are placed inside it, and the sandbox is broken into, those secrets can still leak. For teachers, it is a reason not to put real student records or passwords into an AI workspace just because it is called a sandbox.",
+          "zh": "<b>跟你有什么关系：</b>沙盒能降低风险，但不是保证。如果把密码、密钥这类机密放进去，而沙盒又被攻破，这些机密仍可能外泄。对教师来说，这也提醒我们：不要因为一个空间叫“沙盒”，就把真实的学生资料或密码放进去。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Cloudflare: Sandbox security",
+            "zh": "Cloudflare：沙盒安全"
+          },
+          "href": "https://developers.cloudflare.com/sandbox/concepts/security/"
+        }
+      ],
+      "t": {
+        "en": 347.26,
+        "zh": 317.92
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Notes · Gaps",
+        "zh": "备注 · 未收录内容"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没有找到的内容"
+      },
+      "paras": [
+        {
+          "en": "This issue covers news since yesterday morning's issue, through the early morning of 29 December. A 28 December write-up of Concordia AI's evaluation of DeepSeek V4 Pro describes a report from November, so we did not treat it as new. Reports that Zhipu's next flagship may slip to the Spring Festival are unconfirmed. We found no release of Grok 4.8. We found no new Victorian or VCAA AI guidance for schools. On X, @NotionHQ only reposted users and replied briefly, with no product update or tip, so Notion is skipped. @grok and @xai posted no original product news.",
+          "zh": "本期覆盖昨天早上那一期之后、截至 12 月 29 日清晨的新闻。12 月 28 日一篇关于 Concordia AI 评估 DeepSeek V4 Pro 的文章，讲的是 11 月已经发布的报告，因此不作为新消息收录。关于智谱下一款旗舰可能推迟到春节的说法未经证实。我们没有看到 Grok 4.8 发布。也没有发现维州或 VCAA 面向学校的新 AI 指引。X 平台上，@NotionHQ 只转发了用户内容并简短回复，没有产品更新或使用技巧，因此略过 Notion。@grok 和 @xai 没有发布原创产品新闻。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 388.96,
+        "zh": 352.8
+      }
+    }
+  ]
+}
