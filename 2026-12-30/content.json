@@ -1,0 +1,613 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Wednesday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周三版"
+    },
+    "dateline": {
+      "en": "Wednesday 30 December 2026",
+      "zh": "2026年12月30日 星期三"
+    },
+    "lede": {
+      "en": "<b>Google says an attacker copied code from two Gemini models in a standalone testing environment.</b> Also since yesterday morning: OpenAI lets ChatGPT and Codex generate soundscapes for 3D worlds. In China, a draft comprehensive AI law had its first reading, Ant Group open-sourced a voice model that listens while it speaks, and Sand.ai released MAGI-2 video weights. In education, South Korea published three school guides on generative AI, and a new study finds AI lifts scores when students may use it, but not on a closed exam.",
+      "zh": "<b>谷歌表示，攻击者从一个独立的测试环境中复制了两个 Gemini 模型的代码。</b>昨天早上以来还有：OpenAI 让 ChatGPT 和 Codex 能为三维世界生成音效。中国方面，综合性人工智能法草案完成首次审议，蚂蚁集团开源能边听边说的语音模型，Sand.ai 放出 MAGI-2 视频模型权重。教育方面，韩国发布三份学校生成式 AI 指南；一项新研究显示，允许使用 AI 时成绩会提高，但闭卷考试并没有同样的提升。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Wednesday 30 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 30 日星期三 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 415.608
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 367.438
+    }
+  },
+  "sections": [
+    {
+      "id": "google-gemini-testing-breach",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · Google · Security",
+        "zh": "头条 · 谷歌 · 安全"
+      },
+      "title": {
+        "en": "Google says an attacker copied code from two Gemini models in a testing environment",
+        "zh": "谷歌称攻击者从测试环境复制了两个 Gemini 模型的代码"
+      },
+      "paras": [
+        {
+          "en": "On 29 December, Google published a security note saying that on <b>24 and 25 December</b> an attacker got into a standalone cloud testing environment that hosted Gemini models. Google said the attacker exploited a vulnerability involving an employee credential and obtained copies of code from versions of two widely available models, <b>Gemini 4 Hydrogen</b> and <b>Gemini 4 Carbon</b>.",
+          "zh": "12 月 29 日，谷歌发布安全说明，称 <b>12 月 24 日和 25 日</b>，攻击者进入了一个托管 Gemini 模型的独立云端测试环境。谷歌说，攻击者利用了与员工凭证有关的漏洞，复制了两个已广泛提供的模型版本的代码，即 <b>Gemini 4 Hydrogen</b> 和 <b>Gemini 4 Carbon</b>。"
+        },
+        {
+          "en": "Google said its security teams blocked the access. It said there are no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, and no indication that other models, including unreleased next-generation ones, were accessed. Products and operations continued normally. Google said it is working with law enforcement, and that it has seen a number of attempts to access, distill or steal model code from Google and other AI companies.",
+          "zh": "谷歌表示，安全团队已经阻断了这次访问。公司称，没有发现模型被篡改、内部人员参与，也没有发现客户、用户或训练数据被未授权访问；也没有迹象表明其他模型，包括尚未发布的下一代模型，遭到访问。产品和服务照常运行。谷歌说正在配合执法部门调查，并表示已看到多起针对谷歌和其他 AI 公司、试图获取、蒸馏或窃取模型代码的尝试。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Google: Unauthorized exfiltration from a testing environment",
+            "zh": "谷歌：测试环境遭未授权数据外传"
+          },
+          "href": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ],
+      "t": {
+        "en": 9.39,
+        "zh": 9.35
+      }
+    },
+    {
+      "id": "openai-3d-soundscapes",
+      "group": "companies",
+      "kicker": {
+        "en": "OpenAI · Codex · Audio",
+        "zh": "OpenAI · Codex · 音频"
+      },
+      "title": {
+        "en": "ChatGPT and Codex can now generate soundscapes for 3D worlds",
+        "zh": "ChatGPT 和 Codex 现在可以为三维世界生成音效场景"
+      },
+      "paras": [
+        {
+          "en": "On 29 December, OpenAI Developers published a guide and posted on X that <b>ChatGPT and Codex can now generate and layer sound effects, ambience, dialogue and instrumental music</b> for 3D worlds. You describe a scene, and GPT-6.3 Astra can write a prompt for each sound and send it to a new audio model that makes high-fidelity stereo clips.",
+          "zh": "12 月 29 日，OpenAI 开发者团队发布说明，并在 X 上介绍：<b>ChatGPT 和 Codex 现在可以为三维世界生成并叠加音效、环境声、对话和器乐</b>。你描述一个场景后，GPT-6.3 Astra 可以为每一种声音写提示，再交给一个新的音频模型，生成高保真立体声片段。"
+        },
+        {
+          "en": "OpenAI says Astra can listen to each clip and revise the prompt if it does not match what you asked for. The demos include a recreation of the International Space Station, a swimming pool, and a wingsuit game in the Alps. This is OpenAI's own demonstration, not an independent test.",
+          "zh": "OpenAI 说，Astra 可以听每一段生成的声音，如果不符合要求，就修改提示再生成。演示包括国际空间站的重建、一个游泳池，以及阿尔卑斯山的翼装飞行游戏。这些是 OpenAI 自己的演示，不是独立测试。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "OpenAI Developers: How to make your 3D worlds sound better",
+            "zh": "OpenAI 开发者：如何让三维世界的声音更真实"
+          },
+          "href": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
+        },
+        {
+          "label": {
+            "en": "@OpenAIDevs: soundscapes for 3D worlds",
+            "zh": "@OpenAIDevs：三维世界的音效场景"
+          },
+          "href": "https://x.com/OpenAIDevs/status/2137989116163707147"
+        }
+      ],
+      "t": {
+        "en": 79.41,
+        "zh": 71.93
+      }
+    },
+    {
+      "id": "researchers-safety-declarations",
+      "group": "companies",
+      "kicker": {
+        "en": "OpenAI · Anthropic · Safety",
+        "zh": "OpenAI · Anthropic · 安全"
+      },
+      "title": {
+        "en": "Sworn statements from researchers allege AI labs lowered safety standards",
+        "zh": "研究人员的宣誓声明称，AI 实验室降低了安全标准"
+      },
+      "paras": [
+        {
+          "en": "On 29 December, Reuters reported, via Claims Journal, on sworn declarations filed this month by a coalition of state attorneys general. <b>Seven current and former researchers</b> from major AI companies, including OpenAI and Anthropic, alleged that the companies waived safety reviews, lacked meaningful safeguards against espionage, or quietly stepped back from commitments.",
+          "zh": "12 月 29 日，路透社的报道（由 Claims Journal 刊发）介绍了多州总检察长本月公开提交的宣誓声明。<b>七名现任或前研究人员</b>来自包括 OpenAI 和 Anthropic 在内的大型 AI 公司，他们称这些公司放弃了安全审查，缺少有效的防间谍措施，或悄悄收回了承诺。"
+        },
+        {
+          "en": "The declarations accompanied a December lawsuit by Rhode Island, Kentucky, New Hampshire and New Mexico, which seeks to stop more advanced models until an independent process has established their safety. OpenAI and Anthropic disputed that they rushed releases despite safety concerns or ignored valid internal criticism. Meta declined to comment. These are allegations in sworn statements, not court findings.",
+          "zh": "这些声明随罗得岛、肯塔基、新罕布什尔和新墨西哥州 12 月提起的诉讼一同提交。诉讼要求在独立程序确认安全之前，停止开发或发布更先进的模型。OpenAI 和 Anthropic 否认曾不顾安全顾虑仓促发布模型，或忽视合理的内部批评。Meta 拒绝置评。这些是宣誓声明中的指控，不是法院认定的事实。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Claims Journal / Reuters: researchers' declarations",
+            "zh": "Claims Journal / 路透社：研究人员的声明"
+          },
+          "href": "https://www.claimsjournal.com/news/national/2026/12/29/342039.htm"
+        }
+      ],
+      "t": {
+        "en": 111.51,
+        "zh": 99.67
+      }
+    },
+    {
+      "id": "china-draft-ai-law",
+      "group": "china",
+      "kicker": {
+        "en": "China · AI law",
+        "zh": "中国 · 人工智能法"
+      },
+      "title": {
+        "en": "China's draft comprehensive AI law, with 81 articles, has its first reading",
+        "zh": "中国综合性人工智能法草案共 81 条，已完成首次审议"
+      },
+      "paras": [
+        {
+          "en": "Xinhua reported on 29 December that a <b>draft AI law</b> was submitted to the Standing Committee of the National People's Congress for its first reading on Monday 28 December. The draft has <b>six chapters and 81 articles</b>, covering AI development, governance and international cooperation.",
+          "zh": "新华社 12 月 29 日报道，<b>人工智能法草案</b>于 12 月 28 日星期一提请全国人大常委会初次审议。草案共 <b>六章 81 条</b>，涉及人工智能发展、治理和国际合作。"
+        },
+        {
+          "en": "The official summary says the draft calls for a national coordination mechanism, a system for preventing and handling safety risks across the AI life cycle, and stronger innovation across the industrial chain. It also says AI should be developed in a people-centred way. A first reading is not passage: under China's legislative process, a bill is generally reviewed more than once before a vote, and the full text is usually published for comment after the first reading.",
+          "zh": "官方介绍称，草案提出建立国家层面的协调机制，建立覆盖人工智能全生命周期的安全风险防范和处置体系，并加强产业链创新能力。草案也强调以人为本发展人工智能。初次审议不等于通过：按照立法程序，法律案一般要经过多次审议才交付表决，初次审议后通常会公布草案征求意见。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Xinhua via SCIO: draft AI law",
+            "zh": "新华社（国务院新闻办网站）：人工智能法草案"
+          },
+          "href": "https://english.scio.gov.cn/m/chinavoices/2026-12/29/content_118832102.html"
+        }
+      ],
+      "t": {
+        "en": 136.33,
+        "zh": 121.39
+      }
+    },
+    {
+      "id": "ant-llada-live",
+      "group": "china",
+      "kicker": {
+        "en": "Ant Group · Voice model",
+        "zh": "蚂蚁集团 · 语音模型"
+      },
+      "title": {
+        "en": "Ant Group open-sources LLaDA3.0-Live, a voice model that listens while it speaks",
+        "zh": "蚂蚁集团开源 LLaDA3.0-Live，这是能边听边说的语音模型"
+      },
+      "paras": [
+        {
+          "en": "On 29 December, Chinese tech outlet 智东西 reported that Ant Group had open-sourced <b>LLaDA3.0-Live</b>, a Chinese-English voice model that can keep listening while it is speaking. It can tell a short “mm-hmm” from a real interruption, stop, and respond to the new request. It can also hand searches or computer tasks to other agents and keep talking while they work.",
+          "zh": "12 月 29 日，智东西报道，蚂蚁集团开源了中英双语语音模型 <b>LLaDA3.0-Live</b>。它能在说话时继续听用户的声音，区分简单的附和和真正的打断，必要时停下来回应新的要求。它还可以把搜索或电脑操作交给其他智能体，并在后台执行时继续对话。"
+        },
+        {
+          "en": "Ant's technical report says the model scored <b>94.3</b> on Artificial Analysis's Conversational Dynamics test, and <b>53.0%</b> first-try success on Full-Duplex-Bench v3 for handing off tasks. The report ranks those scores first among the open models it compared. The language part has 7.9 billion parameters, with 1.3 billion active. These figures are the company's own.",
+          "zh": "蚂蚁的技术报告称，该模型在 Artificial Analysis 的对话动态评测中得到 <b>94.3</b> 分，在考察任务委派的 Full-Duplex-Bench v3 上首次成功率是 <b>53.0%</b>。报告称，这两项在其对比的开源模型中排名第一。语言部分总参数 79 亿，每次激活 13 亿。这些数字来自公司自己的报告。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "智东西 via iFeng: Ant open-sources LLaDA3.0-Live",
+            "zh": "智东西（凤凰网）：蚂蚁开源 LLaDA3.0-Live"
+          },
+          "href": "https://tech.ifeng.com/c/8zG3z9eNZQL"
+        },
+        {
+          "label": "Hugging Face: inclusionAI/LLaDA3.0-Live",
+          "href": "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+        }
+      ],
+      "t": {
+        "en": 158.05,
+        "zh": 141.15
+      }
+    },
+    {
+      "id": "sandai-magi2-weights",
+      "group": "china",
+      "kicker": {
+        "en": "Sand.ai · Video model",
+        "zh": "Sand.ai · 视频模型"
+      },
+      "title": {
+        "en": "Sand.ai releases weights for MAGI-2, a large audio-video generation model",
+        "zh": "Sand.ai 放出大型音视频生成模型 MAGI-2 的权重"
+      },
+      "paras": [
+        {
+          "en": "Sand.ai launched MAGI-2 on 24 November and said open-source releases would follow. On 28 December, ComfyUI Wiki reported that the <b>MAGI-2 weights</b> had gone up on Hugging Face. AIBase reported on the evening of 29 December that Sand.ai had open-sourced the model, including base weights and inference code.",
+          "zh": "Sand.ai 在 11 月 24 日发布 MAGI-2，并表示随后会开源。12 月 28 日，ComfyUI Wiki 报道 <b>MAGI-2 权重</b>已上传到 Hugging Face。AIBase 在 12 月 29 日晚报道，Sand.ai 宣布开源该模型，包括基础模型权重和推理代码。"
+        },
+        {
+          "en": "ComfyUI Wiki describes a mixture-of-experts audio-video model of about <b>482 billion parameters</b>, with about 27 billion active. It says the main weights are about 965 GB, and that official inference needs 8 GPUs with about 240 GB of memory each. The released model makes 540p or 720p video with stereo sound. Those hardware figures are from that write-up, not a classroom setup.",
+          "zh": "ComfyUI Wiki 介绍，这是一个约 <b>4820 亿参数</b>的混合专家音视频模型，每次约激活 270 亿参数。它说主要权重约 965 GB，官方推理需要 8 张各约 240 GB 显存的 GPU。放出的模型可生成带立体声的 540p 或 720p 视频。这些硬件数字来自该报道，并不是普通课堂能直接使用的配置。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ComfyUI Wiki: MAGI-2 weights",
+          "href": "https://comfyui-wiki.com/en/news/2026-12-28-magi-2"
+        },
+        {
+          "label": {
+            "en": "Sand.ai: MAGI-2 launch post, 24 November",
+            "zh": "Sand.ai：11 月 24 日 MAGI-2 发布文章"
+          },
+          "href": "https://sand.ai/blog/magi-2/"
+        }
+      ],
+      "t": {
+        "en": 184.71,
+        "zh": 163.71
+      }
+    },
+    {
+      "id": "alphabrain-2",
+      "group": "china",
+      "kicker": {
+        "en": "智平方 · Robot model",
+        "zh": "智平方 · 机器人模型"
+      },
+      "title": {
+        "en": "智平方 releases and open-sources AlphaBrain 2.0, a robot foundation model",
+        "zh": "智平方发布并开源机器人基础模型 AlphaBrain 2.0"
+      },
+      "paras": [
+        {
+          "en": "On the afternoon of 29 December, 新浪科技 reported that 智平方 had published a technical report for <b>AlphaBrain 2.0</b> and open-sourced the model. The company describes a brain-inspired design that splits work in a way it compares to the cortex, cerebellum and spinal cord, and adds a memory module so a paused task can be resumed later.",
+          "zh": "12 月 29 日下午，新浪科技报道，智平方发布 <b>AlphaBrain 2.0</b> 的技术报告，并同步开源该模型。公司称它采用类脑设计，按“皮层、小脑、脊髓”的分工处理任务，并加入记忆模块，任务暂停后仍可接着做。"
+        },
+        {
+          "en": "In the company's own tests, AlphaBrain 2.0 scored 50.87 on RoboDojo, and averaged <b>93.22%</b> success on 50 RoboTwin 2.0 tasks across ordinary and randomised scenes. 智平方 said the overall error rate fell 40% from the previous model. These are company figures, not an independent evaluation.",
+          "zh": "公司自己的测试显示，AlphaBrain 2.0 在 RoboDojo 上得分为 50.87；在 RoboTwin 2.0 的 50 项任务中，常规和随机场景的平均成功率为 <b>93.22%</b>。智平方称，相较上一代，整体错误率下降 40%。这些是公司公布的数字，不是独立评测。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "新浪科技: 智平方 open-sources AlphaBrain 2.0",
+            "zh": "新浪科技：智平方开源 AlphaBrain 2.0"
+          },
+          "href": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvace5647518.shtml"
+        }
+      ],
+      "t": {
+        "en": 203.97,
+        "zh": 181.55
+      }
+    },
+    {
+      "id": "korea-school-ai-guides",
+      "group": "education",
+      "kicker": {
+        "en": "South Korea · School guidance",
+        "zh": "韩国 · 学校指引"
+      },
+      "title": {
+        "en": "South Korea publishes three school guides on generative AI",
+        "zh": "韩国发布三份学校生成式 AI 指南"
+      },
+      "paras": [
+        {
+          "en": "i10X reported on 29 December that South Korea's Ministry of Education, with the Ministry of Science and ICT, published <b>three guides</b> on generative AI in schools: one for elementary pupils, one for middle and high school students, and one for teachers. Distribution to schools was set for 30 December. The guides leave the final decision on classroom use to teachers.",
+          "zh": "i10X 于 12 月 29 日报道，韩国教育部与科学技术信息通信部发布了三份学校生成式 AI 指南：分别面向小学生、初高中学生和教师。指南定于 12 月 30 日发到学校。课堂是否使用 AI，最终仍由教师决定。"
+        },
+        {
+          "en": "The teacher guide groups activities by whether AI takes over the skill the pupil is meant to show. Permitted uses include developing ideas and getting feedback, if the pupil still does the core task. Summaries, translation and generating code or images are conditionally permitted, with limits explained first and AI use disclosed. Submitting AI output unchanged, fabricating results, or entering personal or confidential assessment data is restricted. Middle and high school students are advised to note the tool, the main prompts, how the result was used, and which parts they wrote themselves.",
+          "zh": "教师指南按 AI 是否代替学生完成本应展示的能力来分类。构思、获取反馈等属于允许使用，前提是核心学习任务仍由学生完成。摘要、翻译、生成代码或图片属于有条件允许：教师要先说明限制，学生要先完成核心任务，并说明使用了 AI。原样提交 AI 结果、编造结果，或输入个人或保密的评估资料，则属于限制使用。初高中学生被建议记下所用工具、主要提示、结果如何使用，以及哪些部分是自己写的。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "i10X: South Korea school AI guides",
+            "zh": "i10X：韩国学校 AI 指南"
+          },
+          "href": "https://i10x.ai/news/south-korea-ai-in-schools-guides-students-teachers-homework"
+        }
+      ],
+      "t": {
+        "en": 221.77,
+        "zh": 195.06
+      }
+    },
+    {
+      "id": "ai-calculator-study",
+      "group": "education",
+      "kicker": {
+        "en": "Research · Learning",
+        "zh": "研究 · 学习效果"
+      },
+      "title": {
+        "en": "Study: AI raises scores when students can use it, but not on a closed exam",
+        "zh": "研究：允许使用 AI 时成绩会提高，闭卷考试则不然"
+      },
+      "paras": [
+        {
+          "en": "A preprint posted on 28 December, <i>Is AI the new calculator?</i>, was written up by i10X on 29 December. It asks whether generative AI helps while it is in use, without weakening what learners can do alone. Across 39 randomized and quasi-experimental studies, scores rose when tests allowed AI, with an effect size of <b>0.56</b>. When tests did not allow AI, the effect was small and uncertain, <b>0.08</b>.",
+          "zh": "12 月 28 日发布的预印本论文 <i>Is AI the new calculator?</i>（AI 是新的计算器吗？），由 i10X 在 12 月 29 日介绍。研究想知道，生成式 AI 是否只在使用时帮忙，而不削弱学生独立完成任务的能力。在 39 项随机和准实验研究中，允许使用 AI 的测试成绩上升，效应量为 <b>0.56</b>；不允许使用 AI 时，效应很小且不确定，为 <b>0.08</b>。"
+        },
+        {
+          "en": "A reanalysis of a field experiment with <b>839 high school mathematics students</b> found that both unrestricted AI and a tutor version that withheld answers raised practice scores. Neither improved scores on the closed-book exam. The paper's conclusion is that scores earned with AI do not show what learners can do without it, and that evaluations should include an assessment completed without the tool. A preprint has not been peer reviewed.",
+          "zh": "对一项涉及 <b>839 名高中数学学生</b>的现场实验的再分析发现，不限制的 AI 和会保留答案的辅导版 AI，都能提高练习成绩，但都没有提高闭卷考试成绩。论文的结论是：借助 AI 得到的分数，不能说明学生离开工具后能做到什么；评估教育中的 AI，应当包含一次不使用工具的测验。预印本尚未经过同行评审。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "i10X: AI raises scores with the tool, not on closed exams",
+            "zh": "i10X：AI 提高使用时的成绩，闭卷考试则不然"
+          },
+          "href": "https://i10x.ai/news/ai-new-calculator-study-scores-with-tool-closed-exam-students"
+        }
+      ],
+      "t": {
+        "en": 248.98,
+        "zh": 222.75
+      }
+    },
+    {
+      "id": "for-schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools · Practical takeaways",
+        "zh": "校园参考 · 课堂落地建议"
+      },
+      "title": {
+        "en": "For schools: what today's news means in the classroom",
+        "zh": "给学校的建议：今天的新闻对课堂意味着什么"
+      },
+      "paras": [
+        {
+          "en": "<b>Ask students to show the work without the tool:</b> The calculator study is a reminder that a polished AI-assisted draft is not the same as independent understanding. After homework done with AI, a short similar task on paper can show what the student can do alone.",
+          "zh": "<b>请学生离开工具再做一次：</b>这项“计算器”研究提醒我们，一份借助 AI 完成的漂亮作业，不等于学生已经独立理解。用 AI 做完作业后，可以让学生在纸上完成一道相似的题，看看离开工具后能做到什么。"
+        },
+        {
+          "en": "<b>Make AI use easy to record:</b> South Korea's new guides suggest students note the tool, the main prompts, how they used the result, and which parts they wrote themselves. That record helps a teacher see where the student's own thinking is.",
+          "zh": "<b>把 AI 使用记录下来：</b>韩国的新指南建议学生记下所用工具、主要提示、结果如何使用，以及哪些部分是自己写的。这样的记录能帮助教师看到学生自己的思考在哪里。"
+        },
+        {
+          "en": "<b>No new Victorian guidance turned up:</b> We did not find a new Victorian or VCAA AI notice for schools in this window. Existing Department of Education guidance still applies.",
+          "zh": "<b>没有发现维州新指引：</b>这段时间没有看到维州教育部或 VCAA 面向学校的新 AI 通知。现有的教育部指引仍然适用。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "i10X: South Korea school AI guides",
+            "zh": "i10X：韩国学校 AI 指南"
+          },
+          "href": "https://i10x.ai/news/south-korea-ai-in-schools-guides-students-teachers-homework"
+        },
+        {
+          "label": {
+            "en": "i10X: AI and closed exams",
+            "zh": "i10X：AI 与闭卷考试"
+          },
+          "href": "https://i10x.ai/news/ai-new-calculator-study-scores-with-tool-closed-exam-students"
+        },
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 279.31,
+        "zh": 246.81
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "On X · Since yesterday morning",
+        "zh": "X 平台 · 自昨天早上以来"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "items": [
+        {
+          "head": {
+            "en": "Claude",
+            "zh": "Claude"
+          },
+          "paras": [
+            {
+              "en": "The Claude discussion continued around the hidden device check in Claude Desktop. On 29 December, Anthropic's <b>Addy Osmani</b> posted an apology: the fingerprinting check “is something we should have been way more transparent about and the code was broader than it needed to be.” He said people had every right to be upset. Official accounts <b>@claudeai</b> and <b>@AnthropicAI</b> posted no new original product launches in this window.",
+              "zh": "关于 Claude 的讨论，仍围绕 Claude Desktop 中隐藏的设备检查。12 月 29 日，Anthropic 的 <b>Addy Osmani</b> 发帖道歉，称这项设备指纹检查“我们本应更加透明，而且代码的范围超出了必要”，并说人们有理由感到不满。官方账号 <b>@claudeai</b> 和 <b>@AnthropicAI</b> 在这段时间没有发布新的原创产品动态。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@addyosmani: apology for the device check",
+                "zh": "@addyosmani：就设备检查道歉"
+              },
+              "href": "https://x.com/addyosmani/status/2137782466043654191"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "ChatGPT",
+            "zh": "ChatGPT"
+          },
+          "paras": [
+            {
+              "en": "<b>@OpenAIDevs</b> posted that sound generation and GPT-6.3 Astra in Codex were used to build soundscapes for a swimming pool, a recreation of the International Space Station, and a wingsuit game. A follow-up pointed to a guide on prompting for individual sounds and matching audio to action on screen.",
+              "zh": "<b>@OpenAIDevs</b> 发帖说，团队用声音生成和 Codex 中的 GPT-6.3 Astra，为一个游泳池、国际空间站的重建，以及一款翼装飞行游戏制作了音效场景。随后一条帖子指向一份指南，介绍如何为单个声音写提示，以及如何让声音和画面动作对上。"
+            },
+            {
+              "en": "Codex lead <b>@thsottiaux</b> had said a usage reset would ship by 4 pm Pacific on 28 December, and later replied “We will reset again tomorrow,” meaning 29 December. We did not find a later official post confirming that the 29 December reset had landed.",
+              "zh": "Codex 负责人 <b>@thsottiaux</b> 曾表示，太平洋时间 12 月 28 日下午 4 点前会重置用量，后来又回复“明天会再次重置”，指的是 12 月 29 日。我们没有找到之后的官方帖子，确认 29 日的重置已经完成。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@OpenAIDevs: 3D soundscapes",
+                "zh": "@OpenAIDevs：三维音效场景"
+              },
+              "href": "https://x.com/OpenAIDevs/status/2137989116163707147"
+            },
+            {
+              "label": {
+                "en": "@OpenAIDevs: prompting guide",
+                "zh": "@OpenAIDevs：提示指南"
+              },
+              "href": "https://x.com/OpenAIDevs/status/2137989118311170332"
+            },
+            {
+              "label": {
+                "en": "@thsottiaux: reset again tomorrow",
+                "zh": "@thsottiaux：明天再次重置"
+              },
+              "href": "https://x.com/thsottiaux/status/2137714741552595054"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "Notion",
+            "zh": "Notion"
+          },
+          "paras": [
+            {
+              "en": "<b>@NotionHQ</b> posted “Write it down once. Let every agent read it.” It quoted a user who built a Notion “second brain” so they would not have to repeat themselves across ChatGPT, Muse and Grok Bot, and shared a setup guide. The post had about 780 likes and 118,000 views.",
+              "zh": "<b>@NotionHQ</b> 发帖写道：“写一次，让每个智能体都能读到。”它引用了一位用户的分享：对方在 Notion 里建了一个“第二大脑”，这样就不用在 ChatGPT、Muse 和 Grok Bot 之间反复说明同样的背景，并附上了设置方法。这条帖子约有 780 次点赞、11.8 万次浏览。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@NotionHQ: write it down once",
+                "zh": "@NotionHQ：写一次，让每个智能体都能读到"
+              },
+              "href": "https://x.com/NotionHQ/status/2137751048836252108"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 299.66,
+        "zh": 268.35
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Full-duplex",
+        "zh": "全双工（Full-duplex）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> Full-duplex means two sides can send information at the same time, so a voice AI can keep listening while it is speaking, instead of waiting for its turn.",
+          "zh": "<b>一句话：</b>全双工是指双方可以同时传递信息。放到语音 AI 上，就是它说话的时候还能继续听你说，而不必等自己说完才轮到你。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> A walkie-talkie is usually half-duplex: one person talks, then says “over,” and only then can the other reply. A phone call is full-duplex: both people can talk, and interrupt, at the same time.",
+          "zh": "<b>生活类比：</b>对讲机通常是半双工：一个人说完，喊一声“完毕”，另一个人才能回答。打电话则是全双工：两个人可以同时说话，也可以中途插话。"
+        },
+        {
+          "en": "<b>Tiny example:</b> You ask a voice assistant about a trip to Hangzhou. While it is still describing Hangzhou, you say you have changed your mind and want Beijing. A full-duplex model can hear that, stop, and switch to Beijing. Today's Ant Group model, LLaDA3.0-Live, is built for this kind of conversation.",
+          "zh": "<b>小例子：</b>你让语音助手介绍杭州的行程。它还在讲杭州时，你说改主意了，想去北京。全双工模型可以听到这句话，停下来，改讲北京。今天蚂蚁集团开源的 LLaDA3.0-Live，就是为这种对话设计的。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> For ordinary users and teachers, full-duplex makes spoken practice feel more like talking with a person: a student can interrupt, correct a word, or ask a question without waiting for the AI to finish.",
+          "zh": "<b>跟你有什么关系：</b>对普通用户和教师来说，全双工让口语练习更像和人对话：学生可以打断、纠正一个词，或提出问题，而不必等 AI 把话说完。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Wikipedia: Duplex (telecommunications)",
+            "zh": "维基百科：双工（电信）"
+          },
+          "href": "https://en.wikipedia.org/wiki/Duplex_(telecommunications)"
+        }
+      ],
+      "t": {
+        "en": 342.02,
+        "zh": 304.5
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps · What we could not confirm",
+        "zh": "缺口 · 未能确认的内容"
+      },
+      "title": {
+        "en": "What we didn't find today",
+        "zh": "今天没有找到的内容"
+      },
+      "paras": [
+        {
+          "en": "This issue covers news since yesterday morning's issue, through the early morning of 30 December. We found no new Victorian or VCAA AI guidance for schools. We found no release of DeepSeek V4.1 Pro; reports that a harness update might signal one are speculation. We found no original product announcement from @grok or @xai, so Grok is skipped on X. We did not find an official confirmation that the promised 29 December ChatGPT and Codex usage reset had been delivered.",
+          "zh": "本期覆盖昨天早上那一期之后、截至 12 月 30 日清晨的新闻。我们没有发现维州或 VCAA 面向学校的新 AI 指引。也没有看到 DeepSeek V4.1 Pro 发布；有报道根据工具更新猜测它可能即将推出，这仍是推测。@grok 和 @xai 没有原创产品公告，因此 X 动态略过 Grok。我们也没有找到官方确认，说明此前预告的 12 月 29 日 ChatGPT 和 Codex 用量重置已经完成。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 391.13,
+        "zh": 343.26
+      }
+    }
+  ]
+}

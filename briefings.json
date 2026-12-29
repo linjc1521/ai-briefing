@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-30",
+   "href": "2026-12-30/briefing.html",
+   "summary": {
+    "en": "Google says an attacker copied code from two Gemini models in a standalone testing environment. Also since yesterday morning: OpenAI lets ChatGPT and Codex generate soundscapes for 3D worlds. In China, a draft comprehensive AI law had its first reading, Ant Group open-sourced a voice model that listens while it speaks, and Sand.ai released MAGI-2 video weights. In education, South Korea published three school guides on generative AI, and a new study finds AI lifts scores when students may use it, but not on a closed exam.",
+    "zh": "谷歌表示，攻击者从一个独立的测试环境中复制了两个 Gemini 模型的代码。 昨天早上以来还有：OpenAI 让 ChatGPT 和 Codex 能为三维世界生成音效。中国方面，综合性人工智能法草案完成首次审议，蚂蚁集团开源能边听边说的语音模型，Sand.ai 放出 MAGI-2 视频模型权重。教育方面，韩国发布三份学校生成式 AI 指南；一项新研究显示，允许使用 AI 时成绩会提高，但闭卷考试并没有同样的提升。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-29",
    "href": "2026-12-29/briefing.html",
    "summary": {
