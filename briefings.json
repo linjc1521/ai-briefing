@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2026-12-31",
+   "href": "2026-12-31/briefing.html",
+   "summary": {
+    "en": "The Sydney Morning Herald reports that UNSW and the University of Sydney went ahead with multi-year ChatGPT Edu deals, despite privacy and security concerns at UNSW. Also since yesterday morning: the OpenAI Foundation says it has signed more than $1 billion in grant agreements, Alibaba releases the Qwen-Audio-4 voice models and Qwen-Image-3.5, and China’s top court says an AI system cannot be named as a patent inventor.",
+    "zh": "《悉尼先驱晨报》报道，新南威尔士大学和悉尼大学仍推进了与 OpenAI 的多年期 ChatGPT Edu 合作，尽管新南威尔士大学内部曾对隐私和安全表示担忧。 昨天早上以来还有：OpenAI 基金会称已签署超过 10 亿美元的资助协议；阿里发布 Qwen-Audio-4 语音模型和 Qwen-Image-3.5；中国最高人民法院明确，人工智能系统不能作为专利发明人。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-30",
    "href": "2026-12-30/briefing.html",
    "summary": {

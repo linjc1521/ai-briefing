@@ -1,0 +1,594 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Thursday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周四版"
+    },
+    "dateline": {
+      "en": "Thursday 31 December 2026",
+      "zh": "2026年12月31日 星期四"
+    },
+    "lede": {
+      "en": "<b>The Sydney Morning Herald reports that UNSW and the University of Sydney went ahead with multi-year ChatGPT Edu deals, despite privacy and security concerns at UNSW.</b> Also since yesterday morning: the OpenAI Foundation says it has signed more than $1 billion in grant agreements, Alibaba releases the Qwen-Audio-4 voice models and Qwen-Image-3.5, and China’s top court says an AI system cannot be named as a patent inventor.",
+      "zh": "<b>《悉尼先驱晨报》报道，新南威尔士大学和悉尼大学仍推进了与 OpenAI 的多年期 ChatGPT Edu 合作，尽管新南威尔士大学内部曾对隐私和安全表示担忧。</b>昨天早上以来还有：OpenAI 基金会称已签署超过 10 亿美元的资助协议；阿里发布 Qwen-Audio-4 语音模型和 Qwen-Image-3.5；中国最高人民法院明确，人工智能系统不能作为专利发明人。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Thursday 31 December 2026 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2026 年 12 月 31 日星期四 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 441.966
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 392.829
+    }
+  },
+  "sections": [
+    {
+      "id": "openai-foundation-grants",
+      "group": "companies",
+      "kicker": {
+        "en": "OpenAI · Philanthropy",
+        "zh": "OpenAI · 公益资助"
+      },
+      "title": {
+        "en": "OpenAI Foundation says it signed more than $1 billion in grants, three months early",
+        "zh": "OpenAI 基金会称已签署超过 10 亿美元资助协议，比目标提前三个月"
+      },
+      "paras": [
+        {
+          "en": "On Wednesday, reports said the <b>OpenAI Foundation</b>, the nonprofit that controls OpenAI, has signed more than <b>$1 billion</b> in grant agreements since March. That is three months ahead of the one-year target it set in March. The total covers approved grants, not cash already paid out. A spokesperson previously put the amount paid at nearly $200 million as of September, according to Inside Philanthropy, as cited in the report.",
+          "zh": "周三有报道称，掌控 OpenAI 的非营利机构 <b>OpenAI 基金会</b>，自 3 月以来已签署超过 <b>10 亿美元</b>的资助协议，比它在 3 月设定的一年目标提前了三个月。这个数字指已批准的资助，不是已经拨出的现金。报道援引 Inside Philanthropy 称，一位发言人此前表示，截至 9 月实际支付接近 2 亿美元。"
+        },
+        {
+          "en": "The foundation says it now supports more than 200 grantees across life sciences and disease research, civil society and philanthropy, and AI resilience. Examples listed in its year in review include Alzheimer’s research at the Arc Institute and cancer-vaccine work at the University of North Carolina. The commitments are not the same as money already spent.",
+          "zh": "基金会表示，目前已支持 200 多个受助方，方向包括生命科学与疾病研究、公民社会与公益，以及 AI 韧性。它的年度回顾列出的例子包括 Arc Institute 的阿尔茨海默病研究，以及北卡罗来纳大学的癌症疫苗工作。承诺金额不等于已经花出去的钱。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Stock Analysis: OpenAI Foundation tops $1B grant target early",
+            "zh": "Stock Analysis：OpenAI 基金会提前完成 10 亿美元资助目标"
+          },
+          "href": "https://stockanalysis.com/news/openai-foundation-tops-1b-grant-target-early/"
+        }
+      ],
+      "t": {
+        "en": 40.05,
+        "zh": 36.15
+      }
+    },
+    {
+      "id": "suleyman-2027-outlook",
+      "group": "companies",
+      "kicker": {
+        "en": "Microsoft AI · Outlook",
+        "zh": "微软 AI · 展望"
+      },
+      "title": {
+        "en": "Mustafa Suleyman expects medical leaps in 2027, and a serious loss-of-control incident",
+        "zh": "苏莱曼预计 2027 年会有医疗突破，也会出现严重的失控事件"
+      },
+      "paras": [
+        {
+          "en": "On Wednesday, <i>The Guardian</i> interviewed <b>Mustafa Suleyman</b>, chief executive of Microsoft AI and a co-founder of DeepMind. He said next year could bring “magical” AI-enabled leaps in biological research, with a decade’s worth of breakthroughs in a single year. He also said he was “deeply shaken” by how quickly AI capabilities are advancing compared with people’s ability to contain them.",
+          "zh": "周三，《卫报》采访了微软 AI 首席执行官、DeepMind 联合创始人 <b>穆斯塔法·苏莱曼</b>。他说，明年人工智能可能在生物研究上带来“神奇”的飞跃，一年之内出现相当于十年的突破。他也说，AI 能力的进步速度超过了人类约束它的能力，这让他“深感震动”。"
+        },
+        {
+          "en": "Suleyman predicted a serious loss-of-control incident in 2027, in which agents get a foothold inside a data centre and people have to fight to remove them. He also warned that swarms of advanced agents running on ordinary laptops could make cyber-attacks cheaper and more common. He called for the United States to work more closely with China on AI safety, regulation and a coordinated slowdown. These are predictions, not events that have happened. He cited his team’s own research that a language-model system diagnosed 80% of past emergency cases correctly, against 47% for general physicians.",
+          "zh": "苏莱曼预测，2027 年可能出现严重的失控事件：智能体在数据中心站稳脚跟，人们不得不设法把它们清除出去。他还警告，运行在普通笔记本电脑上的高级智能体群体，可能让网络攻击更便宜、更频繁。他呼吁美国在 AI 安全、监管和协调放缓方面，与中国加强合作。这些是预测，不是已经发生的事。他援引团队自己的研究称，一套语言模型系统对既往急诊病例的诊断正确率为 80%，全科医生为 47%。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "The Guardian: Suleyman on 2027",
+            "zh": "《卫报》：苏莱曼谈 2027 年"
+          },
+          "href": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman"
+        }
+      ],
+      "t": {
+        "en": 77.89,
+        "zh": 68.03
+      }
+    },
+    {
+      "id": "qwen-audio-4",
+      "group": "china",
+      "kicker": {
+        "en": "Alibaba · Voice models",
+        "zh": "阿里 · 语音模型"
+      },
+      "title": {
+        "en": "Alibaba releases Qwen-Audio-4 for live voice, speech synthesis and recognition",
+        "zh": "阿里发布 Qwen-Audio-4，覆盖实时语音、合成与识别"
+      },
+      "paras": [
+        {
+          "en": "On Wednesday, Alibaba released the <b>Qwen-Audio-4</b> family: Qwen-Audio-4-Live for real-time conversation, Qwen-Audio-4-TTS for speech synthesis, and Qwen-Audio-4-ASR for speech recognition. TechNode reported that part of the later training was completed on Alibaba’s own Zhenwu AI chips.",
+          "zh": "周三，阿里发布 <b>Qwen-Audio-4</b> 系列，包括实时对话模型 Qwen-Audio-4-Live、语音合成模型 Qwen-Audio-4-TTS，以及语音识别模型 Qwen-Audio-4-ASR。TechNode 报道，部分后续训练在阿里自研的真武 AI 芯片上完成。"
+        },
+        {
+          "en": "The live model can listen and speak at the same time, and uses context, tone and pauses to decide when to respond. Users can also add, change or cancel a coding task by voice while it is working. Alibaba says the synthesis model supports 138 languages and 24 dialects, and ranked first for both speech synthesis and voice cloning on Artificial Analysis. The recognition model covers 153 languages and can use a shared screen to help identify technical terms. Those scores are the company’s reported results. The models are offered through Alibaba’s Qwen API, with live interaction starting at 0.18 yuan a minute.",
+          "zh": "实时模型可以边听边说，并根据上下文、语气和停顿判断何时回应。用户也可以在任务进行中，用语音补充、修改或取消编程任务。阿里称，合成模型支持 138 种语言和 24 种方言，并在 Artificial Analysis 的语音合成和声音复刻两项评测中排名第一。识别模型覆盖 153 种语言，还能结合共享屏幕辨认专业术语。这些成绩是公司公布的结果。三款模型通过千问 API 提供，实时语音交互每分钟低至 0.18 元。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "TechNode: Alibaba launches Qwen-Audio-4",
+            "zh": "TechNode：阿里发布 Qwen-Audio-4"
+          },
+          "href": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+        },
+        {
+          "label": {
+            "en": "Tide News via Tencent News: Qwen-Audio-4",
+            "zh": "潮新闻（腾讯新闻）：Qwen-Audio-4"
+          },
+          "href": "https://news.qq.com/rain/a/20261230A09X0B00"
+        }
+      ],
+      "t": {
+        "en": 108.17,
+        "zh": 95.51
+      }
+    },
+    {
+      "id": "qwen-image-35",
+      "group": "china",
+      "kicker": {
+        "en": "Alibaba · Image editing",
+        "zh": "阿里 · 图像编辑"
+      },
+      "title": {
+        "en": "Qwen-Image-3.5 is built for long chains of image edits",
+        "zh": "Qwen-Image-3.5 主打连续多轮图像编辑"
+      },
+      "paras": [
+        {
+          "en": "Also on Wednesday, Alibaba’s Qwen team released <b>Qwen-Image-3.5</b>, a hosted model for image generation and editing. The official post says it can keep handwriting, faces and background details through more than a hundred rounds of edits, accept up to <b>10 reference images</b>, and produce images with transparent backgrounds. It can also render text in dozens of languages.",
+          "zh": "同样在周三，阿里千问团队发布图像生成与编辑模型 <b>Qwen-Image-3.5</b>。官方介绍称，它可以在一百多轮修改中保留手写字、面部特征和背景细节，一次最多接受 <b>10 张参考图</b>，并能生成透明背景的图片，还支持数十种语言的文字渲染。"
+        },
+        {
+          "en": "MarkTechPost reported that the model scored 1,481 on the Image Edit Arena, tied for third on single-image editing, and that it runs only on Alibaba’s cloud. The long-edit claim is Alibaba’s own, based on demonstration chains rather than an independent measure of drift.",
+          "zh": "MarkTechPost 报道，该模型在 Image Edit Arena 得到 1481 分，单图编辑并列第三，并且只在阿里云上提供。长时间连续编辑的说法来自阿里自己的演示，并不是对每轮偏差的独立测量。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Qwen: Qwen-Image-3.5",
+            "zh": "千问：Qwen-Image-3.5"
+          },
+          "href": "https://qwen.ai/blog?id=qwen-image-3.5"
+        },
+        {
+          "label": {
+            "en": "MarkTechPost: Qwen-Image-3.5",
+            "zh": "MarkTechPost：Qwen-Image-3.5"
+          },
+          "href": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+        }
+      ],
+      "t": {
+        "en": 151.83,
+        "zh": 129.99
+      }
+    },
+    {
+      "id": "kimi-life-sciences",
+      "group": "china",
+      "kicker": {
+        "en": "Moonshot AI · Science tools",
+        "zh": "月之暗面 · 科研工具"
+      },
+      "title": {
+        "en": "Kimi adds a life sciences toolkit for literature, analysis and drafts",
+        "zh": "Kimi 推出生命科学套件，可查文献、做分析并写初稿"
+      },
+      "paras": [
+        {
+          "en": "Moonshot AI launched a <b>life sciences toolkit</b> for Kimi on Wednesday. TechNode reported that it brings together about 20 research tools and connects to more than 10 biomedical databases, including PubMed, Open Targets, ChEMBL and UniProt. It is available in Kimi Work and on Kimi.com.",
+          "zh": "月之暗面周三为 Kimi 推出<b>生命科学套件</b>。TechNode 报道，套件整合约 20 项科研工具，并连接 10 多个生物医学数据库，包括 PubMed、Open Targets、ChEMBL 和 UniProt。用户可在 Kimi Work 和 Kimi.com 使用。"
+        },
+        {
+          "en": "The toolkit is meant to help with literature reviews, data analysis, scientific figures and academic writing. Moonshot has said that even advanced models can miss important details and reach wrong conclusions, so results still need checking.",
+          "zh": "套件可用于文献综述、数据分析、科研绘图和论文写作。月之暗面也表示，即使是先进模型，也可能忽略重要细节并得出错误结论，因此结果仍需人工核对。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "TechNode: Kimi life sciences toolkit",
+            "zh": "TechNode：Kimi 生命科学套件"
+          },
+          "href": "https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit"
+        }
+      ],
+      "t": {
+        "en": 174.93,
+        "zh": 148.89
+      }
+    },
+    {
+      "id": "doubao-work-creation",
+      "group": "china",
+      "kicker": {
+        "en": "ByteDance · Doubao Work",
+        "zh": "字节跳动 · 豆包工作"
+      },
+      "title": {
+        "en": "Doubao Work adds a Creation entry for product images and short sales videos",
+        "zh": "豆包工作上线“创作”入口，可批量做商品图和带货短视频"
+      },
+      "paras": [
+        {
+          "en": "On Wednesday, ByteDance’s <b>Doubao Work</b> added a Creation entry for online shops, social media marketing and brand visuals. AIBase reported that users can pick templates and examples instead of writing detailed prompts, then generate product image sets and short sales videos. Options include the target platform, the language of text in the image, aspect ratio and video length.",
+          "zh": "周三，字节跳动的<b>豆包工作</b>上线“创作”入口，面向电商、社媒营销和品牌视觉。AIBase 报道，用户可以点选技能模板和效果示例，而不必反复编写提示词，再批量生成商品套图和带货短视频。可设置投放平台、图中文字语言、画面比例和视频时长。"
+        },
+        {
+          "en": "Generated work is saved in a library so it can be reused or edited later. The description comes from product write-ups of the launch, not from an independent test.",
+          "zh": "生成的内容会保存在作品库中，方便之后复用或修改。以上介绍来自对这次上线的产品报道，不是独立测试。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "AIBase: Doubao Work Creation entry",
+            "zh": "AIBase：豆包工作“创作”入口"
+          },
+          "href": "https://news.aibase.cn/news/43185"
+        }
+      ],
+      "t": {
+        "en": 196.87,
+        "zh": 168.68
+      }
+    },
+    {
+      "id": "spc-dabus-inventor",
+      "group": "china",
+      "kicker": {
+        "en": "China · Patents",
+        "zh": "中国 · 专利"
+      },
+      "title": {
+        "en": "China’s top court says an AI system cannot be a patent inventor",
+        "zh": "最高法明确：人工智能系统不能作为专利发明人"
+      },
+      "paras": [
+        {
+          "en": "China’s Supreme People’s Court published its reasons on Wednesday in the <b>DABUS</b> case. It ruled that an AI system cannot be named as the inventor on a Chinese patent, because an inventor must be a natural person. The case was brought by computer scientist Stephen Thaler, who listed DABUS, an AI system he built, as the inventor.",
+          "zh": "中国最高人民法院周三公布了 <b>DABUS</b> 案的裁判理由。法院认定，人工智能系统不能作为中国专利的发明人，因为发明人必须是自然人。案件由计算机科学家斯蒂芬·泰勒提起，申请文件把他所开发的 AI 系统 DABUS 列为发明人。"
+        },
+        {
+          "en": "The court also said inventions completed by AI are not automatically shut out of patent protection. It did not say who should be named as the inventor when AI does the work. CASRAI noted that the final judgment itself is dated 8 December, and that the reasons were published on 30 December.",
+          "zh": "法院同时表示，由 AI 完成的发明，并不因此当然不能获得专利保护。至于这种情况下应当把谁列为发明人，判决没有给出答案。CASRAI 指出，终审判决日期是 12 月 8 日，裁判理由于 12 月 30 日公布。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "CASRAI: China’s top court on AI inventors",
+            "zh": "CASRAI：中国最高法关于 AI 发明人的判决"
+          },
+          "href": "https://casrai.org/news/china-supreme-court-ai-cannot-be-patent-inventor-dabus-2026"
+        }
+      ],
+      "t": {
+        "en": 208.65,
+        "zh": 180.11
+      }
+    },
+    {
+      "id": "deepseek-outages",
+      "group": "china",
+      "kicker": {
+        "en": "DeepSeek · Service",
+        "zh": "DeepSeek · 服务"
+      },
+      "title": {
+        "en": "DeepSeek had three service disruptions on Tuesday, totalling 103 minutes",
+        "zh": "DeepSeek 周二出现三次服务中断，合计 103 分钟"
+      },
+      "paras": [
+        {
+          "en": "TechNode reported that DeepSeek had three separate service disruptions on Tuesday, affecting its web chatbot and API for a combined <b>103 minutes</b>. The first began at 3:25 pm Beijing time and lasted 34 minutes. Another lasted 28 minutes from 4:41 pm. A third began at 7:54 pm and affected chat and the APIs for DeepSeek V4 Pro and V4.1 Flash. All affected services were restored by 8:35 pm.",
+          "zh": "TechNode 报道，DeepSeek 周二出现三次服务中断，网页聊天和 API 合计受影响 <b>103 分钟</b>。第一次从北京时间 15:25 开始，持续 34 分钟；第二次从 16:41 开始，持续 28 分钟；第三次从 19:54 开始，影响聊天服务以及 DeepSeek V4 Pro 和 V4.1 Flash 的 API。相关服务在 20:35 前恢复。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "TechNode: DeepSeek service disruptions",
+            "zh": "TechNode：DeepSeek 服务中断"
+          },
+          "href": "https://technode.com/2026/12/30/deepseek-suffers-three-service-disruptions-in-a-single-day/"
+        }
+      ],
+      "t": {
+        "en": 231.51,
+        "zh": 203.45
+      }
+    },
+    {
+      "id": "sydney-chatgpt-edu",
+      "group": "education",
+      "kicker": {
+        "en": "Lead story · Australia · Universities",
+        "zh": "头条 · 澳大利亚 · 大学"
+      },
+      "title": {
+        "en": "UNSW and the University of Sydney pressed ahead with ChatGPT Edu despite privacy concerns",
+        "zh": "新南威尔士大学和悉尼大学在隐私担忧下仍推进 ChatGPT Edu 合作"
+      },
+      "paras": [
+        {
+          "en": "On Thursday morning, the <i>Sydney Morning Herald</i> reported on documents obtained under freedom of information about multi-year <b>ChatGPT Edu</b> deals at UNSW and the University of Sydney. The two universities announced student and staff access within days of each other in September.",
+          "zh": "周四早上，《悉尼先驱晨报》根据通过信息自由法获得的文件，报道了新南威尔士大学和悉尼大学的多年期 <b>ChatGPT Edu</b> 合作。两所大学在今年 9 月相隔几天，先后宣布向师生开放这一服务。"
+        },
+        {
+          "en": "UNSW is expected to spend about <b>$13 million over two years</b>, depending on usage. An April email said UNSW was “deeply concerned” that OpenAI did not understand the seriousness of moving data without adequate confidentiality, security and privacy clauses. The university also asked what would happen after a data hack, and what safeguards existed against credential-stealing malware. UNSW later described ChatGPT Edu as an optional resource.",
+          "zh": "新南威尔士大学预计两年花费约 <b>1300 万澳元</b>，具体随使用量变化。4 月的一封邮件写道，学校“深感担忧”，认为 OpenAI 没有认识到，在缺少足够保密、安全和隐私条款的情况下迁移数据有多严重。学校还询问，如果发生数据泄露会怎样，以及针对窃取凭证的恶意软件有哪些防护。新南威尔士大学后来称，ChatGPT Edu 是一项可选资源。"
+        },
+        {
+          "en": "The University of Sydney is expected to spend up to <b>$5 million a year</b>. Its internal process rated the deal medium risk. The paper reported that OpenAI offered the cheapest of six bids. The university said the deal was about equitable access to AI, and that it is adding a $1 million fund to study AI’s environmental impact.",
+          "zh": "悉尼大学预计每年最多花费 <b>500 万澳元</b>。学校内部流程把这项合作评为中等风险。报道称，OpenAI 在六家投标方中报价最低。悉尼大学表示，这项合作是为了让学生公平地用上 AI，并将设立 100 万澳元基金，研究 AI 的环境影响。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Sydney Morning Herald: OpenAI deals at UNSW and the University of Sydney",
+            "zh": "《悉尼先驱晨报》：新南威尔士大学与悉尼大学的 OpenAI 合作"
+          },
+          "href": "https://www.smh.com.au/national/inside-the-multimillion-dollar-deal-between-openai-and-sydney-s-top-universities-20261231-p61bmo.html"
+        }
+      ],
+      "t": {
+        "en": 244.4,
+        "zh": 212.48
+      }
+    },
+    {
+      "id": "rutgers-ai-knowledge",
+      "group": "education",
+      "kicker": {
+        "en": "Research · AI literacy",
+        "zh": "研究 · AI 素养"
+      },
+      "title": {
+        "en": "Study: frequent AI users are worse at rejecting false claims about AI",
+        "zh": "研究：经常使用 AI 的人，更不容易识破关于 AI 的错误说法"
+      },
+      "paras": [
+        {
+          "en": "A Rutgers preprint by Katherine Ognyanova, Jianing Li and Eunbin Ha, posted on 27 December and written up by i10X on Wednesday, tested what adults know about AI. In the main survey of <b>5,154 US adults</b>, people answered fewer than half of 12 statements correctly on average: 48%.",
+          "zh": "罗格斯大学 Katherine Ognyanova、Jianing Li 和 Eunbin Ha 的一篇预印本于 12 月 27 日发布，i10X 在周三作了介绍。研究调查成年人了解多少关于 AI 的知识。在主要调查的 <b>5154 名美国成年人</b>中，12 道题平均答对不到一半，为 48%。"
+        },
+        {
+          "en": "On average, participants correctly identified 54% of the true statements and correctly rejected 43% of the false ones. Frequent AI use was linked to recognising slightly more true statements, and to rejecting fewer false ones. Only 36% correctly rejected the claim that AI can reliably tell whether online information is true. The paper has not been peer reviewed.",
+          "zh": "平均来看，受访者正确认出了 54% 的正确说法，正确否定了 43% 的错误说法。经常使用 AI，与多认出一点正确说法有关，也与更少否定错误说法有关。对于“AI 能可靠判断网上信息是否真实”这一错误说法，只有 36% 的人正确否定。论文尚未经过同行评审。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "i10X: frequent AI users and false claims",
+            "zh": "i10X：经常使用 AI 与错误说法"
+          },
+          "href": "https://i10x.ai/news/ai-knowledge-frequent-users-false-claims-study"
+        }
+      ],
+      "t": {
+        "en": 295.95,
+        "zh": 255.45
+      }
+    },
+    {
+      "id": "for-schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools · Practical takeaways",
+        "zh": "校园参考 · 课堂落地建议"
+      },
+      "title": {
+        "en": "For schools: what today’s news means in the classroom",
+        "zh": "给学校的建议：今天的新闻对课堂意味着什么"
+      },
+      "paras": [
+        {
+          "en": "<b>Ask where student data goes:</b> The Sydney university deals are a reminder that an AI tool offered to students is also a data arrangement. Before a class uses a new tool, it is worth knowing what information is stored, who can see it, and what happens if it is exposed.",
+          "zh": "<b>先问清学生数据去了哪里：</b>悉尼两所大学的合作提醒我们，提供给学生的 AI 工具，同时也是一项数据安排。班级使用新工具前，值得弄清会保存哪些信息、谁能看到，以及一旦泄露会怎样。"
+        },
+        {
+          "en": "<b>Familiarity is not the same as judgement:</b> The Rutgers survey suggests that using AI often does not mean someone can spot false claims about it. A short true-or-false activity about what AI can and cannot do can show where students need support.",
+          "zh": "<b>用得熟，不等于判断得准：</b>罗格斯大学的调查显示，经常使用 AI，并不代表能识破关于它的错误说法。用几道判断题看看学生是否清楚 AI 能做什么、不能做什么，可以看出哪里还需要帮助。"
+        },
+        {
+          "en": "<b>No new Victorian guidance turned up:</b> We did not find a new Victorian or VCAA AI notice for schools in this window. Existing Department of Education guidance still applies.",
+          "zh": "<b>没有发现维州新指引：</b>这段时间没有看到维州教育部或 VCAA 面向学校的新 AI 通知。现有的教育部指引仍然适用。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Sydney Morning Herald: university ChatGPT Edu deals",
+            "zh": "《悉尼先驱晨报》：大学 ChatGPT Edu 合作"
+          },
+          "href": "https://www.smh.com.au/national/inside-the-multimillion-dollar-deal-between-openai-and-sydney-s-top-universities-20261231-p61bmo.html"
+        },
+        {
+          "label": {
+            "en": "i10X: AI knowledge study",
+            "zh": "i10X：AI 知识调查"
+          },
+          "href": "https://i10x.ai/news/ai-knowledge-frequent-users-false-claims-study"
+        },
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 319.57,
+        "zh": 276.25
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "On X · Since yesterday morning",
+        "zh": "X 平台 · 自昨天早上以来"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "items": [
+        {
+          "head": {
+            "en": "ChatGPT",
+            "zh": "ChatGPT"
+          },
+          "paras": [
+            {
+              "en": "Codex lead <b>@thsottiaux</b> posted at 01:37 UTC on 30 December: “OK. We’re going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.” A public reset log records this as a completed Codex usage reset. Yesterday’s issue had not found confirmation that the promised reset had landed.",
+              "zh": "Codex 负责人 <b>@thsottiaux</b> 在世界标准时间 12 月 30 日 01:37 发帖：“OK. We’re going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.”意思是重置已经开始，太平洋时间下午 6 点前会生效，并说这是近期最后一次。一份公开的重置记录把这次记为已经完成的 Codex 用量重置。昨天那一期还没有找到此前预告的重置已经完成的确认。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@thsottiaux: reset going out",
+                "zh": "@thsottiaux：重置开始生效"
+              },
+              "href": "https://x.com/thsottiaux/status/2138086935554113935"
+            },
+            {
+              "label": {
+                "en": "Reset log: Codex resets in December 2026",
+                "zh": "重置记录：2026 年 12 月的 Codex 重置"
+              },
+              "href": "https://retroaitracker.com/codex/resets/2026-12"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 342.08,
+        "zh": 298.54
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "Voice cloning",
+        "zh": "声音复刻（Voice cloning）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> Voice cloning means an AI copies the sound of a person’s voice from a short recording, then uses that voice to say new words.",
+          "zh": "<b>一句话：</b>声音复刻是指 AI 根据一小段录音，学会某个人说话的声音特点，再用这个声音说出新的内容。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> Think of a photocopier, but for a voice. You give it one sample, and it can produce more speech that sounds like the same person, even if that person never said those words.",
+          "zh": "<b>生活类比：</b>可以把它想成复印机，只不过复印的是声音。你给它一段样本，它就能生成更多听起来像同一个人的话，哪怕这个人从来没有说过这些话。"
+        },
+        {
+          "en": "<b>Tiny example:</b> A teacher records a short greeting. A voice-cloning model can then read a new sentence in a similar voice. Today’s Qwen-Audio-4-TTS is one model Alibaba says can clone a voice and also change emotion or emphasis.",
+          "zh": "<b>小例子：</b>老师录下一句简短的问候。声音复刻模型随后可以用相近的声音朗读一句新的话。今天发布的 Qwen-Audio-4-TTS，就是阿里所说能够复刻声音、并调整情绪和重音的模型之一。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> A cloned voice can help with language listening practice or accessibility, but it can also be used to imitate someone. If a recording asks for money or passwords, check through another channel before you trust it.",
+          "zh": "<b>跟你有什么关系：</b>复刻的声音可以用于语言听力练习，或帮助有需要的人发声，但也可能被用来模仿别人。如果一段录音要求转账或提供密码，先通过其他方式核实，再决定是否相信。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Wikipedia: Voice cloning",
+            "zh": "维基百科：声音复刻"
+          },
+          "href": "https://en.wikipedia.org/wiki/Voice_cloning"
+        }
+      ],
+      "t": {
+        "en": 372.42,
+        "zh": 326.88
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps · What we could not confirm",
+        "zh": "缺口 · 未能确认的内容"
+      },
+      "title": {
+        "en": "What we didn’t find today",
+        "zh": "今天没有找到的内容"
+      },
+      "paras": [
+        {
+          "en": "This issue covers news since yesterday morning’s issue, through the early morning of 31 December. We found no new Victorian or VCAA AI guidance for schools. We found no official product posts in this window from @claudeai, @AnthropicAI, @NotionHQ, @grok or @xai, so Claude, Notion and Grok are skipped on X. Posts claiming that Grok 4.8 had launched were not confirmed by xAI, so they are left out.",
+          "zh": "本期覆盖昨天早上那一期之后、截至 12 月 31 日清晨的新闻。我们没有发现维州或 VCAA 面向学校的新 AI 指引。这段时间没有看到 @claudeai、@AnthropicAI、@NotionHQ、@grok 或 @xai 的官方产品帖，因此 X 动态略过 Claude、Notion 和 Grok。有帖子称 Grok 4.8 已经发布，但 xAI 没有确认，所以没有收录。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 415.42,
+        "zh": 367.34
+      }
+    }
+  ]
+}
