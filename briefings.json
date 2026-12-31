@@ -1,6 +1,15 @@
 {
  "briefings": [
   {
+   "date": "2027-01-01",
+   "href": "2027-01-01/briefing.html",
+   "summary": {
+    "en": "OpenAI’s Codex lead Tibo Sottiaux says a bug in the Codex app uploaded local code changes even when analytics was turned off, and that OpenAI has disabled the feature. Also since yesterday morning: Claude users file a proposed class action over the hidden Umber Finch check, Gemini 3.8 Flash and 3.6 Flash API prices double as launch discounts end, Musk says a Grok 5 beta is open to select users, and a test shows an AI detector’s verdict flipping after a one-word change.",
+    "zh": "OpenAI 的 Codex 负责人 Tibo Sottiaux 承认，Codex 应用存在缺陷，即使关闭了分析，也会上传本地代码改动，并表示 OpenAI 已禁用该功能。 昨天早上以来还有：Claude 用户就隐藏的 Umber Finch 检查提起拟议集体诉讼；Gemini 3.8 Flash 和 3.6 Flash API 的优惠结束，价格翻倍；马斯克称 Grok 5 beta 已向少数用户开放；一次测试显示，只改一个词，AI 检测工具的结论就会反转。"
+   },
+   "audio": true
+  },
+  {
    "date": "2026-12-31",
    "href": "2026-12-31/briefing.html",
    "summary": {

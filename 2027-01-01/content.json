@@ -1,0 +1,780 @@
+{
+  "meta": {
+    "storage": "brief",
+    "brand": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "title": {
+      "en": "JCAI Daily",
+      "zh": "JCAI Daily"
+    },
+    "eyebrow": {
+      "en": "Curated by JCAI Studio · Friday edition",
+      "zh": "由 JCAI Studio 精选整理 · 周五版"
+    },
+    "dateline": {
+      "en": "Friday 1 January 2027",
+      "zh": "2027年1月1日 星期五"
+    },
+    "lede": {
+      "en": "<b>OpenAI’s Codex lead Tibo Sottiaux says a bug in the Codex app uploaded local code changes even when analytics was turned off, and that OpenAI has disabled the feature.</b> Also since yesterday morning: Claude users file a proposed class action over the hidden Umber Finch check, Gemini 3.8 Flash and 3.6 Flash API prices double as launch discounts end, Musk says a Grok 5 beta is open to select users, and a test shows an AI detector’s verdict flipping after a one-word change.",
+      "zh": "<b>OpenAI 的 Codex 负责人 Tibo Sottiaux 承认，Codex 应用存在缺陷，即使关闭了分析，也会上传本地代码改动，并表示 OpenAI 已禁用该功能。</b>昨天早上以来还有：Claude 用户就隐藏的 Umber Finch 检查提起拟议集体诉讼；Gemini 3.8 Flash 和 3.6 Flash API 的优惠结束，价格翻倍；马斯克称 Grok 5 beta 已向少数用户开放；一次测试显示，只改一个词，AI 检测工具的结论就会反转。"
+    },
+    "footer": [
+      {
+        "en": "JCAI Daily · Friday 1 January 2027 · Curated by JCAI Studio",
+        "zh": "JCAI Daily · 2027 年 1 月 1 日星期五 · 由 JCAI Studio 精选整理"
+      },
+      {
+        "en": "Audio narration: Microsoft neural voices (edge-tts), made for this page, with a radio mix.",
+        "zh": "语音播报：微软神经网络语音（edge-tts），为本页生成，并配有电台混音。"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "All briefings",
+          "zh": "全部简报"
+        },
+        "href": "../"
+      }
+    ]
+  },
+  "audio": {
+    "en": {
+      "src": "audio/radio-en.mp3",
+      "dur": 507.324
+    },
+    "zh": {
+      "src": "audio/radio-zh.mp3",
+      "dur": 322.926
+    }
+  },
+  "sections": [
+    {
+      "id": "codex-desktop-git-diffs",
+      "group": "companies",
+      "kicker": {
+        "en": "Lead story · OpenAI · Codex privacy",
+        "zh": "头条 · OpenAI · Codex 隐私"
+      },
+      "title": {
+        "en": "OpenAI says a Codex app bug uploaded local code changes even when analytics was off",
+        "zh": "OpenAI 承认 Codex 应用存在缺陷：即使关闭分析，也会上传本地代码改动"
+      },
+      "paras": [
+        {
+          "en": "A bug report filed on GitHub on 31 December (UTC) said the <b>Codex app</b>, part of the ChatGPT desktop app, sent raw Git diffs from a local workspace to OpenAI’s analytics service even after analytics was disabled locally and model training was turned off in the account. The report said the uploads could include files that were already changed or untracked before the task, including credential-shaped test strings.",
+          "zh": "12 月 31 日（世界标准时间），GitHub 上的一份缺陷报告称，ChatGPT 桌面版中的 <b>Codex 应用</b>，即使在本地关闭了分析、并在账户中关闭了模型训练，仍会把本地工作区的原始 Git 改动记录（diff）发送到 OpenAI 的分析服务。报告称，上传内容可能包括任务开始前就已修改或尚未纳入版本管理的文件，其中有测试用的、形似密钥的字符串。"
+        },
+        {
+          "en": "Early on Friday, Sydney time, Codex lead <b>Tibo Sottiaux</b> replied on X. He said that if training is turned off in Codex, OpenAI does not use that data to train its models, that this is enforced on the server, and that it was respected here. He said a bug shipped in the Codex app in June caused it to send local code changes after a turn even when analytics was off, because the code handling Git diffs took a different path and missed the relevant checks. He said the data “reaches the servers, after which it goes unused”, and called it “a pretty unfortunate mistake”.",
+          "zh": "悉尼时间周五清晨，Codex 负责人 <b>Tibo Sottiaux</b> 在 X 上回应。他说，如果在 Codex 中关闭了训练，OpenAI 不会用这些数据训练模型，这一点由服务器端强制执行，这次也得到了遵守。他表示，Codex 应用在 6 月上线时带入了一个缺陷，导致即使关闭了分析，应用仍会在一轮对话后发送本地代码改动，原因是处理 Git diff 的代码走了另一条路径，漏掉了相关检查。他说这些数据“到达服务器后并未被使用”，并称之为“一个相当不幸的错误”。"
+        },
+        {
+          "en": "Sottiaux said OpenAI has disabled the feature and deployed a server-side change to discard these events, and is refactoring how the settings are handled so individual features cannot bypass them. He said OpenAI will audit for anything else it missed and publish the list of analytics intended to be collected when the setting is on. In a follow-up he said the data was “stored without processing”, that deletion of the unintentionally collected data was under way and would be completed “today”, and that because the data and information about it will not be kept, OpenAI will not be able to tell affected users what was collected from their machines.",
+          "zh": "Sottiaux 表示，OpenAI 已禁用这项功能，并在服务器端部署了改动来丢弃这些事件；团队也在重构这些设置的处理方式，避免单个功能再次绕过检查。他说接下来会做审计，查看是否还有遗漏，并公布在该设置开启时计划收集的分析项目清单。他在后续回复中说，这些数据“只是存储，没有经过处理”，误传到服务器的数据正在删除中，并会在“今天”完成；由于这些数据及其相关信息都不会保留，OpenAI 无法告诉受影响的用户，他们的电脑上有哪些信息被收集。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Tibo Sottiaux on X: Codex Git diff analytics bug",
+            "zh": "Tibo Sottiaux（X）：Codex Git diff 分析缺陷"
+          },
+          "href": "https://x.com/thsottiaux/status/2138705110570336332"
+        },
+        {
+          "label": {
+            "en": "Tibo Sottiaux on X: follow-up on deletion",
+            "zh": "Tibo Sottiaux（X）：关于删除数据的后续回复"
+          },
+          "href": "https://x.com/thsottiaux/status/2138708920264990785"
+        },
+        {
+          "label": {
+            "en": "GitHub: openai/codex issue #71902",
+            "zh": "GitHub：openai/codex 问题 #71902"
+          },
+          "href": "https://github.com/openai/codex/issues/71902"
+        }
+      ],
+      "t": {
+        "en": 3.71,
+        "zh": 3.7
+      }
+    },
+    {
+      "id": "anthropic-umber-finch-lawsuit-sift",
+      "group": "companies",
+      "kicker": {
+        "en": "Anthropic · Claude Desktop privacy",
+        "zh": "Anthropic · Claude Desktop 隐私"
+      },
+      "title": {
+        "en": "Claude users sue Anthropic over the hidden Umber Finch check, as researchers report data sent to Sift",
+        "zh": "Claude 用户就隐藏的 Umber Finch 检查起诉 Anthropic，研究人员同时披露数据曾发送给 Sift"
+      },
+      "paras": [
+        {
+          "en": "Tom’s Hardware reported on 31 December that two Claude users, represented by Hall Attorneys and Cutter Law, filed a proposed class action against Anthropic on 30 December in the Northern District of California. The suit concerns <b>Umber Finch</b>, the hidden device check in Claude Desktop covered in earlier issues. It seeks restitution for affected users. The complaint’s claims are allegations, not findings.",
+          "zh": "Tom’s Hardware 12 月 31 日报道，两名 Claude 用户在 Hall Attorneys 和 Cutter Law 代理下，于 12 月 30 日在加州北区法院对 Anthropic 提起拟议集体诉讼。诉讼涉及前几期报道过的 Claude Desktop 隐藏设备检查 <b>Umber Finch</b>，要求为受影响用户争取赔偿。起诉书中的说法属于指控，并非法院认定的事实。"
+        },
+        {
+          "en": "Anthropic has described Umber Finch as a fraud-prevention test that ran on fewer than 10% of Claude accounts from 15 to 27 December, and has said the code was broader than the test required. The proposed classes cover Free, Pro, Max and Ultra accounts checked between those dates.",
+          "zh": "Anthropic 此前称，Umber Finch 是一项防欺诈测试，12 月 15 日至 27 日期间在不到 10% 的 Claude 账户上运行，并承认相关代码的范围超出了测试所需。拟议的集体涵盖这段时间内被检查的 Free、Pro、Max 和 Ultra 账户。"
+        },
+        {
+          "en": "Separately, Tom’s Hardware reported on 31 December that AI research scientist David Bellamy found Claude Desktop on macOS had sent data including plaintext chat titles, chat URLs and device fingerprints to <b>Sift</b>, a third-party fraud-prevention service on Anthropic’s subprocessor list, through a subdomain that disguised where the data went. A further audit found the same setup on Windows, no exemption for enterprise customers, and that a recent update stopped sharing chat titles with Sift. The report said that change came before the Umber Finch controversy, and that Anthropic had not commented on the cloaking.",
+          "zh": "另外，Tom’s Hardware 12 月 31 日报道，AI 研究科学家 David Bellamy 发现，macOS 版 Claude Desktop 曾把明文聊天标题、聊天链接和设备指纹等数据，通过一个隐藏真实去向的子域名，发送给第三方防欺诈服务 <b>Sift</b>。Sift 列在 Anthropic 的分包商名单上。另一项审计发现 Windows 版也有同样设置，企业客户也不例外；最近一次更新后，聊天标题已不再发送给 Sift。报道称，这一改动早于 Umber Finch 争议，Anthropic 尚未就这种隐藏数据去向的做法置评。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Tom’s Hardware: Claude users sue Anthropic over Umber Finch",
+            "zh": "Tom’s Hardware：Claude 用户就 Umber Finch 起诉 Anthropic"
+          },
+          "href": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+        },
+        {
+          "label": {
+            "en": "Tom’s Hardware: Claude Desktop and Sift",
+            "zh": "Tom’s Hardware：Claude Desktop 与 Sift"
+          },
+          "href": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+        }
+      ],
+      "t": {
+        "en": 93.61,
+        "zh": 73.3
+      }
+    },
+    {
+      "id": "gemini-flash-price-doubles",
+      "group": "companies",
+      "kicker": {
+        "en": "Google · API pricing",
+        "zh": "谷歌 · API 价格"
+      },
+      "title": {
+        "en": "Gemini 3.8 Flash and 3.6 Flash API prices double from 1 January as launch discounts end",
+        "zh": "Gemini 3.8 Flash 和 3.6 Flash API 优惠结束，1 月 1 日起价格翻倍"
+      },
+      "paras": [
+        {
+          "en": "From <b>1 January 2027</b>, the introductory prices for Google’s <b>Gemini 3.8 Flash</b> and <b>Gemini 3.6 Flash</b> end. Google’s pricing page lists the paid standard tier for Gemini 3.8 Flash at $0.75 per million input tokens through 31 December 2026 and <b>$1.50 from 1 January 2027</b>. Output, including thinking tokens, goes from $3.75 to <b>$7.50</b>. IT之家 reported on 31 December that this was not a sudden increase: the pricing page said from launch that standard prices would return on this date.",
+          "zh": "从 <b>2027 年 1 月 1 日</b>起，谷歌 <b>Gemini 3.8 Flash</b> 和 <b>Gemini 3.6 Flash</b> 的优惠价结束。谷歌定价页面显示，Gemini 3.8 Flash 付费标准档的输入价格，在 2026 年 12 月 31 日前为每百万词元 0.75 美元，<b>2027 年 1 月 1 日起为 1.50 美元</b>；含思考词元在内的输出价格从 3.75 美元升至 <b>7.50 美元</b>。IT之家 12 月 31 日报道，这并不是突然涨价，定价页面从模型上线时就写明这一天恢复标准价。"
+        },
+        {
+          "en": "IT之家 said context caching, batch pricing and the Flex and Priority tiers rise as well, and that the speech model Gemini 3.8 Flash TTS also doubles, while the Flash-Lite series was not listed for the same change. Developers who built tools on the discounted rates will pay more from today.",
+          "zh": "IT之家称，上下文缓存、批量调用价格以及 Flex 和 Priority 档位同步上调，语音模型 Gemini 3.8 Flash TTS 的价格也翻倍，而 Flash-Lite 系列暂未列出同样的调整。基于优惠价开发工具的开发者，从今天起要支付更高的费用。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Google: Gemini Developer API pricing",
+            "zh": "谷歌：Gemini Developer API 定价"
+          },
+          "href": "https://ai.google.dev/gemini-api/docs/pricing"
+        },
+        {
+          "label": {
+            "en": "IT之家: Gemini Flash prices double from 1 January",
+            "zh": "IT之家：Gemini Flash 1 月 1 日起价格翻倍"
+          },
+          "href": "https://www.ithome.com/1/050/618.htm"
+        }
+      ],
+      "t": {
+        "en": 132.23,
+        "zh": 103.57
+      }
+    },
+    {
+      "id": "grok-5-limited-beta",
+      "group": "companies",
+      "kicker": {
+        "en": "xAI · Grok",
+        "zh": "xAI · Grok"
+      },
+      "title": {
+        "en": "Musk says a limited beta of a model he calls Grok 5 is open to select users",
+        "zh": "马斯克称，他称为 Grok 5 的模型已向少数用户开放 beta"
+      },
+      "paras": [
+        {
+          "en": "At 01:01 UTC on 31 December (12:01 pm Sydney time), <b>Elon Musk</b> posted that a new Grok model “is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks”. He wrote: “Makes sense to call it Grok 5.” He said usage of the <b>Grok 5 beta</b> had been opened to “a select number of users” for feedback on rough edges.",
+          "zh": "世界标准时间 12 月 31 日 01:01（悉尼时间中午 12:01），<b>埃隆·马斯克</b>发帖称，新的 Grok 模型“在一些真实的特斯拉和 SpaceX 工程基准上，已经超过所有公开发布的前沿模型”。他写道：“叫它 Grok 5 是合理的。”他还说，<b>Grok 5 beta</b> 已向“少数用户”开放，以收集对仍需改进之处的反馈。"
+        },
+        {
+          "en": "Earlier issues noted Musk’s plan to release a 1.8-trillion-parameter model as Grok 4.8. Times of AI noted that Musk’s post does not say whether Grok 5 is that model, and that no benchmark results, beta user numbers, pricing or date for wider availability were given. The performance claim comes from Musk and has not been independently evaluated.",
+          "zh": "前几期曾提到，马斯克计划把一个 1.8 万亿参数的模型作为 Grok 4.8 发布。Times of AI 指出，马斯克的帖子没有说明 Grok 5 是否就是那个模型，也没有给出基准测试结果、beta 用户数量、价格或更大范围开放的日期。性能说法来自马斯克本人，尚未经过独立评估。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Elon Musk on X: Grok 5 beta",
+            "zh": "埃隆·马斯克（X）：Grok 5 beta"
+          },
+          "href": "https://x.com/elonmusk/status/2138440381725319215"
+        },
+        {
+          "label": {
+            "en": "Times of AI: Musk says Grok 5 beta opens to select users",
+            "zh": "Times of AI：马斯克称 Grok 5 beta 向少数用户开放"
+          },
+          "href": "https://timesof.ai/2026/12/xai-opens-grok-5-beta-to-select-users"
+        }
+      ],
+      "t": {
+        "en": 156.45,
+        "zh": 121.39
+      }
+    },
+    {
+      "id": "axiom-drivingbench",
+      "group": "companies",
+      "kicker": {
+        "en": "Research · General-purpose models",
+        "zh": "研究 · 通用模型"
+      },
+      "title": {
+        "en": "Axios: GPT-6 Astra and Gemini 4 Carbon drove real cars around parking-lot courses, very slowly",
+        "zh": "Axios：GPT-6 Astra 和 Gemini 4 Carbon 驾驶真车完成停车场路线，但速度很慢"
+      },
+      "paras": [
+        {
+          "en": "Axios reported on 30 December that researchers at the startup <b>Axiom Math</b> tested whether general-purpose AI models could drive a real car without specific driving training. The team connected frontier models to cameras from a Comma AI kit, and let them send steering, speed and braking commands. On closed courses marked with orange cones in a parking lot, <b>GPT-6 Astra</b> and <b>Gemini 4 Carbon</b> got perfect scores on separate tests.",
+          "zh": "Axios 12 月 30 日报道，初创公司 <b>Axiom Math</b> 的研究人员测试了通用 AI 模型能否在没有专门驾驶训练的情况下驾驶真车。团队把前沿模型接到 Comma AI 套件的摄像头上，让模型发出转向、速度和刹车指令。在停车场里用橙色锥桶布置的封闭路线上，<b>GPT-6 Astra</b> 和 <b>Gemini 4 Carbon</b> 分别在不同测试中拿到满分。"
+        },
+        {
+          "en": "The models were slow. Gemini 4 Carbon took between 26 and 49 minutes on courses a person finished in about three minutes, and the models often stopped to think. Axios said nobody is suggesting they are ready for public roads. This story was published before yesterday’s issue but was not covered there.",
+          "zh": "这些模型速度很慢。人类大约三分钟就能完成的路线，Gemini 4 Carbon 用了 26 到 49 分钟，而且模型常常停下来思考。Axios 表示，没有人认为它们已经可以上公共道路。这篇报道在昨天那一期之前发布，但当时没有收录。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Axios: AI models are teaching themselves to drive real cars",
+            "zh": "Axios：AI 模型正在自己学会驾驶真车"
+          },
+          "href": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test"
+        }
+      ],
+      "t": {
+        "en": 181.02,
+        "zh": 138.01
+      }
+    },
+    {
+      "id": "china-telecom-xing41-flash",
+      "group": "china",
+      "kicker": {
+        "en": "China Telecom · Open weights",
+        "zh": "中国电信 · 开放权重"
+      },
+      "title": {
+        "en": "China Telecom open-sources Xing4.1-Flash, a 285B coding and agent model trained on Ascend chips",
+        "zh": "中国电信开源 Xing4.1-Flash：在昇腾芯片上训练的 2850 亿参数编程与智能体模型"
+      },
+      "paras": [
+        {
+          "en": "IT之家 reported on 31 December that China Telecom’s AI company had open-sourced <b>Xing4.1-Flash</b> the day before. The Hugging Face model card describes it as an upgraded Xing 4 model for coding and long, complex agent tasks. It is a mixture-of-experts model with <b>285 billion total parameters</b> and 17 billion active per token, and it supports a context of one million tokens. The weights are under the Apache 2.0 licence.",
+          "zh": "IT之家 12 月 31 日报道，中国电信旗下的人工智能公司在前一天开源了 <b>Xing4.1-Flash</b>。Hugging Face 上的模型卡称，它是星辰 Xing 4 系列面向编程和长时间复杂智能体任务的升级版本。这是一个混合专家模型，<b>总参数 2850 亿</b>，每个词元激活 170 亿，支持 100 万词元上下文。权重采用 Apache 2.0 许可。"
+        },
+        {
+          "en": "China Telecom says it trained the model on <b>8,192 Ascend 910C chips</b> using the MindSpore framework, and designed it around the strengths and limits of those chips rather than simply moving an existing model onto them. The company says the model works with agent tools including Codex, OpenCode and Claude Code. Its benchmark comparisons are the company’s own.",
+          "zh": "中国电信称，模型使用 <b>8192 张昇腾 910C 芯片</b>和 MindSpore 框架训练，并围绕这些芯片的优势和限制从头设计，而不是把现有模型简单迁移过去。公司表示，模型可配合 Codex、OpenCode、Claude Code 等智能体工具使用。相关基准对比是公司自己公布的结果。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IT之家: China Telecom open-sources Xing4.1-Flash",
+            "zh": "IT之家：中国电信开源 Xing4.1-Flash"
+          },
+          "href": "https://www.ithome.com/1/050/221.htm"
+        },
+        {
+          "label": {
+            "en": "Hugging Face: Xing4.1-Flash model card",
+            "zh": "Hugging Face：Xing4.1-Flash 模型卡"
+          },
+          "href": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+        }
+      ],
+      "t": {
+        "en": 207.87,
+        "zh": 156.47
+      }
+    },
+    {
+      "id": "huawei-atlas-650e-deepseek",
+      "group": "china",
+      "kicker": {
+        "en": "Huawei · Ascend inference",
+        "zh": "华为 · 昇腾推理"
+      },
+      "title": {
+        "en": "Huawei says Atlas 650E passed 5,000 tokens per second per chip decoding DeepSeek-V4.1-Flash",
+        "zh": "华为称 Atlas 650E 运行 DeepSeek-V4.1-Flash，单卡解码突破每秒 5000 词元"
+      },
+      "paras": [
+        {
+          "en": "IT之家 reported on 31 December that Huawei’s computing business said its <b>Atlas 650E</b> had been tuned to run <b>DeepSeek-V4.1-Flash</b>. In a 128K-context test, Huawei said decode throughput per chip passed <b>5,000 tokens per second</b>, with an average per-token delay as low as 8.1 milliseconds.",
+          "zh": "IT之家 12 月 31 日报道，华为计算业务表示，<b>Atlas 650E</b> 已完成对 <b>DeepSeek-V4.1-Flash</b> 的部署和推理优化。在 128K 上下文测试中，华为称单卡解码吞吐突破 <b>每秒 5000 词元</b>，平均每个词元的时延低至 8.1 毫秒。"
+        },
+        {
+          "en": "Huawei said the 128K decode throughput was 61.7% higher than in its previous test version, and that one server with eight chips can run the full model with context of up to one million tokens. Huawei noted that the tests used a simulated expert workload and a set speculative-decoding setting, so real-world performance will vary. The results are Huawei’s own.",
+          "zh": "华为称，128K 场景下的解码吞吐比上一测试版本提升 61.7%，开启相关卸载和共享后，单机 8 卡即可运行完整模型，最高支持 100 万词元上下文。华为同时说明，测试使用了模拟的专家负载和指定的投机解码设置，实际业务性能会有所不同。这些结果是华为自行公布的。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IT之家: Huawei Atlas 650E and DeepSeek-V4.1-Flash",
+            "zh": "IT之家：华为 Atlas 650E 与 DeepSeek-V4.1-Flash"
+          },
+          "href": "https://www.ithome.com/1/050/668.htm"
+        }
+      ],
+      "t": {
+        "en": 241.4,
+        "zh": 173.03
+      }
+    },
+    {
+      "id": "tencent-new-year-letter",
+      "group": "china",
+      "kicker": {
+        "en": "Tencent · Strategy",
+        "zh": "腾讯 · 战略"
+      },
+      "title": {
+        "en": "Tencent’s New Year staff letter sets three AI directions for 2027",
+        "zh": "腾讯新年全员信提出 2027 年三个 AI 方向"
+      },
+      "paras": [
+        {
+          "en": "On 31 December, Tencent’s executive office published its New Year letter to staff, 观察者网 reported via Phoenix News. It set three AI directions for 2027: firmly develop new AI businesses; put every core business at the front of the AI revolution and start “a new round of entrepreneurship”; and bring teams together in joint operations.",
+          "zh": "据观察者网报道（凤凰网转载），腾讯总办 12 月 31 日发布新年全员信，为 2027 年的 AI 战略提出三个方向：坚定发展 AI 新业务；让所有核心业务站在 AI 革命最前线，开启“新一轮创业”；以联合作战凝聚整体优势。"
+        },
+        {
+          "en": "The letter said: “We develop AI not to build another AI company inside Tencent, but to make the whole of Tencent a more creative company in the AI era.” It said Tencent’s Hy models had entered the top tier in China, with token usage above 100 trillion a day, and that WorkBuddy had become the top AI office product for businesses. It also asked managers to break down organisational barriers and cut unnecessary layers.",
+          "zh": "信中写道：“我们发展 AI，不是为了在腾讯内部再造一家 AI 公司，而是为了让整个腾讯成为 AI 时代更具创造力的公司。”信中称，腾讯 Hy 模型已进入国内第一梯队，每天的词元调用量超过 100 万亿；WorkBuddy 成为面向企业的 AI 办公产品第一。全员信还要求管理团队打破组织壁垒，减少不必要的层级。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Phoenix News / 观察者网: Tencent New Year letter",
+            "zh": "凤凰网（观察者网）：腾讯新年全员信"
+          },
+          "href": "https://news.ifeng.com/c/8zIyn4ilLBq"
+        }
+      ],
+      "t": {
+        "en": 260.59,
+        "zh": 185.44
+      }
+    },
+    {
+      "id": "ant-llada-air-preview",
+      "group": "china",
+      "kicker": {
+        "en": "Ant Group · Open weights",
+        "zh": "蚂蚁集团 · 开放权重"
+      },
+      "title": {
+        "en": "Ant Group’s inclusionAI releases LLaDA3.0-Air-Preview, a vision-language model that drafts tokens in parallel",
+        "zh": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview，可并行草拟词元的视觉语言模型"
+      },
+      "paras": [
+        {
+          "en": "Ant Group’s <b>inclusionAI</b> has published <b>LLaDA3.0-Air-Preview</b> on Hugging Face under the MIT licence. The repository was created on 30 December (UTC). The model card describes a vision-language model with more than 100 billion parameters, built on Ling-3.2-Air, a mixture-of-experts model with 124 billion total parameters and about 5.5 billion active.",
+          "zh": "蚂蚁集团旗下 <b>inclusionAI</b> 在 Hugging Face 发布了 <b>LLaDA3.0-Air-Preview</b>，采用 MIT 许可，仓库创建于 12 月 30 日（世界标准时间）。模型卡称，这是一个参数量超过 1000 亿的视觉语言模型，建立在 Ling-3.2-Air 之上；后者是总参数 1240 亿、激活约 55 亿的混合专家模型。"
+        },
+        {
+          "en": "Its “self-speculative” decoding uses block diffusion to draft several tokens in parallel, then checks them in one ordinary left-to-right pass, with no separate draft model. inclusionAI says this gave end-to-end speed-ups of 3.27 times on general tasks compared with ordinary decoding on the same model. It is a preview release, and the figures are the developer’s own. It is a different model from LLaDA3.0-Live, the voice model covered on 30 December.",
+          "zh": "它的“自投机”解码先用块扩散并行草拟多个词元，再用一次普通的从左到右生成来核对，不需要单独的草稿模型。inclusionAI 称，与同一模型的普通解码相比，这在通用任务上带来了 3.27 倍的端到端加速。这是预览版，数据为开发者自行公布。它与 12 月 30 日那一期介绍的语音模型 LLaDA3.0-Live 不是同一个模型。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Hugging Face: LLaDA3.0-Air-Preview model card",
+            "zh": "Hugging Face：LLaDA3.0-Air-Preview 模型卡"
+          },
+          "href": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+        }
+      ],
+      "t": {
+        "en": 285.1,
+        "zh": 195.01
+      }
+    },
+    {
+      "id": "pangram-detector-flips",
+      "group": "education",
+      "kicker": {
+        "en": "Education · AI detection",
+        "zh": "教育 · AI 检测"
+      },
+      "title": {
+        "en": "Changing one word flipped an AI detector’s verdict from “100% AI” to “100% human”",
+        "zh": "只改一个词，AI 检测工具的结论就从“100% AI 生成”变成“100% 人类撰写”"
+      },
+      "paras": [
+        {
+          "en": "On 31 December, The Decoder reported a test of <b>Pangram</b>, an AI text detector, run by the X account “alice”. Pangram rated a post as <b>100% AI-generated</b>. When the word “Claude”, which appeared twice, was replaced with “Chrome”, the same post was rated <b>100% human</b>. Swapping in “ChatGPT” made it AI-generated again.",
+          "zh": "12 月 31 日，The Decoder 报道了 X 账号“alice”对 AI 文本检测工具 <b>Pangram</b> 做的一次测试。Pangram 把一篇帖子判定为 <b>100% 由 AI 生成</b>。把帖中出现两次的“Claude”换成“Chrome”后，同一篇帖子被判定为 <b>100% 人类撰写</b>。换成“ChatGPT”，结果又变回 AI 生成。"
+        },
+        {
+          "en": "Other small edits also flipped the verdict, including changing “fingerprinting” to “tracking”, changing “developer” to “user”, and even deleting a comma. The test followed replies that used Pangram screenshots to claim an apology post by Anthropic’s Addy Osmani was AI-written. Osmani said the text was human-written and reviewed. Pangram chief executive Max Spero said the team was working on improvements.",
+          "zh": "其他小改动也会让结论反转，比如把“fingerprinting”换成“tracking”，把“developer”换成“user”，甚至只删掉一个逗号。这次测试的起因是，有人用 Pangram 截图，称 Anthropic 员工 Addy Osmani 的一篇致歉帖是 AI 写的。Osmani 表示，文字由人类撰写并经过审校。Pangram 首席执行官 Max Spero 表示团队正在改进。"
+        },
+        {
+          "en": "The Decoder argued that where the stakes are higher, such as academic and legal settings, a verdict that can turn on a comma should carry little weight, and that such tools belong there at most as a supplement to other methods. On 30 December, Marc Watkins of the University of Mississippi argued in The Chronicle of Higher Education that a classifier like Pangram “should never be used as definitive proof of AI use by a student”.",
+          "zh": "The Decoder 认为，在学术和法律等后果更严重的场合，一个可能因为一个逗号就改变的结论，不应有太大分量，这类工具最多只能作为其他方法的补充。12 月 30 日，密西西比大学的 Marc Watkins 在《高等教育纪事报》撰文指出，像 Pangram 这样的分类工具“绝不应该被用作学生使用了 AI 的确凿证据”。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "The Decoder: Changing one word flips Pangram’s verdict",
+            "zh": "The Decoder：只改一个词，Pangram 的结论就反转"
+          },
+          "href": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+        },
+        {
+          "label": {
+            "en": "The Chronicle of Higher Education: Pangram Won’t Save Us",
+            "zh": "《高等教育纪事报》：Pangram 救不了我们"
+          },
+          "href": "https://www.chronicle.com/article/pangram-wont-save-us"
+        }
+      ],
+      "t": {
+        "en": 305.33,
+        "zh": 202.83
+      }
+    },
+    {
+      "id": "ap-cambodia-scam-compound",
+      "group": "education",
+      "kicker": {
+        "en": "AI misuse · Digital literacy",
+        "zh": "AI 滥用 · 数字素养"
+      },
+      "title": {
+        "en": "AP and FRONTLINE: files from a Cambodia scam compound show ChatGPT and Gemini used to target victims",
+        "zh": "美联社与 FRONTLINE：柬埔寨诈骗园区的电脑文件显示，ChatGPT 和 Gemini 被用来锁定受害者"
+      },
+      "paras": [
+        {
+          "en": "An Associated Press and FRONTLINE investigation, republished by Newsday and updated on 31 December, examined a computer drive taken by a man who fled a scam compound in Cambodia. The drive held more than 250,000 files. The man, identified only by his family name, Cheng, said he had been forced to work there.",
+          "zh": "美联社与 FRONTLINE 的一项调查由 Newsday 转载，并于 12 月 31 日更新。调查分析了一名男子逃离柬埔寨诈骗园区时带走的电脑硬盘，其中有超过 25 万个文件。这名男子只透露姓氏为 Cheng，他说自己是被迫在那里工作的。"
+        },
+        {
+          "en": "According to the investigation, Cheng asked <b>ChatGPT</b> which groups were most likely to fall victim to scams, then fed the “high-risk” profiles it listed into <b>Google’s Gemini</b>, which produced targeting strategies, keyword lists and message scripts. A Google spokesperson said it was difficult to evaluate the outputs because the prompt was framed as market research, and that Gemini’s terms prohibit using it for scams. OpenAI said it regularly disrupts activity linked to scam compounds.",
+          "zh": "调查称，Cheng 曾询问 <b>ChatGPT</b> 哪些群体最容易成为诈骗目标，然后把 ChatGPT 列出的“高风险”人群特征输入 <b>谷歌 Gemini</b>，后者给出了锁定目标的策略、关键词清单和私信话术。谷歌发言人表示，由于提问被包装成市场调研，很难评估这些输出是否违规，并称 Gemini 的使用条款禁止将其用于诈骗。OpenAI 表示，公司经常打击与诈骗园区有关的活动。"
+        },
+        {
+          "en": "The story is a reminder that general chatbots can be misused, and that requests framed as ordinary research can still lead to harmful help.",
+          "zh": "这个故事提醒我们，通用聊天机器人可能被滥用；即使请求被包装成普通的调研，也可能得到有害的帮助。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Newsday / AP / FRONTLINE: a scammer’s computer drive",
+            "zh": "Newsday（美联社 / FRONTLINE）：一名诈骗者的电脑硬盘"
+          },
+          "href": "https://www.newsday.com/business/ai-scams-scam-compound-cambodia-trafficking-takeaways-k79122"
+        },
+        {
+          "label": {
+            "en": "Associated Press: original investigation",
+            "zh": "美联社：调查原文"
+          },
+          "href": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-takeaways-b1d2677a2f4d23a78653bc71b4aebb95"
+        }
+      ],
+      "t": {
+        "en": 346.36,
+        "zh": 222.87
+      }
+    },
+    {
+      "id": "for-schools",
+      "group": "education",
+      "kicker": {
+        "en": "For schools · Practical takeaways",
+        "zh": "校园参考 · 课堂落地建议"
+      },
+      "title": {
+        "en": "For schools: what today’s news means in the classroom",
+        "zh": "给学校的建议：今天的新闻对课堂意味着什么"
+      },
+      "paras": [
+        {
+          "en": "<b>Treat detector scores as a prompt, not proof:</b> The Pangram test shows a verdict can flip after a one-word change. If a student’s work is questioned, look at drafts, notes and a short conversation with the student before drawing a conclusion.",
+          "zh": "<b>把检测分数当作线索，而不是证据：</b>Pangram 的测试显示，只改一个词，结论就可能反转。如果学生的作业受到质疑，在下结论前，可以看看草稿和笔记，并和学生简单聊一聊。"
+        },
+        {
+          "en": "<b>Desktop AI apps and privacy settings:</b> The Codex and Claude Desktop reports are about desktop apps used with local files. Before staff install an AI desktop app on a school computer, it is worth checking which version is approved, what it can access, and what its privacy settings actually control.",
+          "zh": "<b>桌面 AI 应用与隐私设置：</b>Codex 和 Claude Desktop 的相关报道，都涉及会接触本地文件的桌面应用。教职工在学校电脑上安装 AI 桌面应用前，值得确认哪个版本经过批准、它能访问哪些内容，以及隐私设置实际控制了什么。"
+        },
+        {
+          "en": "<b>Talk about misuse:</b> The AP and FRONTLINE investigation can start a digital-literacy discussion about how ordinary-looking requests can be used for harm, and why online messages that feel personal may be targeted.",
+          "zh": "<b>谈谈 AI 被滥用的问题：</b>美联社与 FRONTLINE 的调查可以引出一次数字素养讨论：看似普通的请求如何被用于伤害他人，以及为什么网上那些显得很贴心的消息，可能是有针对性的。"
+        },
+        {
+          "en": "<b>No new Victorian guidance turned up:</b> We did not find a new Victorian or VCAA AI notice for schools in this window. Existing Department of Education guidance still applies.",
+          "zh": "<b>没有发现维州新指引：</b>这段时间没有看到维州教育部或 VCAA 面向学校的新 AI 通知。现有的教育部指引仍然适用。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "The Decoder: Pangram verdict flips",
+            "zh": "The Decoder：Pangram 结论反转"
+          },
+          "href": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+        },
+        {
+          "label": {
+            "en": "Tibo Sottiaux on X: Codex Git diff analytics bug",
+            "zh": "Tibo Sottiaux（X）：Codex Git diff 分析缺陷"
+          },
+          "href": "https://x.com/thsottiaux/status/2138705110570336332"
+        },
+        {
+          "label": {
+            "en": "Newsday / AP / FRONTLINE: scam compound investigation",
+            "zh": "Newsday（美联社 / FRONTLINE）：诈骗园区调查"
+          },
+          "href": "https://www.newsday.com/business/ai-scams-scam-compound-cambodia-trafficking-takeaways-k79122"
+        },
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 368.85,
+        "zh": 232.18
+      }
+    },
+    {
+      "id": "onx",
+      "group": "onx",
+      "kicker": {
+        "en": "On X · Since yesterday morning",
+        "zh": "X 平台 · 自昨天早上以来"
+      },
+      "title": {
+        "en": "𝕏 On X",
+        "zh": "𝕏 X 动态"
+      },
+      "paras": [],
+      "items": [
+        {
+          "head": {
+            "en": "Claude",
+            "zh": "Claude"
+          },
+          "paras": [
+            {
+              "en": "Official accounts <b>@claudeai</b> and <b>@AnthropicAI</b> posted nothing in this window. Anthropic’s Addy Osmani kept replying to users about the privacy backlash. At 07:19 UTC on 31 December he wrote: “We are. We’re working through the nights on improvements behind the scenes and I promise we’ll share more detailed updates here as soon as we can. There is nothing higher priority than rebuilding trust.”",
+              "zh": "官方账号 <b>@claudeai</b> 和 <b>@AnthropicAI</b> 在这段时间没有发帖。Anthropic 的 Addy Osmani 继续回复用户，回应隐私争议。世界标准时间 12 月 31 日 07:19，他写道：“We are. We’re working through the nights on improvements behind the scenes and I promise we’ll share more detailed updates here as soon as we can. There is nothing higher priority than rebuilding trust.”意思是团队正在连夜改进，会尽快分享更详细的更新，而重建信任是最优先的事。"
+            },
+            {
+              "en": "Osmani also shared a tip for coding agents at 07:16 UTC: when a bug slips through review, ask the agent to fix it and then ask why its own tests missed it, and turn that into a property test, a lint rule or a step in the agent’s checking routine. “Keep humans reviewing the verification layers too,” he added (about 1,900 likes).",
+              "zh": "世界标准时间 07:16，Osmani 还分享了一条给编程智能体的建议：如果审查时发现漏掉的错误，先让智能体修复，再问它为什么自己的测试没有发现，然后把这个发现变成属性测试、代码检查规则，或智能体自检流程中的一个步骤。他还补充：“Keep humans reviewing the verification layers too”，意思是也要让人继续检查这些验证环节（约 1900 次点赞）。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "Addy Osmani on X: rebuilding trust",
+                "zh": "Addy Osmani（X）：重建信任"
+              },
+              "href": "https://x.com/addyosmani/status/2138535620410745023"
+            },
+            {
+              "label": {
+                "en": "Addy Osmani on X: agents verifying their work",
+                "zh": "Addy Osmani（X）：让智能体检查自己的工作"
+              },
+              "href": "https://x.com/addyosmani/status/2138534760326774900"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "ChatGPT",
+            "zh": "ChatGPT"
+          },
+          "paras": [
+            {
+              "en": "At 04:13 UTC on 31 December, Codex lead <b>@thsottiaux</b> posted an apology: “I want to say that we’re sorry.” He said shipping so much in December was “something we should have been way more transparent about”, and that people decide when to reset rate limits: “In this particular case, that human was me.” He ended: “at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.” The post had about 64,000 likes. At 05:36 UTC he replied to a user: “Tomorrow = Reset”.",
+              "zh": "世界标准时间 12 月 31 日 04:13，Codex 负责人 <b>@thsottiaux</b> 发帖致歉：“I want to say that we’re sorry.”他说，12 月发布了这么多东西，“是我们本应更加透明的事情”，并表示用量限制何时重置是由人决定的：“In this particular case, that human was me.”（这一次，那个人就是我。）帖子最后写道，在宣布年度最后一次重置时，他已经安排好了下一次，“See you tomorrow.”这条帖子约有 6.4 万次点赞。05:36，他回复一位用户：“Tomorrow = Reset”（明天重置）。"
+            },
+            {
+              "en": "Later, at 18:33 UTC (5:33 am Sydney time on 1 January), he acknowledged the Codex app bug that sent local Git diffs to OpenAI’s servers even when analytics was off, and said the feature had been disabled. @OpenAI and @ChatGPTapp posted nothing in this window; @OpenAIDevs only reposted community projects.",
+              "zh": "之后，在世界标准时间 18:33（悉尼时间 1 月 1 日早上 5:33），他承认 Codex 应用存在缺陷，即使关闭分析也会把本地 Git 改动发送到 OpenAI 服务器，并表示该功能已被禁用。@OpenAI 和 @ChatGPTapp 在这段时间没有发帖；@OpenAIDevs 只转发了社区项目。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@thsottiaux: apology and “See you tomorrow”",
+                "zh": "@thsottiaux：致歉与“明天见”"
+              },
+              "href": "https://x.com/thsottiaux/status/2138488687654748540"
+            },
+            {
+              "label": {
+                "en": "@thsottiaux: “Tomorrow = Reset”",
+                "zh": "@thsottiaux：“Tomorrow = Reset”"
+              },
+              "href": "https://x.com/thsottiaux/status/2138509638547222619"
+            },
+            {
+              "label": {
+                "en": "@thsottiaux: Codex Git diff analytics bug",
+                "zh": "@thsottiaux：Codex Git diff 分析缺陷"
+              },
+              "href": "https://x.com/thsottiaux/status/2138705110570336332"
+            }
+          ]
+        },
+        {
+          "head": {
+            "en": "Grok",
+            "zh": "Grok"
+          },
+          "paras": [
+            {
+              "en": "<b>@elonmusk</b> posted at 01:01 UTC on 31 December that a new Grok model beat publicly released frontier models “on some real-world Tesla/SpaceX engineering benchmarks”, that it made sense to call it <b>Grok 5</b>, and that a beta was open to a select number of users (about 74,000 likes).",
+              "zh": "<b>@elonmusk</b> 在世界标准时间 12 月 31 日 01:01 发帖称，新的 Grok 模型“在一些真实的特斯拉和 SpaceX 工程基准上”超过了已公开发布的前沿模型，叫它 <b>Grok 5</b> 是合理的，并且 beta 已向少数用户开放（约 7.4 万次点赞）。"
+            },
+            {
+              "en": "Grok Bot’s <b>@bot</b> invited businesses to connect: “Want your store, products, or dev tool to work with Bot? Allow Grok Bot to browse your site and add your catalog so Bot can bring customers to you” (about 3,900 likes). Musk also wrote that Grok Bot “can both save and earn you money”, describing a friend’s Bot calling to cancel a gym membership (about 19,000 likes). @grok posted only replies to users, and @xai posted nothing in this window.",
+              "zh": "Grok Bot 的账号 <b>@bot</b> 邀请商家接入：“Want your store, products, or dev tool to work with Bot? Allow Grok Bot to browse your site and add your catalog so Bot can bring customers to you”，意思是允许 Grok Bot 浏览商家网站并添加商品目录，让 Bot 把顾客带来（约 3900 次点赞）。马斯克还写道，Grok Bot “既能帮你省钱，也能帮你赚钱”，并提到一位朋友让 Bot 打电话取消健身会员（约 1.9 万次点赞）。@grok 只回复了用户，@xai 在这段时间没有发帖。"
+            }
+          ],
+          "sources": [
+            {
+              "label": {
+                "en": "@elonmusk: Grok 5 beta",
+                "zh": "@elonmusk：Grok 5 beta"
+              },
+              "href": "https://x.com/elonmusk/status/2138440381725319215"
+            },
+            {
+              "label": {
+                "en": "@bot: connect your store or tool",
+                "zh": "@bot：接入你的商店或工具"
+              },
+              "href": "https://x.com/bot/status/2138395103580532913"
+            },
+            {
+              "label": {
+                "en": "@elonmusk: Grok Bot can save and earn money",
+                "zh": "@elonmusk：Grok Bot 能省钱也能赚钱"
+              },
+              "href": "https://x.com/elonmusk/status/2138475914967330927"
+            }
+          ]
+        }
+      ],
+      "t": {
+        "en": 390.95,
+        "zh": 250.1
+      }
+    },
+    {
+      "id": "concept",
+      "group": "concept",
+      "kicker": {
+        "en": "AI concept of the day",
+        "zh": "AI 小白概念课"
+      },
+      "title": {
+        "en": "AI detector",
+        "zh": "AI 检测器（AI detector）"
+      },
+      "paras": [
+        {
+          "en": "<b>In one sentence:</b> An AI detector is a tool that estimates whether a piece of text, an image or other content was written by a person or generated by AI.",
+          "zh": "<b>一句话：</b>AI 检测器是一种工具，用来估计一段文字、一张图片或其他内容，是人写的还是 AI 生成的。"
+        },
+        {
+          "en": "<b>Everyday analogy:</b> Think of a smoke alarm that guesses from clues instead of seeing a fire. It looks for patterns linked with AI writing, so it can sound when there is no fire, or stay quiet when there is one.",
+          "zh": "<b>生活类比：</b>可以把它想成一个烟雾报警器，不过它不是直接看到火，而是根据线索来猜。它寻找与 AI 写作相关的特征，所以可能没有火也报警，也可能有火却不响。"
+        },
+        {
+          "en": "<b>Tiny example:</b> In a test reported on 31 December, the detector Pangram rated a post as 100% AI-generated. Changing one word that appeared twice, from “Claude” to “Chrome”, flipped the rating to 100% human.",
+          "zh": "<b>小例子：</b>在 12 月 31 日报道的一次测试中，检测工具 Pangram 把一篇帖子判定为 100% 由 AI 生成。把帖中出现两次的“Claude”换成“Chrome”后，结果变成了 100% 人类撰写。"
+        },
+        {
+          "en": "<b>Why it matters to you:</b> A detector gives a probability, not proof. If a score is used to question a student’s work, look at drafts and talk with the student before deciding.",
+          "zh": "<b>跟你有什么关系：</b>检测器给出的是可能性，不是证据。如果有人根据检测分数质疑学生的作业，先看看草稿，和学生聊一聊，再做判断。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Wikipedia: Artificial intelligence content detection",
+            "zh": "维基百科：人工智能内容检测"
+          },
+          "href": "https://en.wikipedia.org/wiki/Artificial_intelligence_detection_software"
+        }
+      ],
+      "t": {
+        "en": 436.04,
+        "zh": 274.96
+      }
+    },
+    {
+      "id": "gaps",
+      "group": "notes",
+      "kicker": {
+        "en": "Gaps · What we could not confirm",
+        "zh": "缺口 · 未能确认的内容"
+      },
+      "title": {
+        "en": "What we didn’t find today",
+        "zh": "今天没有找到的内容"
+      },
+      "paras": [
+        {
+          "en": "This issue covers news since yesterday morning’s issue, through the early morning of 1 January. We found no new Victorian or VCAA AI guidance for schools, and no new Australian school AI story in this window. @NotionHQ posted nothing, so Notion is skipped on X. @grok and @xai made no original announcements. We found no confirmation that the Codex reset Tibo Sottiaux pointed to for “tomorrow” had happened. Claims that Zhipu’s GLM-5.5 had entered internal testing came from users and were not confirmed by Zhipu, so they are left out.",
+          "zh": "本期覆盖昨天早上那一期之后、截至 1 月 1 日清晨的新闻。我们没有发现维州或 VCAA 面向学校的新 AI 指引，这段时间也没有找到新的澳大利亚学校 AI 新闻。@NotionHQ 没有发帖，因此 X 动态略过 Notion。@grok 和 @xai 没有发布原创公告。我们没有找到确认，表明 Tibo Sottiaux 所说“明天”的 Codex 重置已经完成。有用户称智谱 GLM-5.5 已开始内测，但智谱没有确认，所以没有收录。"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Victorian Department of Education: Generative AI policy",
+            "zh": "维州教育部：生成式 AI 政策"
+          },
+          "href": "https://www2.education.vic.gov.au/pal/generative-artificial-intelligence/policy"
+        }
+      ],
+      "t": {
+        "en": 479.26,
+        "zh": 296.63
+      }
+    }
+  ]
+}
